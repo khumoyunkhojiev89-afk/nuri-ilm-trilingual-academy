@@ -1,481 +1,3848 @@
 import type { Deck, WordCard } from '../types';
 
 export const ruDecks: Deck[] = [
-  { id: 'ru-family', title: 'Oila va odamlar', emoji: '👨‍👩‍👧' },
-  { id: 'ru-food', title: 'Ovqat va ichimlik', emoji: '🍞' },
-  { id: 'ru-home', title: 'Uy va buyumlar', emoji: '🏠' },
-  { id: 'ru-body', title: 'Tana va salomatlik', emoji: '🩺' },
-  { id: 'ru-city', title: 'Shahar va transport', emoji: '🚌' },
-  { id: 'ru-time', title: 'Vaqt va kunlar', emoji: '🕒' },
-  { id: 'ru-numbers', title: 'Sonlar', emoji: '🔢' },
-  { id: 'ru-verbs', title: 'Asosiy fe\'llar', emoji: '🏃‍♀️' },
-  { id: 'ru-adj', title: 'Sifatlar va ranglar', emoji: '🎨' },
-  { id: 'ru-shop', title: 'Bozor va kiyim', emoji: '🛍️' },
-  { id: 'ru-nature', title: 'Tabiat va hayvonlar', emoji: '🌿' },
-  { id: 'ru-work', title: 'Ish va o\'qish', emoji: '📚' },
-  { id: 'ru-phrases', title: 'Muloqot iboralari', emoji: '💬' },
-  { id: 'ru-question', title: 'Savol so\'zlari va olmoshlar', emoji: '❓' },
+ {
+  "id": "ru-family",
+  "title": "Oila va odamlar",
+  "emoji": "👨‍👩‍👧"
+ },
+ {
+  "id": "ru-food",
+  "title": "Ovqat va ichimlik",
+  "emoji": "🍞"
+ },
+ {
+  "id": "ru-home",
+  "title": "Uy va buyumlar",
+  "emoji": "🏠"
+ },
+ {
+  "id": "ru-body",
+  "title": "Tana va salomatlik",
+  "emoji": "🩺"
+ },
+ {
+  "id": "ru-city",
+  "title": "Shahar va transport",
+  "emoji": "🚌"
+ },
+ {
+  "id": "ru-time",
+  "title": "Vaqt va kunlar",
+  "emoji": "🕒"
+ },
+ {
+  "id": "ru-numbers",
+  "title": "Sonlar",
+  "emoji": "🔢"
+ },
+ {
+  "id": "ru-verbs",
+  "title": "Asosiy fe'llar",
+  "emoji": "🏃‍♀️"
+ },
+ {
+  "id": "ru-adj",
+  "title": "Sifatlar va ranglar",
+  "emoji": "🎨"
+ },
+ {
+  "id": "ru-shop",
+  "title": "Bozor va kiyim",
+  "emoji": "🛍️"
+ },
+ {
+  "id": "ru-nature",
+  "title": "Tabiat va hayvonlar",
+  "emoji": "🌿"
+ },
+ {
+  "id": "ru-work",
+  "title": "Ish va o'qish",
+  "emoji": "📚"
+ },
+ {
+  "id": "ru-phrases",
+  "title": "Muloqot iboralari",
+  "emoji": "💬"
+ },
+ {
+  "id": "ru-question",
+  "title": "Savol so'zlari va olmoshlar",
+  "emoji": "❓"
+ }
 ];
 
-type Row = [string, string, string, string, string];
-let n = 0;
-const D = (deck: string, rows: Row[]): WordCard[] =>
-  rows.map((r) => ({
-    id: `ru-${String(++n).padStart(3, '0')}`,
-    deck,
-    term: r[0],
-    uz: r[1],
-    phon: r[2],
-    example: r[3],
-    exampleUz: r[4],
-  }));
-
 export const ruWords: WordCard[] = [
-  ...D('ru-family', [
-    ["ма́ма", 'ona', 'MA-ma', "Моя́ ма́ма до́ма.", 'Onam uyda.'],
-    ["па́па", 'ota', 'PA-pa', "Мой па́па рабо́тает.", 'Dadam ishlaydi.'],
-    ["брат", 'aka / uka', 'brat', "У меня́ есть брат.", 'Mening akam bor.'],
-    ["сестра́", 'opa / singil', 'sis-TRA', "Моя́ сестра́ у́чится.", 'Singlim o\'qiydi.'],
-    ["муж", 'er', 'muj', "Мой муж врач.", 'Erim shifokor.'],
-    ["жена́", 'xotin', 'je-NA', "Его́ жена́ до́ма.", 'Uning xotini uyda.'],
-    ["сын", "o'g'il", 'syn', "Мой сын шко́льник.", "O'g'lim maktab o'quvchisi."],
-    ["дочь", 'qiz (farzand)', 'doch', "Моя́ дочь ма́ленькая.", 'Qizim kichkina.'],
-    ["ба́бушка", 'buvi', 'BA-bush-ka', "Ба́бушка гото́вит плов.", 'Buvim palov pishiryapti.'],
-    ["де́душка", 'bobo', 'DE-dush-ka', "Де́душка чита́ет газе́ту.", "Bobom gazeta o'qiyapti."],
-    ["ребёнок", 'bola (chaqaloq)', 're-BYO-nok', 'Ребёнок спит.', 'Bola uxlayapti.'],
-    ["де́ти", 'bolalar', 'DE-ti', "Де́ти игра́ют во дворе́.", "Bolalar hovlida o'ynashyapti."],
-    ["семья́", 'oila', 'sem-YA', "У нас больша́я семья́.", 'Bizning oilamiz katta.'],
-    ["роди́тели", 'ota-ona', 'ra-DI-te-li', "Мои́ роди́тели живу́т в Ташке́нте.", 'Ota-onam Toshkentda yashaydi.'],
-    ["друг", "do'st (erkak)", 'druk', 'Это мой друг.', "Bu mening do'stim."],
-    ["подру́га", "do'st (ayol), dugona", 'pad-RU-ga', "Моя́ подру́га ме́дсестра́.", 'Dugonam hamshira.'],
-    ["сосе́д", 'qo\'shni (erkak)', 'sa-SED', "Наш сосе́д о́чень до́брый.", "Qo'shnimiz juda mehribon."],
-    ["сосе́дка", "qo'shni (ayol)", 'sa-SED-ka', "Сосе́дка принесла́ пирожки́.", "Qo'shni ayol pirojki olib keldi."],
-    ["дя́дя", 'amaki / tog\'a', 'DYA-dya', "Мой дя́дя живёт в Москве́.", "Amakim Moskvada yashaydi."],
-    ["тётя", 'xola / amma', 'TYO-tya', "Моя́ тётя печёт хлеб.", 'Xolam non yopyapti.'],
-    ["вну́чка", 'nevara (qiz)', 'VNUCH-ka', "Вну́чка лю́бит ска́зки.", 'Nevaram ertaklarni yaxshi koradi.'],
-    ["внук", 'nevara (o\'g\'il)', 'vnuk', "Мой внук у́чится в шко́ле.", "Nevaram maktabda o'qiydi."],
-    ["челове́к", 'odam, kishi', 'chi-la-VEK', "Он хоро́ший челове́к.", 'U yaxshi odam.'],
-    ["же́нщина", 'ayol', 'JEN-shchi-na', "Же́нщина чита́ет кни́гу.", "Ayol kitob o'qiyapti."],
-    ["мужчи́на", 'erkak', 'mush-CHI-na', "Мужчи́на стои́т у две́ри.", 'Erkak eshik oldida turibdi.'],
-    ["ма́льчик", "o'g'il bola", 'MAL-chik', "Ма́льчик бежи́т.", "O'g'il bola yuguryapti."],
-    ["де́вочка", 'qiz bola', 'DE-vach-ka', "Де́вочка рису́ет.", 'Qiz bola rasm chizyapti.'],
-    ["взро́слый", 'katta yoshli, voyaga yetgan', 'VZROS-lyy', "Взро́слые рабо́тают.", 'Kattalar ishlaydi.'],
-  ]),
-  ...D('ru-food', [
-    ["хлеб", 'non', 'xleb', "Я куплю́ хлеб.", 'Men non olaman.'],
-    ["молоко́", 'sut', 'ma-la-KO', "Я пью молоко́.", 'Men sut ichaman.'],
-    ["вода́", 'suv', 'va-DA', "Да́йте, пожа́луйста, во́ду.", 'Iltimos, suv bering.'],
-    ["чай", 'choy', 'chay', "Я люблю́ зелёный чай.", 'Men ko\'k choyni yaxshi ko\'raman.'],
-    ["ко́фе", 'qahva', 'KO-fe', "Он пьёт ко́фе у́тром.", 'U ertalab qahva ichadi.'],
-    ["суп", 'sho\'rva', 'sup', "Суп горя́чий.", "Sho'rva issiq."],
-    ["мя́со", "go'sht", 'MYA-sa', "Мы покупа́ем мя́со на ры́нке.", "Biz go'shtni bozordan olamiz."],
-    ["ку́рица", 'tovuq', 'KU-ri-tsa', "Ку́рица с ри́сом о́чень вку́сная.", 'Guruchli tovuq juda mazali.'],
-    ["ры́ба", 'baliq', 'RY-ba', "Ры́ба све́жая.", 'Baliq yangi.'],
-    ["яйцо́", 'tuxum', 'yay-TSO', "Одно́ яйцо́, пожа́луйста.", 'Bitta tuxum, iltimos.'],
-    ["сыр", 'pishloq', 'syr', "Я ем хлеб с сы́ром.", 'Men non bilan pishloq yeyman.'],
-    ["ма́сло", 'sariyog\'', 'MAS-la', "Ма́сло на столе́.", "Sariyog' stolda."],
-    ["са́хар", 'shakar', 'SA-xar', "Мне чай без са́хара.", 'Menga choyni shakarsiz bering.'],
-    ["соль", 'tuz', 'sol', "Пе́редайте соль, пожа́луйста.", 'Tuzni uzating, iltimos.'],
-    ["рис", 'guruch', 'ris', "Рис ва́рится два́дцать мину́т.", 'Guruch yigirma daqiqa qaynaydi.'],
-    ["карто́шка", 'kartoshka', 'kar-TOSH-ka', "Карто́шка деше́вая.", 'Kartoshka arzon.'],
-    ["морко́вь", 'sabzi', 'mar-KOF', "В плов кладу́т морко́вь.", 'Palovga sabzi solinadi.'],
-    ["лук", 'piyoz', 'luk', "Ну́жен лук для су́па.", "Sho'rva uchun piyoz kerak."],
-    ["помидо́р", 'pomidor', 'pa-mi-DOR', "Помидо́ры кра́сные.", 'Pomidorlar qizil.'],
-    ["огуре́ц", 'bodring', 'a-gu-RETS', "Огуре́ц све́жий.", 'Bodring yangi.'],
-    ["я́блоко", 'olma', 'YAB-la-ka', "Я ем я́блоко.", 'Men olma yeyapman.'],
-    ["бана́н", 'banan', 'ba-NAN', "Бана́ны сла́дкие.", 'Bananlar shirin.'],
-    ["виногра́д", 'uzum', 'vi-na-GRAT', "Виногра́д из Узбекиста́на о́чень вку́сный.", "O'zbekiston uzumi juda mazali."],
-    ["арбу́з", 'tarvuz', 'ar-BUS', "Арбу́з больно́й и сла́дкий.", 'Tarvuz katta va shirin.'],
-    ["ды́ня", 'qovun', 'DY-nya', "Ды́ня па́хнет мёдом.", 'Qovun asal hidi keladi.'],
-    ["лимо́н", 'limon', 'li-MON', "Чай с лимо́ном.", 'Limonli choy.'],
-    ["сок", 'sharbat', 'sok', "Стака́н со́ка, пожа́луйста.", 'Bir stakan sharbat, iltimos.'],
-    ["ка́ша", 'bo\'tqa', 'KA-sha', "Де́ти едя́т ка́шу на за́втрак.", "Bolalar nonushtaga bo'tqa yeydi."],
-    ["макаро́ны", 'makaron', 'ma-ka-RO-ny', "Макаро́ны с мя́сом.", "Go'shtli makaron."],
-    ["пельме́ни", 'pelmen', 'pil-ME-ni', "Пельме́ни ва́рятся де́сять мину́т.", 'Pelmen o\'n daqiqa qaynaydi.'],
-    ["плов", 'palov', 'plof', "Плов гото́вят в казане́.", 'Palov qozonda pishiriladi.'],
-    ["лепёшка", 'non (lepyoshka)', 'li-PYOSH-ka', "Све́жая лепёшка с сеза́мом.", 'Yangi kunjutli non.'],
-  ]),
-  ...D('ru-home', [
-    ["дом", 'uy, bino', 'dom', "Наш дом большо́й.", 'Bizning uyimiz katta.'],
-    ["ко́мната", 'xona', 'KOM-na-ta', "В ко́мнате чи́сто.", 'Xonada toza.'],
-    ["кварти́ра", 'kvartira', 'kvar-TI-ra', "Мы живём в кварти́ре.", 'Biz kvartirada yashaymiz.'],
-    ["ку́хня", 'oshxona', 'KUX-nya', "Ма́ма на ку́хне.", 'Onam oshxonada.'],
-    ["дверь", 'eshik', 'dver', "Закро́йте дверь, пожа́луйста.", 'Eshikni yoping, iltimos.'],
-    ["окно́", 'deraza', 'ak-NO', "Откро́йте окно́.", 'Derazani oching.'],
-    ["стол", 'stol', 'stol', "Кни́га на столе́.", 'Kitob stolda.'],
-    ["стул", 'stul', 'stul', "Сади́тесь на стул.", 'Stulga o\'tiring.'],
-    ["крова́ть", 'karavot', 'kra-VAT', "Крова́ть в спа́льне.", 'Karavot yotoqxonada.'],
-    ["дива́н", 'divan', 'di-VAN', "Дива́н мя́гкий.", 'Divan yumshoq.'],
-    ["шкаф", 'shkaf', 'shkaf', "Оде́жда в шкафу́.", 'Kiyimlar shkafda.'],
-    ["ла́мпа", 'lampa', 'LAM-pa', "Включи́ ла́мпу.", 'Lampani yoq.'],
-    ["телеви́зор", 'televizor', 'ti-li-VI-zar', "Телеви́зор не рабо́тает.", 'Televizor ishlamayapti.'],
-    ["холоди́льник", 'muzlatgich', 'xa-la-DIL-nik', "Молоко́ в холоди́льнике.", 'Sut muzlatgichda.'],
-    ["ковёр", 'gilam', 'ka-VYOR', "На полу́ лежи́т ковёр.", 'Polda gilam yotibdi.'],
-    ["ключ", 'kalit', 'klyuch', "Где мой ключ?", 'Kalitim qani?'],
-    ["пол", 'pol', 'pol', "Пол чи́стый.", 'Pol toza.'],
-    ["стена́", 'devor', 'sti-NA', "На стене́ виси́т карти́на.", 'Devorda rasm osilgan.'],
-    ["потоло́к", 'shift', 'pa-ta-LOK', "Потоло́к высо́кий.", 'Shift baland.'],
-    ["ва́нная", 'vannaxona', 'VAN-na-ya', "Ва́нная сле́ва.", 'Vannaxona chap tomonda.'],
-    ["туале́т", 'hojatxona', 'tu-a-LET', "Где туале́т?", 'Hojatxona qayerda?'],
-    ["посу́да", 'idish-tovoq', 'pa-SU-da', "Я мо́ю посу́ду.", 'Men idish yuvayapman.'],
-    ["ло́жка", 'qoshiq', 'LOSH-ka', "Су́повая ло́жка.", "Sho'rva qoshig'i."],
-    ["ви́лка", 'sanchqi', 'VIL-ka', "Ви́лка и нож.", 'Sanchqi va pichoq.'],
-    ["нож", 'pichoq', 'nosh', "Нож о́стрый.", "Pichoq o'tkir."],
-    ["таре́лка", 'likopcha', 'ta-REL-ka', "Ча́шка и таре́лка.", 'Piyola va likopcha.'],
-    ["ча́шка", 'piyola', 'CHASH-ka', "Ча́шка ча́я.", 'Bir piyola choy.'],
-    ["ча́йник", 'choynak', 'CHAY-nik', "Ча́йник ки́пит.", 'Choynak qaynayapti.'],
-    ["мы́ло", 'sovun', 'MY-la', "Возьми́ мы́ло.", 'Sovunni ol.'],
-    ["полоте́нце", 'sochiq', 'pa-la-TEN-tse', "Чи́стое полоте́нце.", 'Toza sochiq.'],
-    ["одея́ло", 'ko\'rpa', 'a-di-YA-la', "Тёплое одея́ло.", "Issiq ko'rpa."],
-    ["поду́шка", 'yostiq', 'pa-DUSH-ka', "Поду́шка мя́гкая.", 'Yostiq yumshoq.'],
-  ]),
-  ...D('ru-body', [
-    ["голова́", 'bosh', 'ga-la-VA', "У меня́ боли́т голова́.", "Boshim og'riyapti."],
-    ["рука́", 'qo\'l', 'ru-KA', "Пра́вая рука́ боли́т.", "O'ng qo'lim og'riyapti."],
-    ["нога́", 'oyoq', 'na-GA', "Нога́ боли́т.", "Oyog'im og'riyapti."],
-    ["глаз", 'ko\'z', 'glas', "У неё́ кари́е глаза́.", "Uning ko'zlari qora."],
-    ["нос", 'burun', 'nos', "Нос закры́т.", 'Burnim bitgan.'],
-    ["рот", 'og\'iz', 'rot', "Откро́йте рот.", "Og'zingizni oching."],
-    ["у́хо", 'quloq', 'U-xa', "У́хо боли́т.", "Quloqim og'riyapti."],
-    ["зуб", 'tish', 'zup', "Зуб боли́т.", "Tishim og'riyapti."],
-    ["спина́", 'bel, orqa', 'spi-NA', "Спина́ боли́т.", "Belim og'riyapti."],
-    ["живо́т", 'qorin', 'ji-VOT', "У ребёнка боли́т живо́т.", "Bolaning qorni og'riyapti."],
-    ["се́рдце", 'yurak', 'SER-tse', "Се́рдце бьётся бы́стро.", 'Yurak tez uryapti.'],
-    ["го́рло", 'tomoq', 'GOR-la', "У меня́ боли́т го́рло.", "Tomog'im og'riyapti."],
-    ["лицо́", 'yuz', 'li-TSO', "У неё́ до́брое лицо́.", 'Uning yuzi mehribon.'],
-    ["во́лосы", 'soch', 'VO-la-sy', "У неё́ дли́нные во́лосы.", 'Uning sochlari uzun.'],
-    ["па́лец", 'barmoq', 'PA-lets', "Большо́й па́лец.", 'Bosh barmoq.'],
-    ["врач", 'shifokor', 'vrach', "Врач при́нимает с девяти́ часо́в.", "Shifokor soat to'qqizdan qabul qiladi."],
-    ["больни́ца", 'kasalxona', 'bal-NI-tsa', "Больни́ца недалеко́.", 'Kasalxona uzoq emas.'],
-    ["апте́ка", 'dorixona', 'ap-TE-ka', "Апте́ка на углу́.", 'Dorixona burchakda.'],
-    ["лека́рство", 'dori', 'li-KAR-stva', "Принима́йте лека́рство три ра́за в день.", 'Dorini kuniga uch marta iching.'],
-    ["боль", 'og\'riq', 'bol', "У меня́ си́льная боль.", "Menda kuchli og'riq bor."],
-    ["температу́ра", 'harorat, isitma', 'tim-pi-ra-TU-ra', "У ребёнка высо́кая температу́ра.", 'Bolada isitma baland.'],
-    ["ка́шель", "yo'tal", 'KA-shil', "У меня́ ка́шель.", "Yo'talim bor."],
-    ["на́сморк", 'burun bitishi, shamollash', 'NAS-mark', "У нас на́сморк.", 'Bizda burun bitgan.'],
-    ["здоро́вье", 'sog\'liq', 'zda-ROV-ye', "Здоро́вье са́мое гла́вное.", "Sog'liq eng muhimi."],
-    ["больно́й", 'kasal', 'bal-NOY', "Я сего́дня больна́.", 'Men bugun kasalman.'],
-    ["здоро́вый", "sog'lom", 'zda-ROV-yy', "Ребёнок здоро́в.", "Bola sog'lom."],
-    ["табле́тка", 'tabletka', 'tab-LET-ka', "Одна́ табле́тка у́тром.", 'Ertalab bitta tabletka.'],
-    ["реце́пт", 'retsept', 'ri-TSEPT', "Вот реце́пт врача́.", 'Mana shifokor retsepti.'],
-    ["давле́ние", 'qon bosimi', 'dav-LE-ni-ye', "У меня́ высо́кое давле́ние.", 'Qon bosimim baland.'],
-    ["аллерги́я", 'allergiya', 'al-lir-GI-ya', "У меня́ аллерги́я на пыль.", 'Menda changga allergiya bor.'],
-  ]),
-  ...D('ru-city', [
-    ["го́род", 'shahar', 'GO-rat', "Ташке́нт большо́й го́род.", 'Toshkent katta shahar.'],
-    ["у́лица", "ko'cha", 'U-li-tsa', "Э́та у́лица дли́нная.", "Bu ko'cha uzun."],
-    ["доро́га", "yo'l", 'da-RO-ga', "Доро́га занима́ет час.", "Yo'l bir soat oladi."],
-    ["магази́н", "do'kon", 'ma-ga-ZIN', "Магази́н откры́т до девяти́.", "Do'kon to'qqizgacha ochiq."],
-    ["ры́нок", 'bozor', 'RY-nak', "Я иду́ на ры́нок.", 'Men bozorga ketyapman.'],
-    ["шко́ла", 'maktab', 'SHKO-la', "Шко́ла ря́дом.", 'Maktab yonida.'],
-    ["банк", 'bank', 'bank', "Банк закры́т.", 'Bank yopiq.'],
-    ["парк", 'bog\', park', 'park', "Мы гуля́ем в па́рке.", "Biz parkda sayr qilamiz."],
-    ["мече́ть", 'masjid', 'mi-CHET', "Мече́ть о́чень краси́вая.", 'Masjid juda chiroyli.'],
-    ["остано́вка", 'bekat', 'as-ta-NOV-ka', "Где остано́вка авто́буса?", 'Avtobus bekati qayerda?'],
-    ["авто́бус", 'avtobus', 'af-TO-bus', "Авто́бус идёт в центр.", 'Avtobus markazga boradi.'],
-    ["метро́", 'metro', 'mit-RO', "Я е́зжу на метро́.", 'Men metroda qatnayman.'],
-    ["такси́", 'taksi', 'tak-SI', "Вы́зовите такси́, пожа́луйста.", 'Iltimos, taksi chaqiring.'],
-    ["по́езд", 'poyezd', 'PO-yist', "По́езд отправля́ется в шесть.", "Poyezd oltida jo'naydi."],
-    ["вокза́л", 'vokzal', 'vag-ZAL', "Же́лезнодоро́жный вокза́л.", "Temir yo'l vokzali."],
-    ["аэропо́рт", 'aeroport', 'a-e-ra-PORT', "Аэропо́рт далеко́.", 'Aeroport uzoqda.'],
-    ["мост", 'ko\'prik', 'most', "Мост че́рез реку́.", "Daryo ustidagi ko'prik."],
-    ["пло́щадь", 'maydon', 'PLO-shchat', "Гла́вная пло́щадь.", 'Bosh maydon.'],
-    ["перекрёсток", 'chorraha', 'pi-ri-KRYO-stak', "На перекрёстке поверни́те напра́во.", "Chorrahada o'ngga buring."],
-    ["светофо́р", 'svetofor', 'sve-ta-FOR', "Светофо́р кра́сный.", 'Svetofor qizil.'],
-    ["рестора́н", 'restoran', 'ris-ta-RAN', "Рестора́н на втором́ этаже́.", 'Restoran ikkinchi qavatda.'],
-    ["кафе́", 'kafe', 'ka-FE', "Кафе́ рабо́тает до по́лночи.", 'Kafe yarim tungacha ishlaydi.'],
-    ["по́чта", 'pochta', 'POCH-ta', "Мне на по́чту.", 'Menga pochtaga kerak.'],
-    ["музе́й", 'muzey', 'mu-ZEY', "Музе́й закры́т в понеде́льник.", 'Muzey dushanba kuni yopiq.'],
-    ["теа́тр", 'teatr', 'ti-ATR', "Мы идём в теа́тр.", 'Biz teatrga ketyapmiz.'],
-    ["гости́ница", 'mehmonxona', 'gas-TI-ni-tsa', "Гости́ница в це́нтре.", 'Mehmonxona markazda.'],
-    ["маши́на", 'mashina', 'ma-SHI-na', "Маши́на стои́т во дворе́.", 'Mashina hovlida turibdi.'],
-    ["велосипе́д", 'velosiped', 'vi-la-si-PET', "Ребёнок е́дет на велосипе́де.", 'Bola velosipedda ketyapti.'],
-    ["биле́т", 'chipta', 'bi-LET', "Оди́н биле́т до це́нтра.", 'Markazgacha bitta chipta.'],
-    ["центр", 'markaz', 'tsentr', "Центр го́рода.", 'Shahar markazi.'],
-  ]),
-  ...D('ru-time', [
-    ["день", 'kun', 'den', "До́брый день!", 'Xayrli kun!'],
-    ["ночь", 'tun', 'noch', "Споко́йной но́чи!", 'Xayrli tun!'],
-    ["у́тро", 'ertalab', 'U-tra', "До́брое у́тро!", 'Xayrli tong!'],
-    ["ве́чер", 'kechqurun', 'VE-chir', "До́брый ве́чер!", 'Xayrli kech!'],
-    ["сего́дня", 'bugun', 'si-VOD-nya', "Сего́дня жа́рко.", 'Bugun issiq.'],
-    ["вчера́", 'kecha', 'fchi-RA', "Вчера́ я бы́ла до́ма.", 'Kecha men uyda edim.'],
-    ["за́втра", 'ertaga', 'ZAF-tra', "За́втра я иду́ к врачу́.", 'Ertaga shifokorga boraman.'],
-    ["неде́ля", 'hafta', 'ni-DE-lya', "На э́той неде́ле.", 'Shu haftada.'],
-    ["ме́сяц", 'oy (vaqt)', 'ME-syats', "Че́рез ме́сяц.", 'Bir oydan keyin.'],
-    ["год", 'yil', 'got', "Мне три́дцать лет, я учу́ ру́сский год.", 'Men bir yildan beri rus tilini o\'rganyapman.'],
-    ["час", 'soat', 'chas', "Прошёл час.", 'Bir soat o\'tdi.'],
-    ["мину́та", 'daqiqa', 'mi-NU-ta', "Подожди́те одну́ мину́ту.", 'Bir daqiqa kuting.'],
-    ["секу́нда", 'soniya', 'si-KUN-da', "Одну́ секу́нду.", 'Bir soniya.'],
-    ["сейча́с", 'hozir', 'si-CHAS', "Сейча́с три часа́.", 'Hozir soat uch.'],
-    ["пото́м", 'keyin', 'pa-TOM', "Снача́ла чай, пото́м суп.", "Avval choy, keyin sho'rva."],
-    ["снача́ла", 'avval', 'sna-CHA-la', "Снача́ла я у́жинаю.", 'Avval men kechki ovqat qilaman.'],
-    ["всегда́", 'doim', 'fsig-DA', "Я всегда́ пью чай.", 'Men doim choy ichaman.'],
-    ["никогда́", 'hech qachon', 'ni-kag-DA', "Я никогда́ не опа́здываю.", 'Men hech qachon kechikmayman.'],
-    ["ча́сто", 'tez-tez', 'CHAS-ta', "Мы ча́сто гуля́ем.", 'Biz tez-tez sayr qilamiz.'],
-    ["иногда́", 'ba\'zan', 'i-nag-DA', "Иногда́ я гото́вю плов.", 'Ba\'zan men palov pishiraman.'],
-    ["понеде́льник", 'dushanba', 'pa-ni-DEL-nik', "В понеде́льник я рабо́таю.", 'Dushanba kuni men ishlayman.'],
-    ["вто́рник", 'seshanba', 'FTOR-nik', "Во вто́рник заня́тие.", 'Seshanba kuni dars bor.'],
-    ["среда́", 'chorshanba', 'sri-DA', "В сре́ду я до́ма.", 'Chorshanba kuni men uydaman.'],
-    ["четве́рг", 'payshanba', 'chit-VERK', "В четве́рг приду́т го́сти.", 'Payshanba kuni mehmonlar keladi.'],
-    ["пя́тница", 'juma', 'PYAT-ni-tsa', "В пя́тницу мы в мече́ти.", 'Juma kuni biz masjiddamiz.'],
-    ["суббо́та", 'shanba', 'su-BO-ta', "В суббо́ту я отдыха́ю.", 'Shanba kuni men dam olaman.'],
-    ["воскресе́нье", 'yakshanba', 'vas-kri-SEN-ye', "В воскресе́нье мы у ба́бушки.", 'Yakshanba kuni biz buvinikidamiz.'],
-    ["весна́", 'bahor', 'vis-NA', "Весно́й тепло́.", 'Bahorda iliq.'],
-    ["ле́то", 'yoz', 'LE-ta', "Ле́том о́чень жа́рко.", 'Yozda juda issiq.'],
-    ["о́сень", 'kuz', 'O-sin', "О́сенью мно́го фру́ктов.", 'Kuzda meva ko\'p.'],
-    ["зима́", 'qish', 'zi-MA', "Зимо́й хо́лодно.", 'Qishda sovuq.'],
-    ["вре́мя", 'vaqt', 'VRE-mya', "У меня́ нет вре́мени.", 'Vaqtim yo\'q.'],
-    ["ра́но", 'erta', 'RA-na', "Я встаю́ ра́но.", 'Men erta turaman.'],
-    ["по́здно", 'kech', 'POZ-na', "Уже́ по́здно.", 'Allaqachon kech.'],
-  ]),
-  ...D('ru-numbers', [
-    ["ноль", 'nol', 'nol', "Ноль гра́дусов.", 'Nol daraja.'],
-    ["оди́н", 'bir', 'a-DIN', "Оди́н чай, пожа́луйста.", 'Bitta choy, iltimos.'],
-    ["два", 'ikki', 'dva', "Два биле́та.", 'Ikkita chipta.'],
-    ["три", 'uch', 'tri', "Три дня.", 'Uch kun.'],
-    ["четы́ре", "to'rt", 'chi-TY-ri', "Четы́ре челове́ка.", "To'rt kishi."],
-    ["пять", 'besh', 'pyat', "Пять мину́т.", 'Besh daqiqa.'],
-    ["шесть", 'olti', 'shest', "Шесть часо́в.", 'Soat olti.'],
-    ["семь", 'yetti', 'sem', "Семь дней.", 'Yetti kun.'],
-    ["во́семь", 'sakkiz', 'VO-sim', "Во́семь я́иц.", 'Sakkizta tuxum.'],
-    ["де́вять", "to'qqiz", 'DE-vit', "Де́вять часо́в у́тра.", "Ertalab soat to'qqiz."],
-    ["де́сять", "o'n", 'DE-sit', "Де́сять сум.", "O'n so'm."],
-    ["два́дцать", 'yigirma', 'DVAT-tsat', "Мне два́дцать лет.", 'Men yigirma yoshdaman.'],
-    ["три́дцать", 'o\'ttiz', 'TRIT-tsat', "Три́дцать дней.", "O'ttiz kun."],
-    ["пятьдеся́т", 'ellik', 'pit-di-SYAT', "Пятьдеся́т про́центов.", 'Ellik foiz.'],
-    ["сто", 'yuz', 'sto', "Сто гра́ммов.", 'Yuz gramm.'],
-    ["ты́сяча", 'ming', 'TY-sya-cha', "Ты́сяча сум.", "Ming so'm."],
-    ["пе́рвый", 'birinchi', 'PER-vyy', "Пе́рвый уро́к.", 'Birinchi dars.'],
-    ["второ́й", 'ikkinchi', 'fta-ROY', "Второ́й эта́ж.", 'Ikkinchi qavat.'],
-    ["тре́тий", 'uchinchi', 'TRE-tiy', "Тре́тий день.", 'Uchinchi kun.'],
-  ]),
-  ...D('ru-verbs', [
-    ["де́лать", 'qilmoq', 'DE-lat', "Что вы де́лаете?", 'Nima qilyapsiz?'],
-    ["говори́ть", 'gapirmoq', 'ga-va-RIT', "Я говорю́ по-ру́сски.", 'Men ruscha gapiraman.'],
-    ["чита́ть", "o'qimoq", 'chi-TAT', "Я чита́ю кни́гу.", "Men kitob o'qiyapman."],
-    ["писа́ть", 'yozmoq', 'pi-SAT', "Она́ пи́шет письмо́.", 'U xat yozyapti.'],
-    ["понима́ть", 'tushunmoq', 'pa-ni-MAT', "Я понима́ю вас.", 'Men sizni tushunaman.'],
-    ["знать", 'bilmoq', 'znat', "Я не зна́ю.", 'Men bilmayman.'],
-    ["хоте́ть", 'xohlamoq', 'xa-TET', "Я хочу́ чай.", 'Men choy xohlayman.'],
-    ["мочь", 'qodir bo\'lmoq', 'moch', "Я могу́ помо́чь.", 'Men yordam bera olaman.'],
-    ["люби́ть", "yaxshi ko'rmoq", 'lyu-BIT', "Я люблю́ де́тей.", "Men bolalarni yaxshi ko'raman."],
-    ["жить", 'yashamoq', 'jit', "Я живу́ в Ташке́нте.", 'Men Toshkentda yashayman.'],
-    ["рабо́тать", 'ishlamoq', 'ra-BO-tat', "Он рабо́тает в больни́це.", 'U kasalxonada ishlaydi.'],
-    ["учи́ть", "o'rganmoq", 'u-CHIT', "Я учу́ слова́.", "Men so'zlarni yodlayapman."],
-    ["учи́ться", "o'qimoq (o'quv)", 'u-CHIT-sya', "Она́ у́чится в ко́лледже.", "U kollejda o'qiydi."],
-    ["идти́", 'bormoq (yayov)', 'it-TI', "Я иду́ домо́й.", 'Men uyga ketyapman.'],
-    ["е́хать", 'bormoq (transportda)', 'YE-xat', "Мы е́дем на авто́бусе.", 'Biz avtobusda ketyapmiz.'],
-    ["смотре́ть", 'qaramoq', 'sma-TRET', "Я смотрю́ телеви́зор.", 'Men televizor ko\'ryapman.'],
-    ["слу́шать", 'tinglamoq', 'SLU-shat', "Слу́шайте внима́тельно.", 'Diqqat bilan tinglang.'],
-    ["ду́мать", "o'ylamoq", 'DU-mat', "Я ду́маю, что да.", "Men shunday deb o'ylayman."],
-    ["спра́шивать", "so'ramoq", 'SPRA-shi-vat', "Она́ спра́шивает доро́гу.", "U yo'lni so'rayapti."],
-    ["отвеча́ть", 'javob bermoq', 'at-vi-CHAT', "Отвеча́йте, пожа́луйста.", 'Javob bering, iltimos.'],
-    ["дава́ть", 'bermoq', 'da-VAT', "Да́йте мне во́ду.", 'Menga suv bering.'],
-    ["брать", 'olmoq', 'brat', "Я беру́ э́то.", 'Men buni olaman.'],
-    ["купи́ть", 'sotib olmoq', 'ku-PIT', "Я куплю́ хлеб.", 'Men non sotib olaman.'],
-    ["есть", 'yemoq', 'yest', "Мы едим́ у́жин.", 'Biz kechki ovqat yeymiz.'],
-    ["пить", 'ichmoq', 'pit', "Я пью чай.", 'Men choy ichaman.'],
-    ["спать", 'uxlamoq', 'spat', "Ребёнок спит.", 'Bola uxlayapti.'],
-    ["гото́вить", 'pishirmoq', 'ga-TO-vit', "Я гото́влю у́жин.", 'Men kechki ovqat pishiryapman.'],
-    ["открыва́ть", 'ochmoq', 'at-kry-VAT', "Открыва́йте окно́.", 'Derazani oching.'],
-    ["закрыва́ть", 'yopmoq', 'zak-ry-VAT', "Закрыва́йте дверь.", 'Eshikni yoping.'],
-    ["ждать", 'kutmoq', 'jdat', "Я жду авто́бус.", 'Men avtobus kutyapman.'],
-    ["звони́ть", "qo'ng'iroq qilmoq", 'zva-NIT', "Я позвоню́ вам за́втра.", "Men sizga ertaga qo'ng'iroq qilaman."],
-    ["помога́ть", 'yordam bermoq', 'pa-ma-GAT', "Она́ помога́ет ма́ме.", 'U onasiga yordam beradi.'],
-    ["ходи́ть", 'yurmoq (muntazam)', 'xa-DIT', "Я хожу́ на ры́нок.", 'Men bozorga boraman.'],
-    ["приходи́ть", 'kelmoq', 'pri-xa-DIT', "Приходи́те в гости́.", 'Mehmonga keling.'],
-    ["уходи́ть", 'ketmoq', 'u-xa-DIT', "Он ухо́дит в шесть.", 'U oltida ketadi.'],
-    ["находи́ться", 'joylashmoq', 'na-xa-DITSYA', "Где нахо́дится апте́ка?", 'Dorixona qayerda joylashgan?'],
-    ["плати́ть", "to'lamoq", 'pla-TIT', "Я плачу́ нали́чными.", "Men naqd pul to'layman."],
-    ["сто́ить", 'turmoq (narx)', 'STO-it', "Ско́лько э́то сто́ит?", 'Bu qancha turadi?'],
-    ["отдыха́ть", 'dam olmoq', 'at-dy-XAT', "Мы отдыха́ем до́ма.", 'Biz uyda dam olamiz.'],
-    ["ложи́ться", 'yotmoq', 'la-JIT-sya', "Я ложу́сь спать в де́сять.", "Men soat o'nda uxlashga yotaman."],
-  ]),
-  ...D('ru-adj', [
-    ["большо́й", 'katta', 'bal-SHOY', "Большо́й дом.", 'Katta uy.'],
-    ["ма́ленький", 'kichkina', 'MA-lin-kiy', "Ма́ленькая ко́мната.", 'Kichkina xona.'],
-    ["хоро́ший", 'yaxshi', 'xa-RO-shiy', "Хоро́ший врач.", 'Yaxshi shifokor.'],
-    ["плохо́й", 'yomon', 'pla-XOY', "Плоха́я пого́да.", 'Yomon ob-havo.'],
-    ["но́вый", 'yangi', 'NO-vyy', "Но́вая кварти́ра.", 'Yangi kvartira.'],
-    ["ста́рый", 'eski, keksa', 'STA-ryy', "Ста́рый дом.", 'Eski uy.'],
-    ["молодо́й", 'yosh', 'ma-la-DOY', "Молодо́й врач.", 'Yosh shifokor.'],
-    ["краси́вый", 'chiroyli', 'kra-SI-vyy', "Краси́вый го́род.", 'Chiroyli shahar.'],
-    ["вку́сный", 'mazali', 'FKUS-nyy', "Вку́сный плов.", 'Mazali palov.'],
-    ["горя́чий", 'issiq (narsa)', 'ga-RYA-chiy', "Горя́чий чай.", 'Issiq choy.'],
-    ["холо́дный", 'sovuq', 'xa-LOD-nyy', "Холо́дная вода́.", 'Sovuq suv.'],
-    ["дорого́й", 'qimmat', 'da-ra-GOY', "Дорого́е пальто́.", 'Qimmat palto.'],
-    ["дешёвый", 'arzon', 'di-SHYO-vyy', "Дешёвый хлеб.", 'Arzon non.'],
-    ["бли́зкий", 'yaqin', 'BLIZ-kiy', "Бли́зкая остано́вка.", 'Yaqin bekat.'],
-    ["далёкий", 'uzoq', 'da-LYO-kiy', "Далёкая доро́га.", "Uzoq yo'l."],
-    ["высо́кий", 'baland', 'vy-SO-kiy', "Высо́кий дом.", 'Baland uy.'],
-    ["ни́зкий", 'past', 'NIZ-kiy', "Ни́зкий стол.", 'Past stol.'],
-    ["дли́нный", 'uzun', 'DLIN-nyy', "Дли́нная ю́бка.", 'Uzun yubka.'],
-    ["коро́ткий", 'qisqa', 'ka-ROT-kiy', "Коро́ткий день.", 'Qisqa kun.'],
-    ["чи́стый", 'toza', 'CHIS-tyy', "Чи́стая ко́мната.", 'Toza xona.'],
-    ["гря́зный", 'iflos', 'GRYAZ-nyy', "Гря́зная посу́да.", 'Iflos idish.'],
-    ["лёгкий", 'yengil, oson', 'LYOX-kiy', "Лёгкий уро́к.", 'Oson dars.'],
-    ["тру́дный", 'qiyin', 'TRUD-nyy', "Тру́дный вопро́с.", 'Qiyin savol.'],
-    ["све́тлый", 'yorug\'', 'SVET-lyy', "Све́тлая ко́мната.", "Yorug' xona."],
-    ["тёмный", 'qorong\'i', 'TYOM-nyy', "Тёмная ночь.", "Qorong'i tun."],
-    ["бы́стрый", 'tez', 'BYST-ryy', "Бы́стрый по́езд.", 'Tez poyezd.'],
-    ["ме́дленный", 'sekin', 'MED-lin-nyy', "Ме́дленный интерне́т.", 'Sekin internet.'],
-    ["по́лный", "to'la", 'POL-nyy', "По́лный стака́н.", "To'la stakan."],
-    ["пусто́й", "bo'sh", 'pus-TOY', "Пусто́й авто́бус.", "Bo'sh avtobus."],
-    ["свобо́дный", "bo'sh (joy)", 'sva-BOD-nyy', "Свобо́дное ме́сто.", "Bo'sh joy."],
-    ["кра́сный", 'qizil', 'KRAS-nyy', "Кра́сное я́блоко.", 'Qizil olma.'],
-    ["си́ний", 'ko\'k', 'SI-niy', "Си́нее не́бо.", "Ko'k osmon."],
-    ["зелёный", 'yashil', 'zi-LYO-nyy', "Зелёный чай.", 'Yashil choy.'],
-    ["жёлтый", 'sariq', 'JYOL-tyy', "Жёлтый лимо́н.", 'Sariq limon.'],
-    ["бе́лый", 'oq', 'BE-lyy', "Бе́лый хлеб.", 'Oq non.'],
-    ["чёрный", 'qora', 'CHYOR-nyy', "Чёрный чай.", 'Qora choy.'],
-  ]),
-  ...D('ru-shop', [
-    ["цена́", 'narx', 'tse-NA', "Кака́я цена́?", 'Narxi qancha?'],
-    ["де́ньги", 'pul', 'DEN-gi', "У меня́ нет де́нег.", "Menda pul yo'q."],
-    ["сум", "so'm", 'sum', "Сто ты́сяч сум.", "Yuz ming so'm."],
-    ["проду́кты", 'oziq-ovqat', 'pra-DUK-ty', "Я покупа́ю проду́кты.", 'Men oziq-ovqat olaman.'],
-    ["ски́дка", 'chegirma', 'SKID-ka', "Сего́дня ски́дка.", 'Bugun chegirma bor.'],
-    ["сда́ча", 'qaytim', 'ZDA-cha', "Вот ва́ша сда́ча.", 'Mana qaytimingiz.'],
-    ["чек", 'chek', 'chek', "Да́йте чек, пожа́луйста.", 'Chekni bering, iltimos.'],
-    ["паке́т", 'paket', 'pa-KET', "Ну́жен паке́т?", 'Paket kerakmi?'],
-    ["ка́сса", 'kassa', 'KAS-sa', "Ка́сса спра́ва.", "Kassa o'ng tomonda."],
-    ["кошелёк", 'hamyon', 'ka-shi-LYOK', "Мой кошелёк до́ма.", 'Hamyonim uyda.'],
-    ["ка́рта", 'karta', 'KAR-ta', "Мо́жно с ка́ртой?", 'Karta bilan mumkinmi?'],
-    ["оде́жда", 'kiyim', 'a-DEJ-da', "Оде́жда в шкафу́.", 'Kiyim shkafda.'],
-    ["пла́тье", 'ko\'ylak (ayollar)', 'PLAT-ye', "Кра́сное пла́тье.", "Qizil ko'ylak."],
-    ["руба́шка", "ko'ylak (erkaklar)", 'ru-BASH-ka', "Бе́лая руба́шка.", "Oq ko'ylak."],
-    ["брю́ки", 'shim', 'BRYU-ki', "Чёрные брю́ки.", 'Qora shim.'],
-    ["ту́фли", 'tufli', 'TUF-li', "Но́вые ту́фли.", 'Yangi tufli.'],
-    ["ша́пка", 'bosh kiyim', 'SHAP-ka', "Зимо́й нужна́ ша́пка.", 'Qishda shapka kerak.'],
-    ["су́мка", 'sumka', 'SUM-ka', "Су́мка тяжёлая.", "Sumka og'ir."],
-    ["разме́р", 'o\'lcham', 'raz-MER', "Како́й у вас разме́р?", "Sizning o'lchamingiz qanday?"],
-    ["приме́рить", "kiyib ko'rmoq", 'pri-ME-rit', "Мо́жно приме́рить?", "Kiyib ko'rsam bo'ladimi?"],
-    ["продаве́ц", 'sotuvchi (erkak)', 'pra-da-VETS', "Продаве́ц помога́ет.", 'Sotuvchi yordam beryapti.'],
-    ["покупа́тель", 'xaridor', 'pa-ku-PA-til', "Покупа́тель выбира́ет.", 'Xaridor tanlayapti.'],
-    ["корзи́на", 'savat', 'kar-ZI-na', "По́лная корзи́на.", "To'la savat."],
-    ["кило́", 'kilogramm', 'ki-LO', "Ки́ло я́блок.", 'Bir kilo olma.'],
-    ["грамм", 'gramm', 'gram', "Двести́ грамм сы́ра.", 'Ikki yuz gramm pishloq.'],
-    ["литр", 'litr', 'litr', "Литр молока́.", 'Bir litr sut.'],
-    ["па́чка", 'pachka', 'PACH-ka', "Па́чка ча́я.", 'Bir pachka choy.'],
-    ["буты́лка", 'shisha, butilka', 'bu-TYL-ka', "Буты́лка воды́.", 'Bir shisha suv.'],
-    ["пальто́", 'palto', 'pal-TO', "Тёплое пальто́.", 'Issiq palto.'],
-    ["плато́к", 'ro\'mol', 'pla-TOK', "Цветно́й плато́к.", "Rangli ro'mol."],
-    ["носки́", 'paypoq', 'nas-KI', "Тёплые носки́.", 'Issiq paypoq.'],
-  ]),
-  ...D('ru-nature', [
-    ["со́лнце", 'quyosh', 'SON-tse', "Со́лнце све́тит.", 'Quyosh porlayapti.'],
-    ["луна́", 'oy (osmon)', 'lu-NA', "Луна́ кру́глая.", 'Oy dumaloq.'],
-    ["звезда́", 'yulduz', 'zvi-ZDA', "Звёзды я́ркие.", 'Yulduzlar yorqin.'],
-    ["не́бо", 'osmon', 'NE-ba', "Не́бо голубо́е.", 'Osmon moviy.'],
-    ["дождь", 'yomg\'ir', 'dozht', "Идёт дождь.", "Yomg'ir yog'yapti."],
-    ["снег", 'qor', 'sneg', "Идёт снег.", "Qor yog'yapti."],
-    ["ве́тер", 'shamol', 'VE-tir', "Си́льный ве́тер.", 'Kuchli shamol.'],
-    ["о́блако", 'bulut', 'O-bla-ka', "Бе́лое о́блако.", 'Oq bulut.'],
-    ["пого́да", 'ob-havo', 'pa-GO-da', "Кака́я сего́дня пого́да?", 'Bugun ob-havo qanday?'],
-    ["жара́", 'jazirama issiq', 'ja-RA', "Ле́том жара́.", 'Yozda jazirama.'],
-    ["моро́з", 'sovuq (qahraton)', 'ma-ROS', "Зимо́й моро́з.", 'Qishda qahraton sovuq.'],
-    ["гора́", "tog'", 'ga-RA', "Высо́кая гора́.", "Baland tog'."],
-    ["река́", 'daryo', 'ri-KA', "Река́ глубо́кая.", 'Daryo chuqur.'],
-    ["мо́ре", 'dengiz', 'MO-re', "Мо́ре тёплое.", 'Dengiz iliq.'],
-    ["о́зеро", 'ko\'l', 'O-zi-ra', "Небольшо́е о́зеро.", "Kichik ko'l."],
-    ["де́рево", 'daraxt', 'DE-ri-va', "Высо́кое де́рево.", 'Baland daraxt.'],
-    ["цветоќ", 'gul', 'tsvi-TOK', "Кра́сный цвето́к.", 'Qizil gul.'],
-    ["трава́", "o't, maysa", 'tra-VA', "Зелёная трава́.", 'Yashil maysa.'],
-    ["живо́тное", 'hayvon', 'ji-VOT-na-ye', "Дома́шнее живо́тное.", 'Uy hayvoni.'],
-    ["соба́ка", 'it', 'sa-BA-ka', "Соба́ка ла́ет.", 'It akillayapti.'],
-    ["ко́шка", 'mushuk', 'KOSH-ka', "Ко́шка спит.", 'Mushuk uxlayapti.'],
-    ["пти́ца", 'qush', 'PTI-tsa', "Пти́ца поёт.", "Qush kuylayapti."],
-    ["ло́шадь", 'ot', 'LO-shat', "Ло́шадь бежи́т.", 'Ot yuguryapti.'],
-    ["земля́", 'yer', 'zim-LYA', "Земля́ мокра́я.", 'Yer nam.'],
-    ["ко́рова", 'sigir', 'KO-ra-va', "Ко́рова даёт молоко́.", 'Sigir sut beradi.'],
-    ["овца́", "qo'y", 'af-TSA', "Овца́ ест траву́.", "Qo'y o't yeyapti."],
-  ]),
-  ...D('ru-work', [
-    ["рабо́та", 'ish', 'ra-BO-ta', "У меня́ хоро́шая рабо́та.", 'Menda yaxshi ish bor.'],
-    ["о́фис", 'ofis', 'O-fis', "Я в о́фисе.", 'Men ofisdaman.'],
-    ["уро́к", 'dars', 'u-ROK', "Уро́к начина́ется в де́сять.", "Dars o'nda boshlanadi."],
-    ["учи́тель", 'o\'qituvchi (erkak)', 'u-CHI-til', "Наш учи́тель до́брый.", "Bizning o'qituvchimiz mehribon."],
-    ["учи́тельница", "o'qituvchi (ayol)", 'u-CHI-til-ni-tsa', "Учи́тельница объясня́ет.", "O'qituvchi tushuntiryapti."],
-    ["учениќ", "o'quvchi", 'u-chi-NIK', "Учениќ чита́ет.", "O'quvchi o'qiyapti."],
-    ["студе́нт", 'talaba', 'stu-DENT', "Студе́нт у́чится в университе́те.", "Talaba universitetda o'qiydi."],
-    ["кни́га", 'kitob', 'KNI-ga', "Интере́сная кни́га.", 'Qiziqarli kitob.'],
-    ["тетра́дь", 'daftar', 'tit-RAT', "Но́вая тетра́дь.", 'Yangi daftar.'],
-    ["ру́чка", 'ruchka', 'RUCH-ka', "Да́йте ру́чку.", 'Ruchka bering.'],
-    ["карандаш́", 'qalam', 'ka-ran-DASH', "Карандаш́ на столе́.", 'Qalam stolda.'],
-    ["сло́во", "so'z", 'SLO-va', "Но́вое сло́во.", "Yangi so'z."],
-    ["предложе́ние", 'gap', 'prid-la-JE-ni-ye', "Коро́ткое предложе́ние.", 'Qisqa gap.'],
-    ["вопро́с", 'savol', 'vap-ROS', "У меня́ есть вопро́с.", 'Menda savol bor.'],
-    ["отве́т", 'javob', 'at-VET', "Пра́вильный отве́т.", "To'g'ri javob."],
-    ["оши́бка", 'xato', 'a-SHIB-ka', "Нет оши́бок.", "Xato yo'q."],
-    ["телефо́н", 'telefon', 'ti-li-FON', "Мой телефо́н до́ма.", 'Telefonim uyda.'],
-    ["компью́тер", 'kompyuter', 'kam-PYU-tir', "Компью́тер не включа́ется.", 'Kompyuter yonmayapti.'],
-    ["интерне́т", 'internet', 'in-tir-NET', "Интерне́т бы́стрый.", 'Internet tez.'],
-    ["письмо́", 'xat', 'pis-MO', "Я пишу́ письмо́.", 'Men xat yozyapman.'],
-    ["па́спорт", 'pasport', 'PAS-part', "Вот мой па́спорт.", 'Mana pasportim.'],
-    ["докуме́нт", 'hujjat', 'da-ku-MENT', "Ну́жен докуме́нт.", 'Hujjat kerak.'],
-    ["зарпла́та", 'oylik maosh', 'zar-PLA-ta', "Зарпла́та в конце́ ме́сяца.", 'Oylik oy oxirida.'],
-    ["дире́ктор", 'direktor', 'di-REK-tar', "Дире́ктор на совеща́нии.", 'Direktor yig\'ilishda.'],
-    ["колле́га", 'hamkasb', 'ka-LE-ga', "Мой колле́га помога́ет.", 'Hamkasbim yordam beryapti.'],
-    ["профе́ссия", 'kasb', 'pra-FE-si-ya', "Кака́я у вас профе́ссия?", 'Kasbingiz nima?'],
-    ["язы́к", 'til', 'ya-ZYK', "Ру́сский язы́к.", 'Rus tili.'],
-    ["перево́дчик", 'tarjimon', 'pi-ri-VOT-chik', "Перево́дчик помога́ет.", 'Tarjimon yordam beryapti.'],
-  ]),
-  ...D('ru-phrases', [
-    ["здра́вствуйте", 'assalomu alaykum (rasmiy)', 'ZDRAST-vuy-te', "Здра́вствуйте, как дела́?", 'Salom, ishlar qalay?'],
-    ["приве́т", 'salom (norasmiy)', 'pri-VET', "Приве́т, Ма́ша!", 'Salom, Masha!'],
-    ["пока́", 'xayr (norasmiy)', 'pa-KA', "Пока́, до за́втра!", 'Xayr, ertagacha!'],
-    ["до свида́ния", 'xayr (rasmiy)', 'da svi-DA-ni-ya', "До свида́ния, всего́ хоро́шего!", 'Xayr, hammasi yaxshi bo\'lsin!'],
-    ["спаси́бо", 'rahmat', 'spa-SI-ba', "Большо́е спаси́бо.", 'Katta rahmat.'],
-    ["пожа́луйста", 'iltimos / arzimaydi', 'pa-JA-lu-sta', "Пожа́луйста, сади́тесь.", "Iltimos, o'tiring."],
-    ["извини́те", 'kechirasiz', 'iz-vi-NI-te', "Извини́те, где туале́т?", 'Kechirasiz, hojatxona qayerda?'],
-    ["прости́те", 'uzr', 'pras-TI-te', "Прости́те за опозда́ние.", 'Kechikkanim uchun uzr.'],
-    ["да", 'ha', 'da', "Да, я понима́ю.", 'Ha, tushunaman.'],
-    ["нет", "yo'q", 'net', "Нет, спаси́бо.", "Yo'q, rahmat."],
-    ["хорошо́", 'yaxshi', 'xa-ra-SHO', "Хорошо́, договори́лись.", 'Yaxshi, kelishdik.'],
-    ["ла́дно", 'mayli', 'LAD-na', "Ла́дно, я приду́.", 'Mayli, kelaman.'],
-    ["коне́чно", 'albatta', 'ka-NESH-na', "Коне́чно, мо́жно.", "Albatta, mumkin."],
-    ["поня́тно", 'tushunarli', 'pa-NYAT-na', "Поня́тно, спаси́бо.", 'Tushunarli, rahmat.'],
-    ["ничего́", 'hechqisi yo\'q', 'ni-chi-VO', "Ничего́, не стра́шно.", "Hechqisi yo'q."],
-    ["споко́йной но́чи", 'xayrli tun', 'spa-KOY-nay NO-chi', "Споко́йной но́чи, ма́ма!", 'Xayrli tun, ona!'],
-    ["ну́жно", 'kerak', 'NUJ-na', "Мне ну́жно к врачу́.", 'Menga shifokorga borish kerak.'],
-    ["мо́жно", 'mumkin', 'MOJ-na', "Мо́жно войти́?", 'Kirsam bo\'ladimi?'],
-    ["нельзя́", 'mumkin emas', 'nil-ZYA', "Здесь нельзя́ кури́ть.", 'Bu yerda chekish mumkin emas.'],
-    ["о́чень", 'juda', 'O-chin', "О́чень вку́сно.", 'Juda mazali.'],
-    ["то́же", 'ham (shuningdek)', 'TO-je', "Я то́же хочу́.", 'Men ham xohlayman.'],
-    ["то́лько", 'faqat', 'TOL-ka', "То́лько оди́н.", 'Faqat bitta.'],
-    ["и́ли", 'yoki', 'I-li', "Чай и́ли ко́фе?", 'Choy yoki qahva?'],
-    ["потому́ что", 'chunki', 'pa-ta-MU shta', "Я до́ма, потому́ что бо́лен.", 'Men uydaman, chunki kasalman.'],
-    ["пожа́луйста, ме́дленнее", 'sekinroq, iltimos', 'pa-JA-lu-sta MED-li-ni-ye', "Говори́те, пожа́луйста, ме́дленнее.", 'Iltimos, sekinroq gapiring.'],
-    ["как дела́", 'ishlar qalay', 'kak di-LA', "Как дела́? — Хорошо́, спаси́бо.", 'Ishlar qalay? — Yaxshi, rahmat.'],
-    ["прия́тно познако́миться", 'tanishganimdan xursandman', 'pri-YAT-na paz-na-KO-mit-sya', "Мне о́чень прия́тно познако́миться.", 'Tanishganimdan juda xursandman.'],
-    ["всего́ до́брого", 'omad tilayman', 'fsi-VO DO-bra-va', "Всего́ до́брого, до встре́чи!", 'Omad, ko\'rishguncha!'],
-    ["с днём рожде́ния", "tug'ilgan kuningiz bilan", 's dnyom razh-DE-ni-ya', "С днём рожде́ния, ба́бушка!", "Tug'ilgan kuning bilan, buvi!"],
-  ]),
-  ...D('ru-question', [
-    ["кто", 'kim', 'kto', "Кто э́то?", 'Bu kim?'],
-    ["что", 'nima', 'shto', "Что э́то?", 'Bu nima?'],
-    ["где", 'qayerda', 'gde', "Где ва́ша су́мка?", 'Sumkangiz qayerda?'],
-    ["куда́", 'qayerga', 'ku-DA', "Куда́ вы идёте?", 'Qayerga ketyapsiz?'],
-    ["отку́да", 'qayerdan', 'at-KU-da', "Отку́да вы?", 'Siz qayerdansiz?'],
-    ["когда́", 'qachon', 'kag-DA', "Когда́ приём?", 'Qabul qachon?'],
-    ["почему́", 'nega', 'pa-chi-MU', "Почему́ вы не идёте?", 'Nega bormayapsiz?'],
-    ["заче́м", 'nima uchun', 'za-CHEM', "Заче́м вам э́то?", 'Sizga bu nega kerak?'],
-    ["как", 'qanday', 'kak', "Как вас зову́т?", 'Ismingiz nima?'],
-    ["како́й", 'qanday (sifat)', 'ka-KOY', "Како́й сего́дня день?", 'Bugun qaysi kun?'],
-    ["ско́лько", 'qancha', 'SKOL-ka', "Ско́лько сто́ит хлеб?", 'Non qancha turadi?'],
-    ["чей", 'kimning', 'chey', "Чей э́то телефо́н?", 'Bu kimning telefoni?'],
-    ["я", 'men', 'ya', "Я здесь.", 'Men shu yerdaman.'],
-    ["ты", 'sen', 'ty', "Ты до́ма?", 'Sen uydamisan?'],
-    ["он", 'u (erkak)', 'on', "Он врач.", 'U shifokor.'],
-    ["она́", 'u (ayol)', 'a-NA', "Она́ до́ма.", 'U uyda.'],
-    ["оно́", 'u (narsa)', 'a-NO', "Оно́ рабо́тает.", 'U ishlayapti.'],
-    ["мы", 'biz', 'my', "Мы в па́рке.", 'Biz parkdamiz.'],
-    ["вы", 'siz / sizlar', 'vy', "Вы говори́те по-ру́сски?", 'Siz ruscha gapirasizmi?'],
-    ["они́", 'ular', 'a-NI', "Они́ до́ма.", 'Ular uyda.'],
-    ["э́то", 'bu', 'E-ta', "Э́то мой брат.", 'Bu mening akam.'],
-    ["здесь", 'bu yerda', 'zdes', "Здесь хорошо́.", 'Bu yerda yaxshi.'],
-    ["там", 'u yerda', 'tam', "Там апте́ка.", 'U yerda dorixona.'],
-    ["сюда́", 'bu yoqqa', 'syu-DA', "Иди́те сюда́.", 'Bu yoqqa keling.'],
-  ]),
+ {
+  "id": "ru-001",
+  "deck": "ru-family",
+  "term": "ма́ма",
+  "uz": "ona",
+  "phon": "MA-ma",
+  "example": "Моя́ ма́ма до́ма.",
+  "exampleUz": "Onam uyda."
+ },
+ {
+  "id": "ru-002",
+  "deck": "ru-family",
+  "term": "па́па",
+  "uz": "ota",
+  "phon": "PA-pa",
+  "example": "Мой па́па рабо́тает.",
+  "exampleUz": "Dadam ishlaydi."
+ },
+ {
+  "id": "ru-003",
+  "deck": "ru-family",
+  "term": "брат",
+  "uz": "aka / uka",
+  "phon": "brat",
+  "example": "У меня́ есть брат.",
+  "exampleUz": "Mening akam bor."
+ },
+ {
+  "id": "ru-004",
+  "deck": "ru-family",
+  "term": "сестра́",
+  "uz": "opa / singil",
+  "phon": "sis-TRA",
+  "example": "Моя́ сестра́ у́чится.",
+  "exampleUz": "Singlim o'qiydi."
+ },
+ {
+  "id": "ru-005",
+  "deck": "ru-family",
+  "term": "муж",
+  "uz": "er",
+  "phon": "muj",
+  "example": "Мой муж врач.",
+  "exampleUz": "Erim shifokor."
+ },
+ {
+  "id": "ru-006",
+  "deck": "ru-family",
+  "term": "жена́",
+  "uz": "xotin",
+  "phon": "je-NA",
+  "example": "Его́ жена́ до́ма.",
+  "exampleUz": "Uning xotini uyda."
+ },
+ {
+  "id": "ru-007",
+  "deck": "ru-family",
+  "term": "сын",
+  "uz": "o'g'il",
+  "phon": "syn",
+  "example": "Мой сын шко́льник.",
+  "exampleUz": "O'g'lim maktab o'quvchisi."
+ },
+ {
+  "id": "ru-008",
+  "deck": "ru-family",
+  "term": "дочь",
+  "uz": "qiz (farzand)",
+  "phon": "doch",
+  "example": "Моя́ дочь ма́ленькая.",
+  "exampleUz": "Qizim kichkina."
+ },
+ {
+  "id": "ru-009",
+  "deck": "ru-family",
+  "term": "ба́бушка",
+  "uz": "buvi",
+  "phon": "BA-bush-ka",
+  "example": "Ба́бушка гото́вит плов.",
+  "exampleUz": "Buvim palov pishiryapti."
+ },
+ {
+  "id": "ru-010",
+  "deck": "ru-family",
+  "term": "де́душка",
+  "uz": "bobo",
+  "phon": "DE-dush-ka",
+  "example": "Де́душка чита́ет газе́ту.",
+  "exampleUz": "Bobom gazeta o'qiyapti."
+ },
+ {
+  "id": "ru-011",
+  "deck": "ru-family",
+  "term": "ребёнок",
+  "uz": "bola (chaqaloq)",
+  "phon": "re-BYO-nok",
+  "example": "Ребёнок спит.",
+  "exampleUz": "Bola uxlayapti."
+ },
+ {
+  "id": "ru-012",
+  "deck": "ru-family",
+  "term": "де́ти",
+  "uz": "bolalar",
+  "phon": "DE-ti",
+  "example": "Де́ти игра́ют во дворе́.",
+  "exampleUz": "Bolalar hovlida o'ynashyapti."
+ },
+ {
+  "id": "ru-013",
+  "deck": "ru-family",
+  "term": "семья́",
+  "uz": "oila",
+  "phon": "sem-YA",
+  "example": "У нас больша́я семья́.",
+  "exampleUz": "Bizning oilamiz katta."
+ },
+ {
+  "id": "ru-014",
+  "deck": "ru-family",
+  "term": "роди́тели",
+  "uz": "ota-ona",
+  "phon": "ra-DI-te-li",
+  "example": "Мои́ роди́тели живу́т в Ташке́нте.",
+  "exampleUz": "Ota-onam Toshkentda yashaydi."
+ },
+ {
+  "id": "ru-015",
+  "deck": "ru-family",
+  "term": "друг",
+  "uz": "do'st (erkak)",
+  "phon": "druk",
+  "example": "Это мой друг.",
+  "exampleUz": "Bu mening do'stim."
+ },
+ {
+  "id": "ru-016",
+  "deck": "ru-family",
+  "term": "подру́га",
+  "uz": "do'st (ayol), dugona",
+  "phon": "pad-RU-ga",
+  "example": "Моя́ подру́га ме́дсестра́.",
+  "exampleUz": "Dugonam hamshira."
+ },
+ {
+  "id": "ru-017",
+  "deck": "ru-family",
+  "term": "сосе́д",
+  "uz": "qo'shni (erkak)",
+  "phon": "sa-SED",
+  "example": "Наш сосе́д о́чень до́брый.",
+  "exampleUz": "Qo'shnimiz juda mehribon."
+ },
+ {
+  "id": "ru-018",
+  "deck": "ru-family",
+  "term": "сосе́дка",
+  "uz": "qo'shni (ayol)",
+  "phon": "sa-SED-ka",
+  "example": "Сосе́дка принесла́ пирожки́.",
+  "exampleUz": "Qo'shni ayol pirojki olib keldi."
+ },
+ {
+  "id": "ru-019",
+  "deck": "ru-family",
+  "term": "дя́дя",
+  "uz": "amaki / tog'a",
+  "phon": "DYA-dya",
+  "example": "Мой дя́дя живёт в Москве́.",
+  "exampleUz": "Amakim Moskvada yashaydi."
+ },
+ {
+  "id": "ru-020",
+  "deck": "ru-family",
+  "term": "тётя",
+  "uz": "xola / amma",
+  "phon": "TYO-tya",
+  "example": "Моя́ тётя печёт хлеб.",
+  "exampleUz": "Xolam non yopyapti."
+ },
+ {
+  "id": "ru-021",
+  "deck": "ru-family",
+  "term": "вну́чка",
+  "uz": "nevara (qiz)",
+  "phon": "VNUCH-ka",
+  "example": "Вну́чка лю́бит ска́зки.",
+  "exampleUz": "Nevaram ertaklarni yaxshi koradi."
+ },
+ {
+  "id": "ru-022",
+  "deck": "ru-family",
+  "term": "внук",
+  "uz": "nevara (o'g'il)",
+  "phon": "vnuk",
+  "example": "Мой внук у́чится в шко́ле.",
+  "exampleUz": "Nevaram maktabda o'qiydi."
+ },
+ {
+  "id": "ru-023",
+  "deck": "ru-family",
+  "term": "челове́к",
+  "uz": "odam, kishi",
+  "phon": "chi-la-VEK",
+  "example": "Он хоро́ший челове́к.",
+  "exampleUz": "U yaxshi odam."
+ },
+ {
+  "id": "ru-024",
+  "deck": "ru-family",
+  "term": "же́нщина",
+  "uz": "ayol",
+  "phon": "JEN-shchi-na",
+  "example": "Же́нщина чита́ет кни́гу.",
+  "exampleUz": "Ayol kitob o'qiyapti."
+ },
+ {
+  "id": "ru-025",
+  "deck": "ru-family",
+  "term": "мужчи́на",
+  "uz": "erkak",
+  "phon": "mush-CHI-na",
+  "example": "Мужчи́на стои́т у две́ри.",
+  "exampleUz": "Erkak eshik oldida turibdi."
+ },
+ {
+  "id": "ru-026",
+  "deck": "ru-family",
+  "term": "ма́льчик",
+  "uz": "o'g'il bola",
+  "phon": "MAL-chik",
+  "example": "Ма́льчик бежи́т.",
+  "exampleUz": "O'g'il bola yuguryapti."
+ },
+ {
+  "id": "ru-027",
+  "deck": "ru-family",
+  "term": "де́вочка",
+  "uz": "qiz bola",
+  "phon": "DE-vach-ka",
+  "example": "Де́вочка рису́ет.",
+  "exampleUz": "Qiz bola rasm chizyapti."
+ },
+ {
+  "id": "ru-028",
+  "deck": "ru-family",
+  "term": "взро́слый",
+  "uz": "katta yoshli, voyaga yetgan",
+  "phon": "VZROS-lyy",
+  "example": "Взро́слые рабо́тают.",
+  "exampleUz": "Kattalar ishlaydi."
+ },
+ {
+  "id": "ru-029",
+  "deck": "ru-food",
+  "term": "хлеб",
+  "uz": "non",
+  "phon": "xleb",
+  "example": "Я куплю́ хлеб.",
+  "exampleUz": "Men non olaman."
+ },
+ {
+  "id": "ru-030",
+  "deck": "ru-food",
+  "term": "молоко́",
+  "uz": "sut",
+  "phon": "ma-la-KO",
+  "example": "Я пью молоко́.",
+  "exampleUz": "Men sut ichaman."
+ },
+ {
+  "id": "ru-031",
+  "deck": "ru-food",
+  "term": "вода́",
+  "uz": "suv",
+  "phon": "va-DA",
+  "example": "Да́йте, пожа́луйста, во́ду.",
+  "exampleUz": "Iltimos, suv bering."
+ },
+ {
+  "id": "ru-032",
+  "deck": "ru-food",
+  "term": "чай",
+  "uz": "choy",
+  "phon": "chay",
+  "example": "Я люблю́ зелёный чай.",
+  "exampleUz": "Men ko'k choyni yaxshi ko'raman."
+ },
+ {
+  "id": "ru-033",
+  "deck": "ru-food",
+  "term": "ко́фе",
+  "uz": "qahva",
+  "phon": "KO-fe",
+  "example": "Он пьёт ко́фе у́тром.",
+  "exampleUz": "U ertalab qahva ichadi."
+ },
+ {
+  "id": "ru-034",
+  "deck": "ru-food",
+  "term": "суп",
+  "uz": "sho'rva",
+  "phon": "sup",
+  "example": "Суп горя́чий.",
+  "exampleUz": "Sho'rva issiq."
+ },
+ {
+  "id": "ru-035",
+  "deck": "ru-food",
+  "term": "мя́со",
+  "uz": "go'sht",
+  "phon": "MYA-sa",
+  "example": "Мы покупа́ем мя́со на ры́нке.",
+  "exampleUz": "Biz go'shtni bozordan olamiz."
+ },
+ {
+  "id": "ru-036",
+  "deck": "ru-food",
+  "term": "ку́рица",
+  "uz": "tovuq",
+  "phon": "KU-ri-tsa",
+  "example": "Ку́рица с ри́сом о́чень вку́сная.",
+  "exampleUz": "Guruchli tovuq juda mazali."
+ },
+ {
+  "id": "ru-037",
+  "deck": "ru-food",
+  "term": "ры́ба",
+  "uz": "baliq",
+  "phon": "RY-ba",
+  "example": "Ры́ба све́жая.",
+  "exampleUz": "Baliq yangi."
+ },
+ {
+  "id": "ru-038",
+  "deck": "ru-food",
+  "term": "яйцо́",
+  "uz": "tuxum",
+  "phon": "yay-TSO",
+  "example": "Одно́ яйцо́, пожа́луйста.",
+  "exampleUz": "Bitta tuxum, iltimos."
+ },
+ {
+  "id": "ru-039",
+  "deck": "ru-food",
+  "term": "сыр",
+  "uz": "pishloq",
+  "phon": "syr",
+  "example": "Я ем хлеб с сы́ром.",
+  "exampleUz": "Men non bilan pishloq yeyman."
+ },
+ {
+  "id": "ru-040",
+  "deck": "ru-food",
+  "term": "ма́сло",
+  "uz": "sariyog'",
+  "phon": "MAS-la",
+  "example": "Ма́сло на столе́.",
+  "exampleUz": "Sariyog' stolda."
+ },
+ {
+  "id": "ru-041",
+  "deck": "ru-food",
+  "term": "са́хар",
+  "uz": "shakar",
+  "phon": "SA-xar",
+  "example": "Мне чай без са́хара.",
+  "exampleUz": "Menga choyni shakarsiz bering."
+ },
+ {
+  "id": "ru-042",
+  "deck": "ru-food",
+  "term": "соль",
+  "uz": "tuz",
+  "phon": "sol",
+  "example": "Пе́редайте соль, пожа́луйста.",
+  "exampleUz": "Tuzni uzating, iltimos."
+ },
+ {
+  "id": "ru-043",
+  "deck": "ru-food",
+  "term": "рис",
+  "uz": "guruch",
+  "phon": "ris",
+  "example": "Рис ва́рится два́дцать мину́т.",
+  "exampleUz": "Guruch yigirma daqiqa qaynaydi."
+ },
+ {
+  "id": "ru-044",
+  "deck": "ru-food",
+  "term": "карто́шка",
+  "uz": "kartoshka",
+  "phon": "kar-TOSH-ka",
+  "example": "Карто́шка деше́вая.",
+  "exampleUz": "Kartoshka arzon."
+ },
+ {
+  "id": "ru-045",
+  "deck": "ru-food",
+  "term": "морко́вь",
+  "uz": "sabzi",
+  "phon": "mar-KOF",
+  "example": "В плов кладу́т морко́вь.",
+  "exampleUz": "Palovga sabzi solinadi."
+ },
+ {
+  "id": "ru-046",
+  "deck": "ru-food",
+  "term": "лук",
+  "uz": "piyoz",
+  "phon": "luk",
+  "example": "Ну́жен лук для су́па.",
+  "exampleUz": "Sho'rva uchun piyoz kerak."
+ },
+ {
+  "id": "ru-047",
+  "deck": "ru-food",
+  "term": "помидо́р",
+  "uz": "pomidor",
+  "phon": "pa-mi-DOR",
+  "example": "Помидо́ры кра́сные.",
+  "exampleUz": "Pomidorlar qizil."
+ },
+ {
+  "id": "ru-048",
+  "deck": "ru-food",
+  "term": "огуре́ц",
+  "uz": "bodring",
+  "phon": "a-gu-RETS",
+  "example": "Огуре́ц све́жий.",
+  "exampleUz": "Bodring yangi."
+ },
+ {
+  "id": "ru-049",
+  "deck": "ru-food",
+  "term": "я́блоко",
+  "uz": "olma",
+  "phon": "YAB-la-ka",
+  "example": "Я ем я́блоко.",
+  "exampleUz": "Men olma yeyapman."
+ },
+ {
+  "id": "ru-050",
+  "deck": "ru-food",
+  "term": "бана́н",
+  "uz": "banan",
+  "phon": "ba-NAN",
+  "example": "Бана́ны сла́дкие.",
+  "exampleUz": "Bananlar shirin."
+ },
+ {
+  "id": "ru-051",
+  "deck": "ru-food",
+  "term": "виногра́д",
+  "uz": "uzum",
+  "phon": "vi-na-GRAT",
+  "example": "Виногра́д из Узбекиста́на о́чень вку́сный.",
+  "exampleUz": "O'zbekiston uzumi juda mazali."
+ },
+ {
+  "id": "ru-052",
+  "deck": "ru-food",
+  "term": "арбу́з",
+  "uz": "tarvuz",
+  "phon": "ar-BUS",
+  "example": "Арбу́з больно́й и сла́дкий.",
+  "exampleUz": "Tarvuz katta va shirin."
+ },
+ {
+  "id": "ru-053",
+  "deck": "ru-food",
+  "term": "ды́ня",
+  "uz": "qovun",
+  "phon": "DY-nya",
+  "example": "Ды́ня па́хнет мёдом.",
+  "exampleUz": "Qovun asal hidi keladi."
+ },
+ {
+  "id": "ru-054",
+  "deck": "ru-food",
+  "term": "лимо́н",
+  "uz": "limon",
+  "phon": "li-MON",
+  "example": "Чай с лимо́ном.",
+  "exampleUz": "Limonli choy."
+ },
+ {
+  "id": "ru-055",
+  "deck": "ru-food",
+  "term": "сок",
+  "uz": "sharbat",
+  "phon": "sok",
+  "example": "Стака́н со́ка, пожа́луйста.",
+  "exampleUz": "Bir stakan sharbat, iltimos."
+ },
+ {
+  "id": "ru-056",
+  "deck": "ru-food",
+  "term": "ка́ша",
+  "uz": "bo'tqa",
+  "phon": "KA-sha",
+  "example": "Де́ти едя́т ка́шу на за́втрак.",
+  "exampleUz": "Bolalar nonushtaga bo'tqa yeydi."
+ },
+ {
+  "id": "ru-057",
+  "deck": "ru-food",
+  "term": "макаро́ны",
+  "uz": "makaron",
+  "phon": "ma-ka-RO-ny",
+  "example": "Макаро́ны с мя́сом.",
+  "exampleUz": "Go'shtli makaron."
+ },
+ {
+  "id": "ru-058",
+  "deck": "ru-food",
+  "term": "пельме́ни",
+  "uz": "pelmen",
+  "phon": "pil-ME-ni",
+  "example": "Пельме́ни ва́рятся де́сять мину́т.",
+  "exampleUz": "Pelmen o'n daqiqa qaynaydi."
+ },
+ {
+  "id": "ru-059",
+  "deck": "ru-food",
+  "term": "плов",
+  "uz": "palov",
+  "phon": "plof",
+  "example": "Плов гото́вят в казане́.",
+  "exampleUz": "Palov qozonda pishiriladi."
+ },
+ {
+  "id": "ru-060",
+  "deck": "ru-food",
+  "term": "лепёшка",
+  "uz": "non (lepyoshka)",
+  "phon": "li-PYOSH-ka",
+  "example": "Све́жая лепёшка с сеза́мом.",
+  "exampleUz": "Yangi kunjutli non."
+ },
+ {
+  "id": "ru-061",
+  "deck": "ru-home",
+  "term": "дом",
+  "uz": "uy, bino",
+  "phon": "dom",
+  "example": "Наш дом большо́й.",
+  "exampleUz": "Bizning uyimiz katta."
+ },
+ {
+  "id": "ru-062",
+  "deck": "ru-home",
+  "term": "ко́мната",
+  "uz": "xona",
+  "phon": "KOM-na-ta",
+  "example": "В ко́мнате чи́сто.",
+  "exampleUz": "Xonada toza."
+ },
+ {
+  "id": "ru-063",
+  "deck": "ru-home",
+  "term": "кварти́ра",
+  "uz": "kvartira",
+  "phon": "kvar-TI-ra",
+  "example": "Мы живём в кварти́ре.",
+  "exampleUz": "Biz kvartirada yashaymiz."
+ },
+ {
+  "id": "ru-064",
+  "deck": "ru-home",
+  "term": "ку́хня",
+  "uz": "oshxona",
+  "phon": "KUX-nya",
+  "example": "Ма́ма на ку́хне.",
+  "exampleUz": "Onam oshxonada."
+ },
+ {
+  "id": "ru-065",
+  "deck": "ru-home",
+  "term": "дверь",
+  "uz": "eshik",
+  "phon": "dver",
+  "example": "Закро́йте дверь, пожа́луйста.",
+  "exampleUz": "Eshikni yoping, iltimos."
+ },
+ {
+  "id": "ru-066",
+  "deck": "ru-home",
+  "term": "окно́",
+  "uz": "deraza",
+  "phon": "ak-NO",
+  "example": "Откро́йте окно́.",
+  "exampleUz": "Derazani oching."
+ },
+ {
+  "id": "ru-067",
+  "deck": "ru-home",
+  "term": "стол",
+  "uz": "stol",
+  "phon": "stol",
+  "example": "Кни́га на столе́.",
+  "exampleUz": "Kitob stolda."
+ },
+ {
+  "id": "ru-068",
+  "deck": "ru-home",
+  "term": "стул",
+  "uz": "stul",
+  "phon": "stul",
+  "example": "Сади́тесь на стул.",
+  "exampleUz": "Stulga o'tiring."
+ },
+ {
+  "id": "ru-069",
+  "deck": "ru-home",
+  "term": "крова́ть",
+  "uz": "karavot",
+  "phon": "kra-VAT",
+  "example": "Крова́ть в спа́льне.",
+  "exampleUz": "Karavot yotoqxonada."
+ },
+ {
+  "id": "ru-070",
+  "deck": "ru-home",
+  "term": "дива́н",
+  "uz": "divan",
+  "phon": "di-VAN",
+  "example": "Дива́н мя́гкий.",
+  "exampleUz": "Divan yumshoq."
+ },
+ {
+  "id": "ru-071",
+  "deck": "ru-home",
+  "term": "шкаф",
+  "uz": "shkaf",
+  "phon": "shkaf",
+  "example": "Оде́жда в шкафу́.",
+  "exampleUz": "Kiyimlar shkafda."
+ },
+ {
+  "id": "ru-072",
+  "deck": "ru-home",
+  "term": "ла́мпа",
+  "uz": "lampa",
+  "phon": "LAM-pa",
+  "example": "Включи́ ла́мпу.",
+  "exampleUz": "Lampani yoq."
+ },
+ {
+  "id": "ru-073",
+  "deck": "ru-home",
+  "term": "телеви́зор",
+  "uz": "televizor",
+  "phon": "ti-li-VI-zar",
+  "example": "Телеви́зор не рабо́тает.",
+  "exampleUz": "Televizor ishlamayapti."
+ },
+ {
+  "id": "ru-074",
+  "deck": "ru-home",
+  "term": "холоди́льник",
+  "uz": "muzlatgich",
+  "phon": "xa-la-DIL-nik",
+  "example": "Молоко́ в холоди́льнике.",
+  "exampleUz": "Sut muzlatgichda."
+ },
+ {
+  "id": "ru-075",
+  "deck": "ru-home",
+  "term": "ковёр",
+  "uz": "gilam",
+  "phon": "ka-VYOR",
+  "example": "На полу́ лежи́т ковёр.",
+  "exampleUz": "Polda gilam yotibdi."
+ },
+ {
+  "id": "ru-076",
+  "deck": "ru-home",
+  "term": "ключ",
+  "uz": "kalit",
+  "phon": "klyuch",
+  "example": "Где мой ключ?",
+  "exampleUz": "Kalitim qani?"
+ },
+ {
+  "id": "ru-077",
+  "deck": "ru-home",
+  "term": "пол",
+  "uz": "pol",
+  "phon": "pol",
+  "example": "Пол чи́стый.",
+  "exampleUz": "Pol toza."
+ },
+ {
+  "id": "ru-078",
+  "deck": "ru-home",
+  "term": "стена́",
+  "uz": "devor",
+  "phon": "sti-NA",
+  "example": "На стене́ виси́т карти́на.",
+  "exampleUz": "Devorda rasm osilgan."
+ },
+ {
+  "id": "ru-079",
+  "deck": "ru-home",
+  "term": "потоло́к",
+  "uz": "shift",
+  "phon": "pa-ta-LOK",
+  "example": "Потоло́к высо́кий.",
+  "exampleUz": "Shift baland."
+ },
+ {
+  "id": "ru-080",
+  "deck": "ru-home",
+  "term": "ва́нная",
+  "uz": "vannaxona",
+  "phon": "VAN-na-ya",
+  "example": "Ва́нная сле́ва.",
+  "exampleUz": "Vannaxona chap tomonda."
+ },
+ {
+  "id": "ru-081",
+  "deck": "ru-home",
+  "term": "туале́т",
+  "uz": "hojatxona",
+  "phon": "tu-a-LET",
+  "example": "Где туале́т?",
+  "exampleUz": "Hojatxona qayerda?"
+ },
+ {
+  "id": "ru-082",
+  "deck": "ru-home",
+  "term": "посу́да",
+  "uz": "idish-tovoq",
+  "phon": "pa-SU-da",
+  "example": "Я мо́ю посу́ду.",
+  "exampleUz": "Men idish yuvayapman."
+ },
+ {
+  "id": "ru-083",
+  "deck": "ru-home",
+  "term": "ло́жка",
+  "uz": "qoshiq",
+  "phon": "LOSH-ka",
+  "example": "Су́повая ло́жка.",
+  "exampleUz": "Sho'rva qoshig'i."
+ },
+ {
+  "id": "ru-084",
+  "deck": "ru-home",
+  "term": "ви́лка",
+  "uz": "sanchqi",
+  "phon": "VIL-ka",
+  "example": "Ви́лка и нож.",
+  "exampleUz": "Sanchqi va pichoq."
+ },
+ {
+  "id": "ru-085",
+  "deck": "ru-home",
+  "term": "нож",
+  "uz": "pichoq",
+  "phon": "nosh",
+  "example": "Нож о́стрый.",
+  "exampleUz": "Pichoq o'tkir."
+ },
+ {
+  "id": "ru-086",
+  "deck": "ru-home",
+  "term": "таре́лка",
+  "uz": "likopcha",
+  "phon": "ta-REL-ka",
+  "example": "Ча́шка и таре́лка.",
+  "exampleUz": "Piyola va likopcha."
+ },
+ {
+  "id": "ru-087",
+  "deck": "ru-home",
+  "term": "ча́шка",
+  "uz": "piyola",
+  "phon": "CHASH-ka",
+  "example": "Ча́шка ча́я.",
+  "exampleUz": "Bir piyola choy."
+ },
+ {
+  "id": "ru-088",
+  "deck": "ru-home",
+  "term": "ча́йник",
+  "uz": "choynak",
+  "phon": "CHAY-nik",
+  "example": "Ча́йник ки́пит.",
+  "exampleUz": "Choynak qaynayapti."
+ },
+ {
+  "id": "ru-089",
+  "deck": "ru-home",
+  "term": "мы́ло",
+  "uz": "sovun",
+  "phon": "MY-la",
+  "example": "Возьми́ мы́ло.",
+  "exampleUz": "Sovunni ol."
+ },
+ {
+  "id": "ru-090",
+  "deck": "ru-home",
+  "term": "полоте́нце",
+  "uz": "sochiq",
+  "phon": "pa-la-TEN-tse",
+  "example": "Чи́стое полоте́нце.",
+  "exampleUz": "Toza sochiq."
+ },
+ {
+  "id": "ru-091",
+  "deck": "ru-home",
+  "term": "одея́ло",
+  "uz": "ko'rpa",
+  "phon": "a-di-YA-la",
+  "example": "Тёплое одея́ло.",
+  "exampleUz": "Issiq ko'rpa."
+ },
+ {
+  "id": "ru-092",
+  "deck": "ru-home",
+  "term": "поду́шка",
+  "uz": "yostiq",
+  "phon": "pa-DUSH-ka",
+  "example": "Поду́шка мя́гкая.",
+  "exampleUz": "Yostiq yumshoq."
+ },
+ {
+  "id": "ru-093",
+  "deck": "ru-body",
+  "term": "голова́",
+  "uz": "bosh",
+  "phon": "ga-la-VA",
+  "example": "У меня́ боли́т голова́.",
+  "exampleUz": "Boshim og'riyapti."
+ },
+ {
+  "id": "ru-094",
+  "deck": "ru-body",
+  "term": "рука́",
+  "uz": "qo'l",
+  "phon": "ru-KA",
+  "example": "Пра́вая рука́ боли́т.",
+  "exampleUz": "O'ng qo'lim og'riyapti."
+ },
+ {
+  "id": "ru-095",
+  "deck": "ru-body",
+  "term": "нога́",
+  "uz": "oyoq",
+  "phon": "na-GA",
+  "example": "Нога́ боли́т.",
+  "exampleUz": "Oyog'im og'riyapti."
+ },
+ {
+  "id": "ru-096",
+  "deck": "ru-body",
+  "term": "глаз",
+  "uz": "ko'z",
+  "phon": "glas",
+  "example": "У неё́ кари́е глаза́.",
+  "exampleUz": "Uning ko'zlari qora."
+ },
+ {
+  "id": "ru-097",
+  "deck": "ru-body",
+  "term": "нос",
+  "uz": "burun",
+  "phon": "nos",
+  "example": "Нос закры́т.",
+  "exampleUz": "Burnim bitgan."
+ },
+ {
+  "id": "ru-098",
+  "deck": "ru-body",
+  "term": "рот",
+  "uz": "og'iz",
+  "phon": "rot",
+  "example": "Откро́йте рот.",
+  "exampleUz": "Og'zingizni oching."
+ },
+ {
+  "id": "ru-099",
+  "deck": "ru-body",
+  "term": "у́хо",
+  "uz": "quloq",
+  "phon": "U-xa",
+  "example": "У́хо боли́т.",
+  "exampleUz": "Quloqim og'riyapti."
+ },
+ {
+  "id": "ru-100",
+  "deck": "ru-body",
+  "term": "зуб",
+  "uz": "tish",
+  "phon": "zup",
+  "example": "Зуб боли́т.",
+  "exampleUz": "Tishim og'riyapti."
+ },
+ {
+  "id": "ru-101",
+  "deck": "ru-body",
+  "term": "спина́",
+  "uz": "bel, orqa",
+  "phon": "spi-NA",
+  "example": "Спина́ боли́т.",
+  "exampleUz": "Belim og'riyapti."
+ },
+ {
+  "id": "ru-102",
+  "deck": "ru-body",
+  "term": "живо́т",
+  "uz": "qorin",
+  "phon": "ji-VOT",
+  "example": "У ребёнка боли́т живо́т.",
+  "exampleUz": "Bolaning qorni og'riyapti."
+ },
+ {
+  "id": "ru-103",
+  "deck": "ru-body",
+  "term": "се́рдце",
+  "uz": "yurak",
+  "phon": "SER-tse",
+  "example": "Наконе́ц-то я завоева́ла его́ се́рдце.",
+  "exampleUz": "Nihoyat men uning yuragini zabt etdim."
+ },
+ {
+  "id": "ru-104",
+  "deck": "ru-body",
+  "term": "го́рло",
+  "uz": "tomoq",
+  "phon": "GOR-la",
+  "example": "У меня́ боли́т го́рло.",
+  "exampleUz": "Tomog'im og'riyapti."
+ },
+ {
+  "id": "ru-105",
+  "deck": "ru-body",
+  "term": "лицо́",
+  "uz": "yuz",
+  "phon": "li-TSO",
+  "example": "У неё́ до́брое лицо́.",
+  "exampleUz": "Uning yuzi mehribon."
+ },
+ {
+  "id": "ru-106",
+  "deck": "ru-body",
+  "term": "во́лосы",
+  "uz": "soch",
+  "phon": "VO-la-sy",
+  "example": "У неё́ дли́нные во́лосы.",
+  "exampleUz": "Uning sochlari uzun."
+ },
+ {
+  "id": "ru-107",
+  "deck": "ru-body",
+  "term": "па́лец",
+  "uz": "barmoq",
+  "phon": "PA-lets",
+  "example": "Большо́й па́лец.",
+  "exampleUz": "Bosh barmoq."
+ },
+ {
+  "id": "ru-108",
+  "deck": "ru-body",
+  "term": "врач",
+  "uz": "shifokor",
+  "phon": "vrach",
+  "example": "Врач при́нимает с девяти́ часо́в.",
+  "exampleUz": "Shifokor soat to'qqizdan qabul qiladi."
+ },
+ {
+  "id": "ru-109",
+  "deck": "ru-body",
+  "term": "больни́ца",
+  "uz": "kasalxona",
+  "phon": "bal-NI-tsa",
+  "example": "Больни́ца недалеко́.",
+  "exampleUz": "Kasalxona uzoq emas."
+ },
+ {
+  "id": "ru-110",
+  "deck": "ru-body",
+  "term": "апте́ка",
+  "uz": "dorixona",
+  "phon": "ap-TE-ka",
+  "example": "Апте́ка на углу́.",
+  "exampleUz": "Dorixona burchakda."
+ },
+ {
+  "id": "ru-111",
+  "deck": "ru-body",
+  "term": "лека́рство",
+  "uz": "dori",
+  "phon": "li-KAR-stva",
+  "example": "Принима́йте лека́рство три ра́за в день.",
+  "exampleUz": "Dorini kuniga uch marta iching."
+ },
+ {
+  "id": "ru-112",
+  "deck": "ru-body",
+  "term": "боль",
+  "uz": "og'riq",
+  "phon": "bol",
+  "example": "У меня́ си́льная боль.",
+  "exampleUz": "Menda kuchli og'riq bor."
+ },
+ {
+  "id": "ru-113",
+  "deck": "ru-body",
+  "term": "температу́ра",
+  "uz": "harorat, isitma",
+  "phon": "tim-pi-ra-TU-ra",
+  "example": "У ребёнка высо́кая температу́ра.",
+  "exampleUz": "Bolada isitma baland."
+ },
+ {
+  "id": "ru-114",
+  "deck": "ru-body",
+  "term": "ка́шель",
+  "uz": "yo'tal",
+  "phon": "KA-shil",
+  "example": "У меня́ ка́шель.",
+  "exampleUz": "Yo'talim bor."
+ },
+ {
+  "id": "ru-115",
+  "deck": "ru-body",
+  "term": "на́сморк",
+  "uz": "burun bitishi, shamollash",
+  "phon": "NAS-mark",
+  "example": "У нас на́сморк.",
+  "exampleUz": "Bizda burun bitgan."
+ },
+ {
+  "id": "ru-116",
+  "deck": "ru-body",
+  "term": "здоро́вье",
+  "uz": "sog'liq",
+  "phon": "zda-ROV-ye",
+  "example": "Здоро́вье са́мое гла́вное.",
+  "exampleUz": "Sog'liq eng muhimi."
+ },
+ {
+  "id": "ru-117",
+  "deck": "ru-body",
+  "term": "больно́й",
+  "uz": "kasal",
+  "phon": "bal-NOY",
+  "example": "Я сего́дня больна́.",
+  "exampleUz": "Men bugun kasalman."
+ },
+ {
+  "id": "ru-118",
+  "deck": "ru-body",
+  "term": "здоро́вый",
+  "uz": "sog'lom",
+  "phon": "zda-ROV-yy",
+  "example": "Ребёнок здоро́в.",
+  "exampleUz": "Bola sog'lom."
+ },
+ {
+  "id": "ru-119",
+  "deck": "ru-body",
+  "term": "табле́тка",
+  "uz": "tabletka",
+  "phon": "tab-LET-ka",
+  "example": "Одна́ табле́тка у́тром.",
+  "exampleUz": "Ertalab bitta tabletka."
+ },
+ {
+  "id": "ru-120",
+  "deck": "ru-body",
+  "term": "реце́пт",
+  "uz": "retsept",
+  "phon": "ri-TSEPT",
+  "example": "Вот реце́пт врача́.",
+  "exampleUz": "Mana shifokor retsepti."
+ },
+ {
+  "id": "ru-121",
+  "deck": "ru-body",
+  "term": "давле́ние",
+  "uz": "qon bosimi",
+  "phon": "dav-LE-ni-ye",
+  "example": "У меня́ высо́кое давле́ние.",
+  "exampleUz": "Qon bosimim baland."
+ },
+ {
+  "id": "ru-122",
+  "deck": "ru-body",
+  "term": "аллерги́я",
+  "uz": "allergiya",
+  "phon": "al-lir-GI-ya",
+  "example": "У меня́ аллерги́я на пыль.",
+  "exampleUz": "Menda changga allergiya bor."
+ },
+ {
+  "id": "ru-123",
+  "deck": "ru-city",
+  "term": "го́род",
+  "uz": "shahar",
+  "phon": "GO-rat",
+  "example": "Ташке́нт большо́й го́род.",
+  "exampleUz": "Toshkent katta shahar."
+ },
+ {
+  "id": "ru-124",
+  "deck": "ru-city",
+  "term": "у́лица",
+  "uz": "ko'cha",
+  "phon": "U-li-tsa",
+  "example": "Э́та у́лица дли́нная.",
+  "exampleUz": "Bu ko'cha uzun."
+ },
+ {
+  "id": "ru-125",
+  "deck": "ru-city",
+  "term": "доро́га",
+  "uz": "yo'l",
+  "phon": "da-RO-ga",
+  "example": "Доро́га занима́ет час.",
+  "exampleUz": "Yo'l bir soat oladi."
+ },
+ {
+  "id": "ru-126",
+  "deck": "ru-city",
+  "term": "магази́н",
+  "uz": "do'kon",
+  "phon": "ma-ga-ZIN",
+  "example": "Магази́н откры́т до девяти́.",
+  "exampleUz": "Do'kon to'qqizgacha ochiq."
+ },
+ {
+  "id": "ru-127",
+  "deck": "ru-city",
+  "term": "ры́нок",
+  "uz": "bozor",
+  "phon": "RY-nak",
+  "example": "Я иду́ на ры́нок.",
+  "exampleUz": "Men bozorga ketyapman."
+ },
+ {
+  "id": "ru-128",
+  "deck": "ru-city",
+  "term": "шко́ла",
+  "uz": "maktab",
+  "phon": "SHKO-la",
+  "example": "Шко́ла ря́дом.",
+  "exampleUz": "Maktab yonida."
+ },
+ {
+  "id": "ru-129",
+  "deck": "ru-city",
+  "term": "банк",
+  "uz": "bank",
+  "phon": "bank",
+  "example": "Банк закры́т.",
+  "exampleUz": "Bank yopiq."
+ },
+ {
+  "id": "ru-130",
+  "deck": "ru-city",
+  "term": "парк",
+  "uz": "bog', park",
+  "phon": "park",
+  "example": "Мы гуля́ем в па́рке.",
+  "exampleUz": "Biz parkda sayr qilamiz."
+ },
+ {
+  "id": "ru-131",
+  "deck": "ru-city",
+  "term": "мече́ть",
+  "uz": "masjid",
+  "phon": "mi-CHET",
+  "example": "Мече́ть о́чень краси́вая.",
+  "exampleUz": "Masjid juda chiroyli."
+ },
+ {
+  "id": "ru-132",
+  "deck": "ru-city",
+  "term": "остано́вка",
+  "uz": "bekat",
+  "phon": "as-ta-NOV-ka",
+  "example": "Где остано́вка авто́буса?",
+  "exampleUz": "Avtobus bekati qayerda?"
+ },
+ {
+  "id": "ru-133",
+  "deck": "ru-city",
+  "term": "авто́бус",
+  "uz": "avtobus",
+  "phon": "af-TO-bus",
+  "example": "Авто́бус идёт в центр.",
+  "exampleUz": "Avtobus markazga boradi."
+ },
+ {
+  "id": "ru-134",
+  "deck": "ru-city",
+  "term": "метро́",
+  "uz": "metro",
+  "phon": "mit-RO",
+  "example": "Я е́зжу на метро́.",
+  "exampleUz": "Men metroda qatnayman."
+ },
+ {
+  "id": "ru-135",
+  "deck": "ru-city",
+  "term": "такси́",
+  "uz": "taksi",
+  "phon": "tak-SI",
+  "example": "Вы́зовите такси́, пожа́луйста.",
+  "exampleUz": "Iltimos, taksi chaqiring."
+ },
+ {
+  "id": "ru-136",
+  "deck": "ru-city",
+  "term": "по́езд",
+  "uz": "poyezd",
+  "phon": "PO-yist",
+  "example": "По́езд отправля́ется в шесть.",
+  "exampleUz": "Poyezd oltida jo'naydi."
+ },
+ {
+  "id": "ru-137",
+  "deck": "ru-city",
+  "term": "вокза́л",
+  "uz": "vokzal",
+  "phon": "vag-ZAL",
+  "example": "Же́лезнодоро́жный вокза́л.",
+  "exampleUz": "Temir yo'l vokzali."
+ },
+ {
+  "id": "ru-138",
+  "deck": "ru-city",
+  "term": "аэропо́рт",
+  "uz": "aeroport",
+  "phon": "a-e-ra-PORT",
+  "example": "Аэропо́рт далеко́.",
+  "exampleUz": "Aeroport uzoqda."
+ },
+ {
+  "id": "ru-139",
+  "deck": "ru-city",
+  "term": "мост",
+  "uz": "ko'prik",
+  "phon": "most",
+  "example": "Мост че́рез реку́.",
+  "exampleUz": "Daryo ustidagi ko'prik."
+ },
+ {
+  "id": "ru-140",
+  "deck": "ru-city",
+  "term": "пло́щадь",
+  "uz": "maydon",
+  "phon": "PLO-shchat",
+  "example": "Гла́вная пло́щадь.",
+  "exampleUz": "Bosh maydon."
+ },
+ {
+  "id": "ru-141",
+  "deck": "ru-city",
+  "term": "перекрёсток",
+  "uz": "chorraha",
+  "phon": "pi-ri-KRYO-stak",
+  "example": "На перекрёстке поверни́те напра́во.",
+  "exampleUz": "Chorrahada o'ngga buring."
+ },
+ {
+  "id": "ru-142",
+  "deck": "ru-city",
+  "term": "светофо́р",
+  "uz": "svetofor",
+  "phon": "sve-ta-FOR",
+  "example": "Светофо́р кра́сный.",
+  "exampleUz": "Svetofor qizil."
+ },
+ {
+  "id": "ru-143",
+  "deck": "ru-city",
+  "term": "рестора́н",
+  "uz": "restoran",
+  "phon": "ris-ta-RAN",
+  "example": "Рестора́н на втором́ этаже́.",
+  "exampleUz": "Restoran ikkinchi qavatda."
+ },
+ {
+  "id": "ru-144",
+  "deck": "ru-city",
+  "term": "кафе́",
+  "uz": "kafe",
+  "phon": "ka-FE",
+  "example": "Кафе́ рабо́тает до по́лночи.",
+  "exampleUz": "Kafe yarim tungacha ishlaydi."
+ },
+ {
+  "id": "ru-145",
+  "deck": "ru-city",
+  "term": "по́чта",
+  "uz": "pochta",
+  "phon": "POCH-ta",
+  "example": "Мне на по́чту.",
+  "exampleUz": "Menga pochtaga kerak."
+ },
+ {
+  "id": "ru-146",
+  "deck": "ru-city",
+  "term": "музе́й",
+  "uz": "muzey",
+  "phon": "mu-ZEY",
+  "example": "Музе́й закры́т в понеде́льник.",
+  "exampleUz": "Muzey dushanba kuni yopiq."
+ },
+ {
+  "id": "ru-147",
+  "deck": "ru-city",
+  "term": "теа́тр",
+  "uz": "teatr",
+  "phon": "ti-ATR",
+  "example": "Мы идём в теа́тр.",
+  "exampleUz": "Biz teatrga ketyapmiz."
+ },
+ {
+  "id": "ru-148",
+  "deck": "ru-city",
+  "term": "гости́ница",
+  "uz": "mehmonxona",
+  "phon": "gas-TI-ni-tsa",
+  "example": "Гости́ница в це́нтре.",
+  "exampleUz": "Mehmonxona markazda."
+ },
+ {
+  "id": "ru-149",
+  "deck": "ru-city",
+  "term": "маши́на",
+  "uz": "mashina",
+  "phon": "ma-SHI-na",
+  "example": "Маши́на стои́т во дворе́.",
+  "exampleUz": "Mashina hovlida turibdi."
+ },
+ {
+  "id": "ru-150",
+  "deck": "ru-city",
+  "term": "велосипе́д",
+  "uz": "velosiped",
+  "phon": "vi-la-si-PET",
+  "example": "Ребёнок е́дет на велосипе́де.",
+  "exampleUz": "Bola velosipedda ketyapti."
+ },
+ {
+  "id": "ru-151",
+  "deck": "ru-city",
+  "term": "биле́т",
+  "uz": "chipta",
+  "phon": "bi-LET",
+  "example": "Оди́н биле́т до це́нтра.",
+  "exampleUz": "Markazgacha bitta chipta."
+ },
+ {
+  "id": "ru-152",
+  "deck": "ru-city",
+  "term": "центр",
+  "uz": "markaz",
+  "phon": "tsentr",
+  "example": "Центр го́рода.",
+  "exampleUz": "Shahar markazi."
+ },
+ {
+  "id": "ru-153",
+  "deck": "ru-time",
+  "term": "день",
+  "uz": "kun",
+  "phon": "den",
+  "example": "До́брый день!",
+  "exampleUz": "Xayrli kun!"
+ },
+ {
+  "id": "ru-154",
+  "deck": "ru-time",
+  "term": "ночь",
+  "uz": "tun",
+  "phon": "noch",
+  "example": "Споко́йной но́чи!",
+  "exampleUz": "Xayrli tun!"
+ },
+ {
+  "id": "ru-155",
+  "deck": "ru-time",
+  "term": "у́тро",
+  "uz": "ertalab",
+  "phon": "U-tra",
+  "example": "До́брое у́тро!",
+  "exampleUz": "Xayrli tong!"
+ },
+ {
+  "id": "ru-156",
+  "deck": "ru-time",
+  "term": "ве́чер",
+  "uz": "kechqurun",
+  "phon": "VE-chir",
+  "example": "До́брый ве́чер!",
+  "exampleUz": "Xayrli kech!"
+ },
+ {
+  "id": "ru-157",
+  "deck": "ru-time",
+  "term": "сего́дня",
+  "uz": "bugun",
+  "phon": "si-VOD-nya",
+  "example": "Я гада́л, поя́вишься ли ты сего́дня.",
+  "exampleUz": "Bugun kelasanmi, deb o'ylab yurgandim."
+ },
+ {
+  "id": "ru-158",
+  "deck": "ru-time",
+  "term": "вчера́",
+  "uz": "kecha",
+  "phon": "fchi-RA",
+  "example": "Вчера́ я бы́ла до́ма.",
+  "exampleUz": "Kecha men uyda edim."
+ },
+ {
+  "id": "ru-159",
+  "deck": "ru-time",
+  "term": "за́втра",
+  "uz": "ertaga",
+  "phon": "ZAF-tra",
+  "example": "За́втра я иду́ к врачу́.",
+  "exampleUz": "Ertaga shifokorga boraman."
+ },
+ {
+  "id": "ru-160",
+  "deck": "ru-time",
+  "term": "неде́ля",
+  "uz": "hafta",
+  "phon": "ni-DE-lya",
+  "example": "На э́той неде́ле.",
+  "exampleUz": "Shu haftada."
+ },
+ {
+  "id": "ru-161",
+  "deck": "ru-time",
+  "term": "ме́сяц",
+  "uz": "oy (vaqt)",
+  "phon": "ME-syats",
+  "example": "Че́рез ме́сяц.",
+  "exampleUz": "Bir oydan keyin."
+ },
+ {
+  "id": "ru-162",
+  "deck": "ru-time",
+  "term": "год",
+  "uz": "yil",
+  "phon": "got",
+  "example": "Мне три́дцать лет, я учу́ ру́сский год.",
+  "exampleUz": "Men bir yildan beri rus tilini o'rganyapman."
+ },
+ {
+  "id": "ru-163",
+  "deck": "ru-time",
+  "term": "час",
+  "uz": "soat",
+  "phon": "chas",
+  "example": "Прошёл час.",
+  "exampleUz": "Bir soat o'tdi."
+ },
+ {
+  "id": "ru-164",
+  "deck": "ru-time",
+  "term": "мину́та",
+  "uz": "daqiqa",
+  "phon": "mi-NU-ta",
+  "example": "Подожди́те одну́ мину́ту.",
+  "exampleUz": "Bir daqiqa kuting."
+ },
+ {
+  "id": "ru-165",
+  "deck": "ru-time",
+  "term": "секу́нда",
+  "uz": "soniya",
+  "phon": "si-KUN-da",
+  "example": "Одну́ секу́нду.",
+  "exampleUz": "Bir soniya."
+ },
+ {
+  "id": "ru-166",
+  "deck": "ru-time",
+  "term": "сейча́с",
+  "uz": "hozir",
+  "phon": "si-CHAS",
+  "example": "Сейча́с три часа́.",
+  "exampleUz": "Hozir soat uch."
+ },
+ {
+  "id": "ru-167",
+  "deck": "ru-time",
+  "term": "пото́м",
+  "uz": "keyin",
+  "phon": "pa-TOM",
+  "example": "Снача́ла чай, пото́м суп.",
+  "exampleUz": "Avval choy, keyin sho'rva."
+ },
+ {
+  "id": "ru-168",
+  "deck": "ru-time",
+  "term": "снача́ла",
+  "uz": "avval",
+  "phon": "sna-CHA-la",
+  "example": "Снача́ла я у́жинаю.",
+  "exampleUz": "Avval men kechki ovqat qilaman."
+ },
+ {
+  "id": "ru-169",
+  "deck": "ru-time",
+  "term": "всегда́",
+  "uz": "doim",
+  "phon": "fsig-DA",
+  "example": "Мне всегда́ бо́льше нра́вились таи́нственные персона́жи.",
+  "exampleUz": "Menga har doim sirli qahramonlar ko'proq yoqqan."
+ },
+ {
+  "id": "ru-170",
+  "deck": "ru-time",
+  "term": "никогда́",
+  "uz": "hech qachon",
+  "phon": "ni-kag-DA",
+  "example": "Я никогда́ не опа́здываю.",
+  "exampleUz": "Men hech qachon kechikmayman."
+ },
+ {
+  "id": "ru-171",
+  "deck": "ru-time",
+  "term": "ча́сто",
+  "uz": "tez-tez",
+  "phon": "CHAS-ta",
+  "example": "Мы ча́сто гуля́ем.",
+  "exampleUz": "Biz tez-tez sayr qilamiz."
+ },
+ {
+  "id": "ru-172",
+  "deck": "ru-time",
+  "term": "иногда́",
+  "uz": "ba'zan",
+  "phon": "i-nag-DA",
+  "example": "Иногда́ я гото́вю плов.",
+  "exampleUz": "Ba'zan men palov pishiraman."
+ },
+ {
+  "id": "ru-173",
+  "deck": "ru-time",
+  "term": "понеде́льник",
+  "uz": "dushanba",
+  "phon": "pa-ni-DEL-nik",
+  "example": "В понеде́льник я рабо́таю.",
+  "exampleUz": "Dushanba kuni men ishlayman."
+ },
+ {
+  "id": "ru-174",
+  "deck": "ru-time",
+  "term": "вто́рник",
+  "uz": "seshanba",
+  "phon": "FTOR-nik",
+  "example": "Во вто́рник заня́тие.",
+  "exampleUz": "Seshanba kuni dars bor."
+ },
+ {
+  "id": "ru-175",
+  "deck": "ru-time",
+  "term": "среда́",
+  "uz": "chorshanba",
+  "phon": "sri-DA",
+  "example": "В сре́ду я до́ма.",
+  "exampleUz": "Chorshanba kuni men uydaman."
+ },
+ {
+  "id": "ru-176",
+  "deck": "ru-time",
+  "term": "четве́рг",
+  "uz": "payshanba",
+  "phon": "chit-VERK",
+  "example": "В четве́рг приду́т го́сти.",
+  "exampleUz": "Payshanba kuni mehmonlar keladi."
+ },
+ {
+  "id": "ru-177",
+  "deck": "ru-time",
+  "term": "пя́тница",
+  "uz": "juma",
+  "phon": "PYAT-ni-tsa",
+  "example": "В пя́тницу мы в мече́ти.",
+  "exampleUz": "Juma kuni biz masjiddamiz."
+ },
+ {
+  "id": "ru-178",
+  "deck": "ru-time",
+  "term": "суббо́та",
+  "uz": "shanba",
+  "phon": "su-BO-ta",
+  "example": "В суббо́ту я отдыха́ю.",
+  "exampleUz": "Shanba kuni men dam olaman."
+ },
+ {
+  "id": "ru-179",
+  "deck": "ru-time",
+  "term": "воскресе́нье",
+  "uz": "yakshanba",
+  "phon": "vas-kri-SEN-ye",
+  "example": "В воскресе́нье мы у ба́бушки.",
+  "exampleUz": "Yakshanba kuni biz buvinikidamiz."
+ },
+ {
+  "id": "ru-180",
+  "deck": "ru-time",
+  "term": "весна́",
+  "uz": "bahor",
+  "phon": "vis-NA",
+  "example": "Весно́й тепло́.",
+  "exampleUz": "Bahorda iliq."
+ },
+ {
+  "id": "ru-181",
+  "deck": "ru-time",
+  "term": "ле́то",
+  "uz": "yoz",
+  "phon": "LE-ta",
+  "example": "Ле́том о́чень жа́рко.",
+  "exampleUz": "Yozda juda issiq."
+ },
+ {
+  "id": "ru-182",
+  "deck": "ru-time",
+  "term": "о́сень",
+  "uz": "kuz",
+  "phon": "O-sin",
+  "example": "О́сенью мно́го фру́ктов.",
+  "exampleUz": "Kuzda meva ko'p."
+ },
+ {
+  "id": "ru-183",
+  "deck": "ru-time",
+  "term": "зима́",
+  "uz": "qish",
+  "phon": "zi-MA",
+  "example": "Зимо́й хо́лодно.",
+  "exampleUz": "Qishda sovuq."
+ },
+ {
+  "id": "ru-184",
+  "deck": "ru-time",
+  "term": "вре́мя",
+  "uz": "vaqt",
+  "phon": "VRE-mya",
+  "example": "Она́ была́ краси́вой в своё вре́мя.",
+  "exampleUz": "U o'z davrida go'zal edi."
+ },
+ {
+  "id": "ru-185",
+  "deck": "ru-time",
+  "term": "ра́но",
+  "uz": "erta",
+  "phon": "RA-na",
+  "example": "Я встаю́ ра́но.",
+  "exampleUz": "Men erta turaman."
+ },
+ {
+  "id": "ru-186",
+  "deck": "ru-time",
+  "term": "по́здно",
+  "uz": "kech",
+  "phon": "POZ-na",
+  "example": "Уже́ по́здно.",
+  "exampleUz": "Allaqachon kech."
+ },
+ {
+  "id": "ru-187",
+  "deck": "ru-numbers",
+  "term": "ноль",
+  "uz": "nol",
+  "phon": "nol",
+  "example": "Ноль гра́дусов.",
+  "exampleUz": "Nol daraja."
+ },
+ {
+  "id": "ru-188",
+  "deck": "ru-numbers",
+  "term": "оди́н",
+  "uz": "bir",
+  "phon": "a-DIN",
+  "example": "Оди́н чай, пожа́луйста.",
+  "exampleUz": "Bitta choy, iltimos."
+ },
+ {
+  "id": "ru-189",
+  "deck": "ru-numbers",
+  "term": "два",
+  "uz": "ikki",
+  "phon": "dva",
+  "example": "Два биле́та.",
+  "exampleUz": "Ikkita chipta."
+ },
+ {
+  "id": "ru-190",
+  "deck": "ru-numbers",
+  "term": "три",
+  "uz": "uch",
+  "phon": "tri",
+  "example": "Три дня.",
+  "exampleUz": "Uch kun."
+ },
+ {
+  "id": "ru-191",
+  "deck": "ru-numbers",
+  "term": "четы́ре",
+  "uz": "to'rt",
+  "phon": "chi-TY-ri",
+  "example": "Четы́ре челове́ка.",
+  "exampleUz": "To'rt kishi."
+ },
+ {
+  "id": "ru-192",
+  "deck": "ru-numbers",
+  "term": "пять",
+  "uz": "besh",
+  "phon": "pyat",
+  "example": "Я пять лет изуча́л англи́йский язы́к.",
+  "exampleUz": "Men besh yil ingliz tilini o'rganganman."
+ },
+ {
+  "id": "ru-193",
+  "deck": "ru-numbers",
+  "term": "шесть",
+  "uz": "olti",
+  "phon": "shest",
+  "example": "Шесть часо́в.",
+  "exampleUz": "Soat olti."
+ },
+ {
+  "id": "ru-194",
+  "deck": "ru-numbers",
+  "term": "семь",
+  "uz": "yetti",
+  "phon": "sem",
+  "example": "Семь дней.",
+  "exampleUz": "Yetti kun."
+ },
+ {
+  "id": "ru-195",
+  "deck": "ru-numbers",
+  "term": "во́семь",
+  "uz": "sakkiz",
+  "phon": "VO-sim",
+  "example": "Во́семь я́иц.",
+  "exampleUz": "Sakkizta tuxum."
+ },
+ {
+  "id": "ru-196",
+  "deck": "ru-numbers",
+  "term": "де́вять",
+  "uz": "to'qqiz",
+  "phon": "DE-vit",
+  "example": "Де́вять часо́в у́тра.",
+  "exampleUz": "Ertalab soat to'qqiz."
+ },
+ {
+  "id": "ru-197",
+  "deck": "ru-numbers",
+  "term": "де́сять",
+  "uz": "o'n",
+  "phon": "DE-sit",
+  "example": "Де́сять сум.",
+  "exampleUz": "O'n so'm."
+ },
+ {
+  "id": "ru-198",
+  "deck": "ru-numbers",
+  "term": "два́дцать",
+  "uz": "yigirma",
+  "phon": "DVAT-tsat",
+  "example": "Мне два́дцать лет.",
+  "exampleUz": "Men yigirma yoshdaman."
+ },
+ {
+  "id": "ru-199",
+  "deck": "ru-numbers",
+  "term": "три́дцать",
+  "uz": "o'ttiz",
+  "phon": "TRIT-tsat",
+  "example": "Три́дцать дней.",
+  "exampleUz": "O'ttiz kun."
+ },
+ {
+  "id": "ru-200",
+  "deck": "ru-numbers",
+  "term": "пятьдеся́т",
+  "uz": "ellik",
+  "phon": "pit-di-SYAT",
+  "example": "Пятьдеся́т про́центов.",
+  "exampleUz": "Ellik foiz."
+ },
+ {
+  "id": "ru-201",
+  "deck": "ru-numbers",
+  "term": "сто",
+  "uz": "yuz",
+  "phon": "sto",
+  "example": "Сто гра́ммов.",
+  "exampleUz": "Yuz gramm."
+ },
+ {
+  "id": "ru-202",
+  "deck": "ru-numbers",
+  "term": "ты́сяча",
+  "uz": "ming",
+  "phon": "TY-sya-cha",
+  "example": "Ты́сяча сум.",
+  "exampleUz": "Ming so'm."
+ },
+ {
+  "id": "ru-203",
+  "deck": "ru-numbers",
+  "term": "пе́рвый",
+  "uz": "birinchi",
+  "phon": "PER-vyy",
+  "example": "Пе́рвый уро́к.",
+  "exampleUz": "Birinchi dars."
+ },
+ {
+  "id": "ru-204",
+  "deck": "ru-numbers",
+  "term": "второ́й",
+  "uz": "ikkinchi",
+  "phon": "fta-ROY",
+  "example": "Второ́й эта́ж.",
+  "exampleUz": "Ikkinchi qavat."
+ },
+ {
+  "id": "ru-205",
+  "deck": "ru-numbers",
+  "term": "тре́тий",
+  "uz": "uchinchi",
+  "phon": "TRE-tiy",
+  "example": "Тре́тий день.",
+  "exampleUz": "Uchinchi kun."
+ },
+ {
+  "id": "ru-206",
+  "deck": "ru-verbs",
+  "term": "де́лать",
+  "uz": "qilmoq",
+  "phon": "DE-lat",
+  "example": "Что вы де́лаете?",
+  "exampleUz": "Nima qilyapsiz?"
+ },
+ {
+  "id": "ru-207",
+  "deck": "ru-verbs",
+  "term": "говори́ть",
+  "uz": "gapirmoq",
+  "phon": "ga-va-RIT",
+  "example": "Я говорю́ по-ру́сски.",
+  "exampleUz": "Men ruscha gapiraman."
+ },
+ {
+  "id": "ru-208",
+  "deck": "ru-verbs",
+  "term": "чита́ть",
+  "uz": "o'qimoq",
+  "phon": "chi-TAT",
+  "example": "Я чита́ю кни́гу.",
+  "exampleUz": "Men kitob o'qiyapman."
+ },
+ {
+  "id": "ru-209",
+  "deck": "ru-verbs",
+  "term": "писа́ть",
+  "uz": "yozmoq",
+  "phon": "pi-SAT",
+  "example": "Она́ пи́шет письмо́.",
+  "exampleUz": "U xat yozyapti."
+ },
+ {
+  "id": "ru-210",
+  "deck": "ru-verbs",
+  "term": "понима́ть",
+  "uz": "tushunmoq",
+  "phon": "pa-ni-MAT",
+  "example": "Я понима́ю вас.",
+  "exampleUz": "Men sizni tushunaman."
+ },
+ {
+  "id": "ru-211",
+  "deck": "ru-verbs",
+  "term": "знать",
+  "uz": "bilmoq",
+  "phon": "znat",
+  "example": "Я не знал, отку́да э́то пришло́.",
+  "exampleUz": "Bu qayerdan kelganini bilmasdim."
+ },
+ {
+  "id": "ru-212",
+  "deck": "ru-verbs",
+  "term": "хоте́ть",
+  "uz": "xohlamoq",
+  "phon": "xa-TET",
+  "example": "Когда́-то я хоте́л быть астрофи́зиком.",
+  "exampleUz": "Bir paytlar men astrofizik bo'lishni xohlardim."
+ },
+ {
+  "id": "ru-213",
+  "deck": "ru-verbs",
+  "term": "мочь",
+  "uz": "qodir bo'lmoq",
+  "phon": "moch",
+  "example": "Я могу́ помо́чь.",
+  "exampleUz": "Men yordam bera olaman."
+ },
+ {
+  "id": "ru-214",
+  "deck": "ru-verbs",
+  "term": "люби́ть",
+  "uz": "yaxshi ko'rmoq",
+  "phon": "lyu-BIT",
+  "example": "Я люблю́ де́тей.",
+  "exampleUz": "Men bolalarni yaxshi ko'raman."
+ },
+ {
+  "id": "ru-215",
+  "deck": "ru-verbs",
+  "term": "жить",
+  "uz": "yashamoq",
+  "phon": "jit",
+  "example": "Я живу́ в Ташке́нте.",
+  "exampleUz": "Men Toshkentda yashayman."
+ },
+ {
+  "id": "ru-216",
+  "deck": "ru-verbs",
+  "term": "рабо́тать",
+  "uz": "ishlamoq",
+  "phon": "ra-BO-tat",
+  "example": "Он рабо́тает в больни́це.",
+  "exampleUz": "U kasalxonada ishlaydi."
+ },
+ {
+  "id": "ru-217",
+  "deck": "ru-verbs",
+  "term": "учи́ть",
+  "uz": "o'rganmoq",
+  "phon": "u-CHIT",
+  "example": "Я учу́ слова́.",
+  "exampleUz": "Men so'zlarni yodlayapman."
+ },
+ {
+  "id": "ru-218",
+  "deck": "ru-verbs",
+  "term": "учи́ться",
+  "uz": "o'qimoq (o'quv)",
+  "phon": "u-CHIT-sya",
+  "example": "Она́ у́чится в ко́лледже.",
+  "exampleUz": "U kollejda o'qiydi."
+ },
+ {
+  "id": "ru-219",
+  "deck": "ru-verbs",
+  "term": "идти́",
+  "uz": "bormoq (yayov)",
+  "phon": "it-TI",
+  "example": "Я иду́ домо́й.",
+  "exampleUz": "Men uyga ketyapman."
+ },
+ {
+  "id": "ru-220",
+  "deck": "ru-verbs",
+  "term": "е́хать",
+  "uz": "bormoq (transportda)",
+  "phon": "YE-xat",
+  "example": "Мы е́дем на авто́бусе.",
+  "exampleUz": "Biz avtobusda ketyapmiz."
+ },
+ {
+  "id": "ru-221",
+  "deck": "ru-verbs",
+  "term": "смотре́ть",
+  "uz": "qaramoq",
+  "phon": "sma-TRET",
+  "example": "Я смотрю́ телеви́зор.",
+  "exampleUz": "Men televizor ko'ryapman."
+ },
+ {
+  "id": "ru-222",
+  "deck": "ru-verbs",
+  "term": "слу́шать",
+  "uz": "tinglamoq",
+  "phon": "SLU-shat",
+  "example": "Слу́шайте внима́тельно.",
+  "exampleUz": "Diqqat bilan tinglang."
+ },
+ {
+  "id": "ru-223",
+  "deck": "ru-verbs",
+  "term": "ду́мать",
+  "uz": "o'ylamoq",
+  "phon": "DU-mat",
+  "example": "Я ду́маю, что да.",
+  "exampleUz": "Men shunday deb o'ylayman."
+ },
+ {
+  "id": "ru-224",
+  "deck": "ru-verbs",
+  "term": "спра́шивать",
+  "uz": "so'ramoq",
+  "phon": "SPRA-shi-vat",
+  "example": "Она́ спра́шивает доро́гу.",
+  "exampleUz": "U yo'lni so'rayapti."
+ },
+ {
+  "id": "ru-225",
+  "deck": "ru-verbs",
+  "term": "отвеча́ть",
+  "uz": "javob bermoq",
+  "phon": "at-vi-CHAT",
+  "example": "Отвеча́йте, пожа́луйста.",
+  "exampleUz": "Javob bering, iltimos."
+ },
+ {
+  "id": "ru-226",
+  "deck": "ru-verbs",
+  "term": "дава́ть",
+  "uz": "bermoq",
+  "phon": "da-VAT",
+  "example": "Да́йте мне во́ду.",
+  "exampleUz": "Menga suv bering."
+ },
+ {
+  "id": "ru-227",
+  "deck": "ru-verbs",
+  "term": "брать",
+  "uz": "olmoq",
+  "phon": "brat",
+  "example": "Я беру́ э́то.",
+  "exampleUz": "Men buni olaman."
+ },
+ {
+  "id": "ru-228",
+  "deck": "ru-verbs",
+  "term": "купи́ть",
+  "uz": "sotib olmoq",
+  "phon": "ku-PIT",
+  "example": "Я куплю́ хлеб.",
+  "exampleUz": "Men non sotib olaman."
+ },
+ {
+  "id": "ru-229",
+  "deck": "ru-verbs",
+  "term": "есть",
+  "uz": "yemoq",
+  "phon": "yest",
+  "example": "Мы едим́ у́жин.",
+  "exampleUz": "Biz kechki ovqat yeymiz."
+ },
+ {
+  "id": "ru-230",
+  "deck": "ru-verbs",
+  "term": "пить",
+  "uz": "ichmoq",
+  "phon": "pit",
+  "example": "Я пью чай.",
+  "exampleUz": "Men choy ichaman."
+ },
+ {
+  "id": "ru-231",
+  "deck": "ru-verbs",
+  "term": "спать",
+  "uz": "uxlamoq",
+  "phon": "spat",
+  "example": "Ребёнок спит.",
+  "exampleUz": "Bola uxlayapti."
+ },
+ {
+  "id": "ru-232",
+  "deck": "ru-verbs",
+  "term": "гото́вить",
+  "uz": "pishirmoq",
+  "phon": "ga-TO-vit",
+  "example": "Я гото́влю у́жин.",
+  "exampleUz": "Men kechki ovqat pishiryapman."
+ },
+ {
+  "id": "ru-233",
+  "deck": "ru-verbs",
+  "term": "открыва́ть",
+  "uz": "ochmoq",
+  "phon": "at-kry-VAT",
+  "example": "Открыва́йте окно́.",
+  "exampleUz": "Derazani oching."
+ },
+ {
+  "id": "ru-234",
+  "deck": "ru-verbs",
+  "term": "закрыва́ть",
+  "uz": "yopmoq",
+  "phon": "zak-ry-VAT",
+  "example": "Закрыва́йте дверь.",
+  "exampleUz": "Eshikni yoping."
+ },
+ {
+  "id": "ru-235",
+  "deck": "ru-verbs",
+  "term": "ждать",
+  "uz": "kutmoq",
+  "phon": "jdat",
+  "example": "Я жду авто́бус.",
+  "exampleUz": "Men avtobus kutyapman."
+ },
+ {
+  "id": "ru-236",
+  "deck": "ru-verbs",
+  "term": "звони́ть",
+  "uz": "qo'ng'iroq qilmoq",
+  "phon": "zva-NIT",
+  "example": "Я позвоню́ вам за́втра.",
+  "exampleUz": "Men sizga ertaga qo'ng'iroq qilaman."
+ },
+ {
+  "id": "ru-237",
+  "deck": "ru-verbs",
+  "term": "помога́ть",
+  "uz": "yordam bermoq",
+  "phon": "pa-ma-GAT",
+  "example": "Она́ помога́ет ма́ме.",
+  "exampleUz": "U onasiga yordam beradi."
+ },
+ {
+  "id": "ru-238",
+  "deck": "ru-verbs",
+  "term": "ходи́ть",
+  "uz": "yurmoq (muntazam)",
+  "phon": "xa-DIT",
+  "example": "Я хожу́ на ры́нок.",
+  "exampleUz": "Men bozorga boraman."
+ },
+ {
+  "id": "ru-239",
+  "deck": "ru-verbs",
+  "term": "приходи́ть",
+  "uz": "kelmoq",
+  "phon": "pri-xa-DIT",
+  "example": "Приходи́те в гости́.",
+  "exampleUz": "Mehmonga keling."
+ },
+ {
+  "id": "ru-240",
+  "deck": "ru-verbs",
+  "term": "уходи́ть",
+  "uz": "ketmoq",
+  "phon": "u-xa-DIT",
+  "example": "Он ухо́дит в шесть.",
+  "exampleUz": "U oltida ketadi."
+ },
+ {
+  "id": "ru-241",
+  "deck": "ru-verbs",
+  "term": "находи́ться",
+  "uz": "joylashmoq",
+  "phon": "na-xa-DITSYA",
+  "example": "Где нахо́дится апте́ка?",
+  "exampleUz": "Dorixona qayerda joylashgan?"
+ },
+ {
+  "id": "ru-242",
+  "deck": "ru-verbs",
+  "term": "плати́ть",
+  "uz": "to'lamoq",
+  "phon": "pla-TIT",
+  "example": "Я плачу́ нали́чными.",
+  "exampleUz": "Men naqd pul to'layman."
+ },
+ {
+  "id": "ru-243",
+  "deck": "ru-verbs",
+  "term": "сто́ить",
+  "uz": "turmoq (narx)",
+  "phon": "STO-it",
+  "example": "Ско́лько э́то сто́ит?",
+  "exampleUz": "Bu qancha turadi?"
+ },
+ {
+  "id": "ru-244",
+  "deck": "ru-verbs",
+  "term": "отдыха́ть",
+  "uz": "dam olmoq",
+  "phon": "at-dy-XAT",
+  "example": "Мы отдыха́ем до́ма.",
+  "exampleUz": "Biz uyda dam olamiz."
+ },
+ {
+  "id": "ru-245",
+  "deck": "ru-verbs",
+  "term": "ложи́ться",
+  "uz": "yotmoq",
+  "phon": "la-JIT-sya",
+  "example": "Я ложу́сь спать в де́сять.",
+  "exampleUz": "Men soat o'nda uxlashga yotaman."
+ },
+ {
+  "id": "ru-246",
+  "deck": "ru-adj",
+  "term": "большо́й",
+  "uz": "katta",
+  "phon": "bal-SHOY",
+  "example": "Большо́й дом.",
+  "exampleUz": "Katta uy."
+ },
+ {
+  "id": "ru-247",
+  "deck": "ru-adj",
+  "term": "ма́ленький",
+  "uz": "kichkina",
+  "phon": "MA-lin-kiy",
+  "example": "Ма́ленькая ко́мната.",
+  "exampleUz": "Kichkina xona."
+ },
+ {
+  "id": "ru-248",
+  "deck": "ru-adj",
+  "term": "хоро́ший",
+  "uz": "yaxshi",
+  "phon": "xa-RO-shiy",
+  "example": "Хоро́ший врач.",
+  "exampleUz": "Yaxshi shifokor."
+ },
+ {
+  "id": "ru-249",
+  "deck": "ru-adj",
+  "term": "плохо́й",
+  "uz": "yomon",
+  "phon": "pla-XOY",
+  "example": "Плоха́я пого́да.",
+  "exampleUz": "Yomon ob-havo."
+ },
+ {
+  "id": "ru-250",
+  "deck": "ru-adj",
+  "term": "но́вый",
+  "uz": "yangi",
+  "phon": "NO-vyy",
+  "example": "Но́вая кварти́ра.",
+  "exampleUz": "Yangi kvartira."
+ },
+ {
+  "id": "ru-251",
+  "deck": "ru-adj",
+  "term": "ста́рый",
+  "uz": "eski, keksa",
+  "phon": "STA-ryy",
+  "example": "Ста́рый дом.",
+  "exampleUz": "Eski uy."
+ },
+ {
+  "id": "ru-252",
+  "deck": "ru-adj",
+  "term": "молодо́й",
+  "uz": "yosh",
+  "phon": "ma-la-DOY",
+  "example": "Молодо́й врач.",
+  "exampleUz": "Yosh shifokor."
+ },
+ {
+  "id": "ru-253",
+  "deck": "ru-adj",
+  "term": "краси́вый",
+  "uz": "chiroyli",
+  "phon": "kra-SI-vyy",
+  "example": "Краси́вый го́род.",
+  "exampleUz": "Chiroyli shahar."
+ },
+ {
+  "id": "ru-254",
+  "deck": "ru-adj",
+  "term": "вку́сный",
+  "uz": "mazali",
+  "phon": "FKUS-nyy",
+  "example": "Они́ сказа́ли «спаси́бо, о́чень вку́сно» пригото́вившему.",
+  "exampleUz": "Ular tayyorlagan kishiga «rahmat, juda mazali» deyishdi."
+ },
+ {
+  "id": "ru-255",
+  "deck": "ru-adj",
+  "term": "горя́чий",
+  "uz": "issiq (narsa)",
+  "phon": "ga-RYA-chiy",
+  "example": "Горя́чий чай.",
+  "exampleUz": "Issiq choy."
+ },
+ {
+  "id": "ru-256",
+  "deck": "ru-adj",
+  "term": "холо́дный",
+  "uz": "sovuq",
+  "phon": "xa-LOD-nyy",
+  "example": "Холо́дная вода́.",
+  "exampleUz": "Sovuq suv."
+ },
+ {
+  "id": "ru-257",
+  "deck": "ru-adj",
+  "term": "дорого́й",
+  "uz": "qimmat",
+  "phon": "da-ra-GOY",
+  "example": "Дорого́е пальто́.",
+  "exampleUz": "Qimmat palto."
+ },
+ {
+  "id": "ru-258",
+  "deck": "ru-adj",
+  "term": "дешёвый",
+  "uz": "arzon",
+  "phon": "di-SHYO-vyy",
+  "example": "Дешёвый хлеб.",
+  "exampleUz": "Arzon non."
+ },
+ {
+  "id": "ru-259",
+  "deck": "ru-adj",
+  "term": "бли́зкий",
+  "uz": "yaqin",
+  "phon": "BLIZ-kiy",
+  "example": "Бли́зкая остано́вка.",
+  "exampleUz": "Yaqin bekat."
+ },
+ {
+  "id": "ru-260",
+  "deck": "ru-adj",
+  "term": "далёкий",
+  "uz": "uzoq",
+  "phon": "da-LYO-kiy",
+  "example": "Далёкая доро́га.",
+  "exampleUz": "Uzoq yo'l."
+ },
+ {
+  "id": "ru-261",
+  "deck": "ru-adj",
+  "term": "высо́кий",
+  "uz": "baland",
+  "phon": "vy-SO-kiy",
+  "example": "Высо́кий дом.",
+  "exampleUz": "Baland uy."
+ },
+ {
+  "id": "ru-262",
+  "deck": "ru-adj",
+  "term": "ни́зкий",
+  "uz": "past",
+  "phon": "NIZ-kiy",
+  "example": "Ни́зкий стол.",
+  "exampleUz": "Past stol."
+ },
+ {
+  "id": "ru-263",
+  "deck": "ru-adj",
+  "term": "дли́нный",
+  "uz": "uzun",
+  "phon": "DLIN-nyy",
+  "example": "Дли́нная ю́бка.",
+  "exampleUz": "Uzun yubka."
+ },
+ {
+  "id": "ru-264",
+  "deck": "ru-adj",
+  "term": "коро́ткий",
+  "uz": "qisqa",
+  "phon": "ka-ROT-kiy",
+  "example": "Коро́ткий день.",
+  "exampleUz": "Qisqa kun."
+ },
+ {
+  "id": "ru-265",
+  "deck": "ru-adj",
+  "term": "чи́стый",
+  "uz": "toza",
+  "phon": "CHIS-tyy",
+  "example": "Чи́стая ко́мната.",
+  "exampleUz": "Toza xona."
+ },
+ {
+  "id": "ru-266",
+  "deck": "ru-adj",
+  "term": "гря́зный",
+  "uz": "iflos",
+  "phon": "GRYAZ-nyy",
+  "example": "Гря́зная посу́да.",
+  "exampleUz": "Iflos idish."
+ },
+ {
+  "id": "ru-267",
+  "deck": "ru-adj",
+  "term": "лёгкий",
+  "uz": "yengil, oson",
+  "phon": "LYOX-kiy",
+  "example": "Лёгкий уро́к.",
+  "exampleUz": "Oson dars."
+ },
+ {
+  "id": "ru-268",
+  "deck": "ru-adj",
+  "term": "тру́дный",
+  "uz": "qiyin",
+  "phon": "TRUD-nyy",
+  "example": "Тру́дный вопро́с.",
+  "exampleUz": "Qiyin savol."
+ },
+ {
+  "id": "ru-269",
+  "deck": "ru-adj",
+  "term": "све́тлый",
+  "uz": "yorug'",
+  "phon": "SVET-lyy",
+  "example": "Све́тлая ко́мната.",
+  "exampleUz": "Yorug' xona."
+ },
+ {
+  "id": "ru-270",
+  "deck": "ru-adj",
+  "term": "тёмный",
+  "uz": "qorong'i",
+  "phon": "TYOM-nyy",
+  "example": "Почти́ у всех япо́нцев тёмные во́лосы.",
+  "exampleUz": "Deyarli barcha yaponlarning sochi qora."
+ },
+ {
+  "id": "ru-271",
+  "deck": "ru-adj",
+  "term": "бы́стрый",
+  "uz": "tez",
+  "phon": "BYST-ryy",
+  "example": "Бы́стрый по́езд.",
+  "exampleUz": "Tez poyezd."
+ },
+ {
+  "id": "ru-272",
+  "deck": "ru-adj",
+  "term": "ме́дленный",
+  "uz": "sekin",
+  "phon": "MED-lin-nyy",
+  "example": "Ме́дленный интерне́т.",
+  "exampleUz": "Sekin internet."
+ },
+ {
+  "id": "ru-273",
+  "deck": "ru-adj",
+  "term": "по́лный",
+  "uz": "to'la",
+  "phon": "POL-nyy",
+  "example": "По́лный стака́н.",
+  "exampleUz": "To'la stakan."
+ },
+ {
+  "id": "ru-274",
+  "deck": "ru-adj",
+  "term": "пусто́й",
+  "uz": "bo'sh",
+  "phon": "pus-TOY",
+  "example": "Пусто́й авто́бус.",
+  "exampleUz": "Bo'sh avtobus."
+ },
+ {
+  "id": "ru-275",
+  "deck": "ru-adj",
+  "term": "свобо́дный",
+  "uz": "bo'sh (joy)",
+  "phon": "sva-BOD-nyy",
+  "example": "Свобо́дное ме́сто.",
+  "exampleUz": "Bo'sh joy."
+ },
+ {
+  "id": "ru-276",
+  "deck": "ru-adj",
+  "term": "кра́сный",
+  "uz": "qizil",
+  "phon": "KRAS-nyy",
+  "example": "Кра́сное я́блоко.",
+  "exampleUz": "Qizil olma."
+ },
+ {
+  "id": "ru-277",
+  "deck": "ru-adj",
+  "term": "си́ний",
+  "uz": "ko'k",
+  "phon": "SI-niy",
+  "example": "Си́нее не́бо.",
+  "exampleUz": "Ko'k osmon."
+ },
+ {
+  "id": "ru-278",
+  "deck": "ru-adj",
+  "term": "зелёный",
+  "uz": "yashil",
+  "phon": "zi-LYO-nyy",
+  "example": "Зелёный чай.",
+  "exampleUz": "Yashil choy."
+ },
+ {
+  "id": "ru-279",
+  "deck": "ru-adj",
+  "term": "жёлтый",
+  "uz": "sariq",
+  "phon": "JYOL-tyy",
+  "example": "Жёлтый лимо́н.",
+  "exampleUz": "Sariq limon."
+ },
+ {
+  "id": "ru-280",
+  "deck": "ru-adj",
+  "term": "бе́лый",
+  "uz": "oq",
+  "phon": "BE-lyy",
+  "example": "Бе́лый хлеб.",
+  "exampleUz": "Oq non."
+ },
+ {
+  "id": "ru-281",
+  "deck": "ru-adj",
+  "term": "чёрный",
+  "uz": "qora",
+  "phon": "CHYOR-nyy",
+  "example": "Чёрный чай.",
+  "exampleUz": "Qora choy."
+ },
+ {
+  "id": "ru-282",
+  "deck": "ru-shop",
+  "term": "цена́",
+  "uz": "narx",
+  "phon": "tse-NA",
+  "example": "Кака́я цена́?",
+  "exampleUz": "Narxi qancha?"
+ },
+ {
+  "id": "ru-283",
+  "deck": "ru-shop",
+  "term": "де́ньги",
+  "uz": "pul",
+  "phon": "DEN-gi",
+  "example": "У меня́ нет де́нег.",
+  "exampleUz": "Menda pul yo'q."
+ },
+ {
+  "id": "ru-284",
+  "deck": "ru-shop",
+  "term": "сум",
+  "uz": "so'm",
+  "phon": "sum",
+  "example": "Сто ты́сяч сум.",
+  "exampleUz": "Yuz ming so'm."
+ },
+ {
+  "id": "ru-285",
+  "deck": "ru-shop",
+  "term": "проду́кты",
+  "uz": "oziq-ovqat",
+  "phon": "pra-DUK-ty",
+  "example": "Я покупа́ю проду́кты.",
+  "exampleUz": "Men oziq-ovqat olaman."
+ },
+ {
+  "id": "ru-286",
+  "deck": "ru-shop",
+  "term": "ски́дка",
+  "uz": "chegirma",
+  "phon": "SKID-ka",
+  "example": "Сего́дня ски́дка.",
+  "exampleUz": "Bugun chegirma bor."
+ },
+ {
+  "id": "ru-287",
+  "deck": "ru-shop",
+  "term": "сда́ча",
+  "uz": "qaytim",
+  "phon": "ZDA-cha",
+  "example": "Вот ва́ша сда́ча.",
+  "exampleUz": "Mana qaytimingiz."
+ },
+ {
+  "id": "ru-288",
+  "deck": "ru-shop",
+  "term": "чек",
+  "uz": "chek",
+  "phon": "chek",
+  "example": "Да́йте чек, пожа́луйста.",
+  "exampleUz": "Chekni bering, iltimos."
+ },
+ {
+  "id": "ru-289",
+  "deck": "ru-shop",
+  "term": "паке́т",
+  "uz": "paket",
+  "phon": "pa-KET",
+  "example": "Ну́жен паке́т?",
+  "exampleUz": "Paket kerakmi?"
+ },
+ {
+  "id": "ru-290",
+  "deck": "ru-shop",
+  "term": "ка́сса",
+  "uz": "kassa",
+  "phon": "KAS-sa",
+  "example": "Ка́сса спра́ва.",
+  "exampleUz": "Kassa o'ng tomonda."
+ },
+ {
+  "id": "ru-291",
+  "deck": "ru-shop",
+  "term": "кошелёк",
+  "uz": "hamyon",
+  "phon": "ka-shi-LYOK",
+  "example": "Мой кошелёк до́ма.",
+  "exampleUz": "Hamyonim uyda."
+ },
+ {
+  "id": "ru-292",
+  "deck": "ru-shop",
+  "term": "ка́рта",
+  "uz": "karta",
+  "phon": "KAR-ta",
+  "example": "Мо́жно с ка́ртой?",
+  "exampleUz": "Karta bilan mumkinmi?"
+ },
+ {
+  "id": "ru-293",
+  "deck": "ru-shop",
+  "term": "оде́жда",
+  "uz": "kiyim",
+  "phon": "a-DEJ-da",
+  "example": "Оде́жда в шкафу́.",
+  "exampleUz": "Kiyim shkafda."
+ },
+ {
+  "id": "ru-294",
+  "deck": "ru-shop",
+  "term": "пла́тье",
+  "uz": "ko'ylak (ayollar)",
+  "phon": "PLAT-ye",
+  "example": "Кра́сное пла́тье.",
+  "exampleUz": "Qizil ko'ylak."
+ },
+ {
+  "id": "ru-295",
+  "deck": "ru-shop",
+  "term": "руба́шка",
+  "uz": "ko'ylak (erkaklar)",
+  "phon": "ru-BASH-ka",
+  "example": "Бе́лая руба́шка.",
+  "exampleUz": "Oq ko'ylak."
+ },
+ {
+  "id": "ru-296",
+  "deck": "ru-shop",
+  "term": "брю́ки",
+  "uz": "shim",
+  "phon": "BRYU-ki",
+  "example": "Чёрные брю́ки.",
+  "exampleUz": "Qora shim."
+ },
+ {
+  "id": "ru-297",
+  "deck": "ru-shop",
+  "term": "ту́фли",
+  "uz": "tufli",
+  "phon": "TUF-li",
+  "example": "Но́вые ту́фли.",
+  "exampleUz": "Yangi tufli."
+ },
+ {
+  "id": "ru-298",
+  "deck": "ru-shop",
+  "term": "ша́пка",
+  "uz": "bosh kiyim",
+  "phon": "SHAP-ka",
+  "example": "Зимо́й нужна́ ша́пка.",
+  "exampleUz": "Qishda shapka kerak."
+ },
+ {
+  "id": "ru-299",
+  "deck": "ru-shop",
+  "term": "су́мка",
+  "uz": "sumka",
+  "phon": "SUM-ka",
+  "example": "Су́мка тяжёлая.",
+  "exampleUz": "Sumka og'ir."
+ },
+ {
+  "id": "ru-300",
+  "deck": "ru-shop",
+  "term": "разме́р",
+  "uz": "o'lcham",
+  "phon": "raz-MER",
+  "example": "Како́й у вас разме́р?",
+  "exampleUz": "Sizning o'lchamingiz qanday?"
+ },
+ {
+  "id": "ru-301",
+  "deck": "ru-shop",
+  "term": "приме́рить",
+  "uz": "kiyib ko'rmoq",
+  "phon": "pri-ME-rit",
+  "example": "Мо́жно приме́рить?",
+  "exampleUz": "Kiyib ko'rsam bo'ladimi?"
+ },
+ {
+  "id": "ru-302",
+  "deck": "ru-shop",
+  "term": "продаве́ц",
+  "uz": "sotuvchi (erkak)",
+  "phon": "pra-da-VETS",
+  "example": "Продаве́ц помога́ет.",
+  "exampleUz": "Sotuvchi yordam beryapti."
+ },
+ {
+  "id": "ru-303",
+  "deck": "ru-shop",
+  "term": "покупа́тель",
+  "uz": "xaridor",
+  "phon": "pa-ku-PA-til",
+  "example": "Покупа́тель выбира́ет.",
+  "exampleUz": "Xaridor tanlayapti."
+ },
+ {
+  "id": "ru-304",
+  "deck": "ru-shop",
+  "term": "корзи́на",
+  "uz": "savat",
+  "phon": "kar-ZI-na",
+  "example": "По́лная корзи́на.",
+  "exampleUz": "To'la savat."
+ },
+ {
+  "id": "ru-305",
+  "deck": "ru-shop",
+  "term": "кило́",
+  "uz": "kilogramm",
+  "phon": "ki-LO",
+  "example": "Ки́ло я́блок.",
+  "exampleUz": "Bir kilo olma."
+ },
+ {
+  "id": "ru-306",
+  "deck": "ru-shop",
+  "term": "грамм",
+  "uz": "gramm",
+  "phon": "gram",
+  "example": "Двести́ грамм сы́ра.",
+  "exampleUz": "Ikki yuz gramm pishloq."
+ },
+ {
+  "id": "ru-307",
+  "deck": "ru-shop",
+  "term": "литр",
+  "uz": "litr",
+  "phon": "litr",
+  "example": "Литр молока́.",
+  "exampleUz": "Bir litr sut."
+ },
+ {
+  "id": "ru-308",
+  "deck": "ru-shop",
+  "term": "па́чка",
+  "uz": "pachka",
+  "phon": "PACH-ka",
+  "example": "Па́чка ча́я.",
+  "exampleUz": "Bir pachka choy."
+ },
+ {
+  "id": "ru-309",
+  "deck": "ru-shop",
+  "term": "буты́лка",
+  "uz": "shisha, butilka",
+  "phon": "bu-TYL-ka",
+  "example": "Буты́лка воды́.",
+  "exampleUz": "Bir shisha suv."
+ },
+ {
+  "id": "ru-310",
+  "deck": "ru-shop",
+  "term": "пальто́",
+  "uz": "palto",
+  "phon": "pal-TO",
+  "example": "Тёплое пальто́.",
+  "exampleUz": "Issiq palto."
+ },
+ {
+  "id": "ru-311",
+  "deck": "ru-shop",
+  "term": "плато́к",
+  "uz": "ro'mol",
+  "phon": "pla-TOK",
+  "example": "Цветно́й плато́к.",
+  "exampleUz": "Rangli ro'mol."
+ },
+ {
+  "id": "ru-312",
+  "deck": "ru-shop",
+  "term": "носки́",
+  "uz": "paypoq",
+  "phon": "nas-KI",
+  "example": "Тёплые носки́.",
+  "exampleUz": "Issiq paypoq."
+ },
+ {
+  "id": "ru-313",
+  "deck": "ru-nature",
+  "term": "со́лнце",
+  "uz": "quyosh",
+  "phon": "SON-tse",
+  "example": "Со́лнце све́тит.",
+  "exampleUz": "Quyosh porlayapti."
+ },
+ {
+  "id": "ru-314",
+  "deck": "ru-nature",
+  "term": "луна́",
+  "uz": "oy (osmon)",
+  "phon": "lu-NA",
+  "example": "Луна́ кру́глая.",
+  "exampleUz": "Oy dumaloq."
+ },
+ {
+  "id": "ru-315",
+  "deck": "ru-nature",
+  "term": "звезда́",
+  "uz": "yulduz",
+  "phon": "zvi-ZDA",
+  "example": "Звёзды я́ркие.",
+  "exampleUz": "Yulduzlar yorqin."
+ },
+ {
+  "id": "ru-316",
+  "deck": "ru-nature",
+  "term": "не́бо",
+  "uz": "osmon",
+  "phon": "NE-ba",
+  "example": "Не́бо голубо́е.",
+  "exampleUz": "Osmon moviy."
+ },
+ {
+  "id": "ru-317",
+  "deck": "ru-nature",
+  "term": "дождь",
+  "uz": "yomg'ir",
+  "phon": "dozht",
+  "example": "Идёт дождь.",
+  "exampleUz": "Yomg'ir yog'yapti."
+ },
+ {
+  "id": "ru-318",
+  "deck": "ru-nature",
+  "term": "снег",
+  "uz": "qor",
+  "phon": "sneg",
+  "example": "Идёт снег.",
+  "exampleUz": "Qor yog'yapti."
+ },
+ {
+  "id": "ru-319",
+  "deck": "ru-nature",
+  "term": "ве́тер",
+  "uz": "shamol",
+  "phon": "VE-tir",
+  "example": "Си́льный ве́тер.",
+  "exampleUz": "Kuchli shamol."
+ },
+ {
+  "id": "ru-320",
+  "deck": "ru-nature",
+  "term": "о́блако",
+  "uz": "bulut",
+  "phon": "O-bla-ka",
+  "example": "Бе́лое о́блако.",
+  "exampleUz": "Oq bulut."
+ },
+ {
+  "id": "ru-321",
+  "deck": "ru-nature",
+  "term": "пого́да",
+  "uz": "ob-havo",
+  "phon": "pa-GO-da",
+  "example": "Кака́я сего́дня пого́да?",
+  "exampleUz": "Bugun ob-havo qanday?"
+ },
+ {
+  "id": "ru-322",
+  "deck": "ru-nature",
+  "term": "жара́",
+  "uz": "jazirama issiq",
+  "phon": "ja-RA",
+  "example": "Ле́том жара́.",
+  "exampleUz": "Yozda jazirama."
+ },
+ {
+  "id": "ru-323",
+  "deck": "ru-nature",
+  "term": "моро́з",
+  "uz": "sovuq (qahraton)",
+  "phon": "ma-ROS",
+  "example": "Зимо́й моро́з.",
+  "exampleUz": "Qishda qahraton sovuq."
+ },
+ {
+  "id": "ru-324",
+  "deck": "ru-nature",
+  "term": "гора́",
+  "uz": "tog'",
+  "phon": "ga-RA",
+  "example": "Высо́кая гора́.",
+  "exampleUz": "Baland tog'."
+ },
+ {
+  "id": "ru-325",
+  "deck": "ru-nature",
+  "term": "река́",
+  "uz": "daryo",
+  "phon": "ri-KA",
+  "example": "Река́ глубо́кая.",
+  "exampleUz": "Daryo chuqur."
+ },
+ {
+  "id": "ru-326",
+  "deck": "ru-nature",
+  "term": "мо́ре",
+  "uz": "dengiz",
+  "phon": "MO-re",
+  "example": "Мо́ре тёплое.",
+  "exampleUz": "Dengiz iliq."
+ },
+ {
+  "id": "ru-327",
+  "deck": "ru-nature",
+  "term": "о́зеро",
+  "uz": "ko'l",
+  "phon": "O-zi-ra",
+  "example": "Небольшо́е о́зеро.",
+  "exampleUz": "Kichik ko'l."
+ },
+ {
+  "id": "ru-328",
+  "deck": "ru-nature",
+  "term": "де́рево",
+  "uz": "daraxt",
+  "phon": "DE-ri-va",
+  "example": "Высо́кое де́рево.",
+  "exampleUz": "Baland daraxt."
+ },
+ {
+  "id": "ru-329",
+  "deck": "ru-nature",
+  "term": "цветоќ",
+  "uz": "gul",
+  "phon": "tsvi-TOK",
+  "example": "Кра́сный цвето́к.",
+  "exampleUz": "Qizil gul."
+ },
+ {
+  "id": "ru-330",
+  "deck": "ru-nature",
+  "term": "трава́",
+  "uz": "o't, maysa",
+  "phon": "tra-VA",
+  "example": "Зелёная трава́.",
+  "exampleUz": "Yashil maysa."
+ },
+ {
+  "id": "ru-331",
+  "deck": "ru-nature",
+  "term": "живо́тное",
+  "uz": "hayvon",
+  "phon": "ji-VOT-na-ye",
+  "example": "Дома́шнее живо́тное.",
+  "exampleUz": "Uy hayvoni."
+ },
+ {
+  "id": "ru-332",
+  "deck": "ru-nature",
+  "term": "соба́ка",
+  "uz": "it",
+  "phon": "sa-BA-ka",
+  "example": "Соба́ка ла́ет.",
+  "exampleUz": "It akillayapti."
+ },
+ {
+  "id": "ru-333",
+  "deck": "ru-nature",
+  "term": "ко́шка",
+  "uz": "mushuk",
+  "phon": "KOSH-ka",
+  "example": "Ко́шка спит.",
+  "exampleUz": "Mushuk uxlayapti."
+ },
+ {
+  "id": "ru-334",
+  "deck": "ru-nature",
+  "term": "пти́ца",
+  "uz": "qush",
+  "phon": "PTI-tsa",
+  "example": "Пти́ца поёт.",
+  "exampleUz": "Qush kuylayapti."
+ },
+ {
+  "id": "ru-335",
+  "deck": "ru-nature",
+  "term": "ло́шадь",
+  "uz": "ot",
+  "phon": "LO-shat",
+  "example": "Ло́шадь бежи́т.",
+  "exampleUz": "Ot yuguryapti."
+ },
+ {
+  "id": "ru-336",
+  "deck": "ru-nature",
+  "term": "земля́",
+  "uz": "yer",
+  "phon": "zim-LYA",
+  "example": "Земля́ мокра́я.",
+  "exampleUz": "Yer nam."
+ },
+ {
+  "id": "ru-337",
+  "deck": "ru-nature",
+  "term": "ко́рова",
+  "uz": "sigir",
+  "phon": "KO-ra-va",
+  "example": "Ко́рова даёт молоко́.",
+  "exampleUz": "Sigir sut beradi."
+ },
+ {
+  "id": "ru-338",
+  "deck": "ru-nature",
+  "term": "овца́",
+  "uz": "qo'y",
+  "phon": "af-TSA",
+  "example": "Овца́ ест траву́.",
+  "exampleUz": "Qo'y o't yeyapti."
+ },
+ {
+  "id": "ru-339",
+  "deck": "ru-work",
+  "term": "рабо́та",
+  "uz": "ish",
+  "phon": "ra-BO-ta",
+  "example": "У меня́ хоро́шая рабо́та.",
+  "exampleUz": "Menda yaxshi ish bor."
+ },
+ {
+  "id": "ru-340",
+  "deck": "ru-work",
+  "term": "о́фис",
+  "uz": "ofis",
+  "phon": "O-fis",
+  "example": "Я в о́фисе.",
+  "exampleUz": "Men ofisdaman."
+ },
+ {
+  "id": "ru-341",
+  "deck": "ru-work",
+  "term": "уро́к",
+  "uz": "dars",
+  "phon": "u-ROK",
+  "example": "Уро́к начина́ется в де́сять.",
+  "exampleUz": "Dars o'nda boshlanadi."
+ },
+ {
+  "id": "ru-342",
+  "deck": "ru-work",
+  "term": "учи́тель",
+  "uz": "o'qituvchi (erkak)",
+  "phon": "u-CHI-til",
+  "example": "Наш учи́тель до́брый.",
+  "exampleUz": "Bizning o'qituvchimiz mehribon."
+ },
+ {
+  "id": "ru-343",
+  "deck": "ru-work",
+  "term": "учи́тельница",
+  "uz": "o'qituvchi (ayol)",
+  "phon": "u-CHI-til-ni-tsa",
+  "example": "Учи́тельница объясня́ет.",
+  "exampleUz": "O'qituvchi tushuntiryapti."
+ },
+ {
+  "id": "ru-344",
+  "deck": "ru-work",
+  "term": "учениќ",
+  "uz": "o'quvchi",
+  "phon": "u-chi-NIK",
+  "example": "Учениќ чита́ет.",
+  "exampleUz": "O'quvchi o'qiyapti."
+ },
+ {
+  "id": "ru-345",
+  "deck": "ru-work",
+  "term": "студе́нт",
+  "uz": "talaba",
+  "phon": "stu-DENT",
+  "example": "Студе́нт у́чится в университе́те.",
+  "exampleUz": "Talaba universitetda o'qiydi."
+ },
+ {
+  "id": "ru-346",
+  "deck": "ru-work",
+  "term": "кни́га",
+  "uz": "kitob",
+  "phon": "KNI-ga",
+  "example": "Интере́сная кни́га.",
+  "exampleUz": "Qiziqarli kitob."
+ },
+ {
+  "id": "ru-347",
+  "deck": "ru-work",
+  "term": "тетра́дь",
+  "uz": "daftar",
+  "phon": "tit-RAT",
+  "example": "Но́вая тетра́дь.",
+  "exampleUz": "Yangi daftar."
+ },
+ {
+  "id": "ru-348",
+  "deck": "ru-work",
+  "term": "ру́чка",
+  "uz": "ruchka",
+  "phon": "RUCH-ka",
+  "example": "Да́йте ру́чку.",
+  "exampleUz": "Ruchka bering."
+ },
+ {
+  "id": "ru-349",
+  "deck": "ru-work",
+  "term": "карандаш́",
+  "uz": "qalam",
+  "phon": "ka-ran-DASH",
+  "example": "Карандаш́ на столе́.",
+  "exampleUz": "Qalam stolda."
+ },
+ {
+  "id": "ru-350",
+  "deck": "ru-work",
+  "term": "сло́во",
+  "uz": "so'z",
+  "phon": "SLO-va",
+  "example": "Но́вое сло́во.",
+  "exampleUz": "Yangi so'z."
+ },
+ {
+  "id": "ru-351",
+  "deck": "ru-work",
+  "term": "предложе́ние",
+  "uz": "gap",
+  "phon": "prid-la-JE-ni-ye",
+  "example": "Коро́ткое предложе́ние.",
+  "exampleUz": "Qisqa gap."
+ },
+ {
+  "id": "ru-352",
+  "deck": "ru-work",
+  "term": "вопро́с",
+  "uz": "savol",
+  "phon": "vap-ROS",
+  "example": "У меня́ есть вопро́с.",
+  "exampleUz": "Menda savol bor."
+ },
+ {
+  "id": "ru-353",
+  "deck": "ru-work",
+  "term": "отве́т",
+  "uz": "javob",
+  "phon": "at-VET",
+  "example": "Пра́вильный отве́т.",
+  "exampleUz": "To'g'ri javob."
+ },
+ {
+  "id": "ru-354",
+  "deck": "ru-work",
+  "term": "оши́бка",
+  "uz": "xato",
+  "phon": "a-SHIB-ka",
+  "example": "Нет оши́бок.",
+  "exampleUz": "Xato yo'q."
+ },
+ {
+  "id": "ru-355",
+  "deck": "ru-work",
+  "term": "телефо́н",
+  "uz": "telefon",
+  "phon": "ti-li-FON",
+  "example": "Мой телефо́н до́ма.",
+  "exampleUz": "Telefonim uyda."
+ },
+ {
+  "id": "ru-356",
+  "deck": "ru-work",
+  "term": "компью́тер",
+  "uz": "kompyuter",
+  "phon": "kam-PYU-tir",
+  "example": "Компью́тер не включа́ется.",
+  "exampleUz": "Kompyuter yonmayapti."
+ },
+ {
+  "id": "ru-357",
+  "deck": "ru-work",
+  "term": "интерне́т",
+  "uz": "internet",
+  "phon": "in-tir-NET",
+  "example": "Интерне́т бы́стрый.",
+  "exampleUz": "Internet tez."
+ },
+ {
+  "id": "ru-358",
+  "deck": "ru-work",
+  "term": "письмо́",
+  "uz": "xat",
+  "phon": "pis-MO",
+  "example": "Я пишу́ письмо́.",
+  "exampleUz": "Men xat yozyapman."
+ },
+ {
+  "id": "ru-359",
+  "deck": "ru-work",
+  "term": "па́спорт",
+  "uz": "pasport",
+  "phon": "PAS-part",
+  "example": "Вот мой па́спорт.",
+  "exampleUz": "Mana pasportim."
+ },
+ {
+  "id": "ru-360",
+  "deck": "ru-work",
+  "term": "докуме́нт",
+  "uz": "hujjat",
+  "phon": "da-ku-MENT",
+  "example": "Ну́жен докуме́нт.",
+  "exampleUz": "Hujjat kerak."
+ },
+ {
+  "id": "ru-361",
+  "deck": "ru-work",
+  "term": "зарпла́та",
+  "uz": "oylik maosh",
+  "phon": "zar-PLA-ta",
+  "example": "Зарпла́та в конце́ ме́сяца.",
+  "exampleUz": "Oylik oy oxirida."
+ },
+ {
+  "id": "ru-362",
+  "deck": "ru-work",
+  "term": "дире́ктор",
+  "uz": "direktor",
+  "phon": "di-REK-tar",
+  "example": "Дире́ктор на совеща́нии.",
+  "exampleUz": "Direktor yig'ilishda."
+ },
+ {
+  "id": "ru-363",
+  "deck": "ru-work",
+  "term": "колле́га",
+  "uz": "hamkasb",
+  "phon": "ka-LE-ga",
+  "example": "Мой колле́га помога́ет.",
+  "exampleUz": "Hamkasbim yordam beryapti."
+ },
+ {
+  "id": "ru-364",
+  "deck": "ru-work",
+  "term": "профе́ссия",
+  "uz": "kasb",
+  "phon": "pra-FE-si-ya",
+  "example": "Кака́я у вас профе́ссия?",
+  "exampleUz": "Kasbingiz nima?"
+ },
+ {
+  "id": "ru-365",
+  "deck": "ru-work",
+  "term": "язы́к",
+  "uz": "til",
+  "phon": "ya-ZYK",
+  "example": "Ру́сский язы́к.",
+  "exampleUz": "Rus tili."
+ },
+ {
+  "id": "ru-366",
+  "deck": "ru-work",
+  "term": "перево́дчик",
+  "uz": "tarjimon",
+  "phon": "pi-ri-VOT-chik",
+  "example": "Перево́дчик помога́ет.",
+  "exampleUz": "Tarjimon yordam beryapti."
+ },
+ {
+  "id": "ru-367",
+  "deck": "ru-phrases",
+  "term": "здра́вствуйте",
+  "uz": "assalomu alaykum (rasmiy)",
+  "phon": "ZDRAST-vuy-te",
+  "example": "Здра́вствуйте, как дела́?",
+  "exampleUz": "Salom, ishlar qalay?"
+ },
+ {
+  "id": "ru-368",
+  "deck": "ru-phrases",
+  "term": "приве́т",
+  "uz": "salom (norasmiy)",
+  "phon": "pri-VET",
+  "example": "Приве́т, Ма́ша!",
+  "exampleUz": "Salom, Masha!"
+ },
+ {
+  "id": "ru-369",
+  "deck": "ru-phrases",
+  "term": "пока́",
+  "uz": "xayr (norasmiy)",
+  "phon": "pa-KA",
+  "example": "Пока́, до за́втра!",
+  "exampleUz": "Xayr, ertagacha!"
+ },
+ {
+  "id": "ru-370",
+  "deck": "ru-phrases",
+  "term": "до свида́ния",
+  "uz": "xayr (rasmiy)",
+  "phon": "da svi-DA-ni-ya",
+  "example": "До свида́ния, всего́ хоро́шего!",
+  "exampleUz": "Xayr, hammasi yaxshi bo'lsin!"
+ },
+ {
+  "id": "ru-371",
+  "deck": "ru-phrases",
+  "term": "спаси́бо",
+  "uz": "rahmat",
+  "phon": "spa-SI-ba",
+  "example": "Большо́е спаси́бо.",
+  "exampleUz": "Katta rahmat."
+ },
+ {
+  "id": "ru-372",
+  "deck": "ru-phrases",
+  "term": "пожа́луйста",
+  "uz": "iltimos / arzimaydi",
+  "phon": "pa-JA-lu-sta",
+  "example": "Пожа́луйста, сади́тесь.",
+  "exampleUz": "Iltimos, o'tiring."
+ },
+ {
+  "id": "ru-373",
+  "deck": "ru-phrases",
+  "term": "извини́те",
+  "uz": "kechirasiz",
+  "phon": "iz-vi-NI-te",
+  "example": "Извини́те, где туале́т?",
+  "exampleUz": "Kechirasiz, hojatxona qayerda?"
+ },
+ {
+  "id": "ru-374",
+  "deck": "ru-phrases",
+  "term": "прости́те",
+  "uz": "uzr",
+  "phon": "pras-TI-te",
+  "example": "Прости́те за опозда́ние.",
+  "exampleUz": "Kechikkanim uchun uzr."
+ },
+ {
+  "id": "ru-375",
+  "deck": "ru-phrases",
+  "term": "да",
+  "uz": "ha",
+  "phon": "da",
+  "example": "Да, я понима́ю.",
+  "exampleUz": "Ha, tushunaman."
+ },
+ {
+  "id": "ru-376",
+  "deck": "ru-phrases",
+  "term": "нет",
+  "uz": "yo'q",
+  "phon": "net",
+  "example": "Нет, спаси́бо.",
+  "exampleUz": "Yo'q, rahmat."
+ },
+ {
+  "id": "ru-377",
+  "deck": "ru-phrases",
+  "term": "хорошо́",
+  "uz": "yaxshi",
+  "phon": "xa-ra-SHO",
+  "example": "Хорошо́, договори́лись.",
+  "exampleUz": "Yaxshi, kelishdik."
+ },
+ {
+  "id": "ru-378",
+  "deck": "ru-phrases",
+  "term": "ла́дно",
+  "uz": "mayli",
+  "phon": "LAD-na",
+  "example": "Ла́дно, я приду́.",
+  "exampleUz": "Mayli, kelaman."
+ },
+ {
+  "id": "ru-379",
+  "deck": "ru-phrases",
+  "term": "коне́чно",
+  "uz": "albatta",
+  "phon": "ka-NESH-na",
+  "example": "Коне́чно, мо́жно.",
+  "exampleUz": "Albatta, mumkin."
+ },
+ {
+  "id": "ru-380",
+  "deck": "ru-phrases",
+  "term": "поня́тно",
+  "uz": "tushunarli",
+  "phon": "pa-NYAT-na",
+  "example": "Поня́тно, спаси́бо.",
+  "exampleUz": "Tushunarli, rahmat."
+ },
+ {
+  "id": "ru-381",
+  "deck": "ru-phrases",
+  "term": "ничего́",
+  "uz": "hechqisi yo'q",
+  "phon": "ni-chi-VO",
+  "example": "Ничего́, не стра́шно.",
+  "exampleUz": "Hechqisi yo'q."
+ },
+ {
+  "id": "ru-382",
+  "deck": "ru-phrases",
+  "term": "споко́йной но́чи",
+  "uz": "xayrli tun",
+  "phon": "spa-KOY-nay NO-chi",
+  "example": "Споко́йной но́чи, ма́ма!",
+  "exampleUz": "Xayrli tun, ona!"
+ },
+ {
+  "id": "ru-383",
+  "deck": "ru-phrases",
+  "term": "ну́жно",
+  "uz": "kerak",
+  "phon": "NUJ-na",
+  "example": "Мне ну́жно к врачу́.",
+  "exampleUz": "Menga shifokorga borish kerak."
+ },
+ {
+  "id": "ru-384",
+  "deck": "ru-phrases",
+  "term": "мо́жно",
+  "uz": "mumkin",
+  "phon": "MOJ-na",
+  "example": "Мо́жно войти́?",
+  "exampleUz": "Kirsam bo'ladimi?"
+ },
+ {
+  "id": "ru-385",
+  "deck": "ru-phrases",
+  "term": "нельзя́",
+  "uz": "mumkin emas",
+  "phon": "nil-ZYA",
+  "example": "Здесь нельзя́ кури́ть.",
+  "exampleUz": "Bu yerda chekish mumkin emas."
+ },
+ {
+  "id": "ru-386",
+  "deck": "ru-phrases",
+  "term": "о́чень",
+  "uz": "juda",
+  "phon": "O-chin",
+  "example": "О́чень вку́сно.",
+  "exampleUz": "Juda mazali."
+ },
+ {
+  "id": "ru-387",
+  "deck": "ru-phrases",
+  "term": "то́же",
+  "uz": "ham (shuningdek)",
+  "phon": "TO-je",
+  "example": "Я то́же хочу́.",
+  "exampleUz": "Men ham xohlayman."
+ },
+ {
+  "id": "ru-388",
+  "deck": "ru-phrases",
+  "term": "то́лько",
+  "uz": "faqat",
+  "phon": "TOL-ka",
+  "example": "То́лько оди́н.",
+  "exampleUz": "Faqat bitta."
+ },
+ {
+  "id": "ru-389",
+  "deck": "ru-phrases",
+  "term": "и́ли",
+  "uz": "yoki",
+  "phon": "I-li",
+  "example": "Чай и́ли ко́фе?",
+  "exampleUz": "Choy yoki qahva?"
+ },
+ {
+  "id": "ru-390",
+  "deck": "ru-phrases",
+  "term": "потому́ что",
+  "uz": "chunki",
+  "phon": "pa-ta-MU shta",
+  "example": "Я до́ма, потому́ что бо́лен.",
+  "exampleUz": "Men uydaman, chunki kasalman."
+ },
+ {
+  "id": "ru-391",
+  "deck": "ru-phrases",
+  "term": "пожа́луйста, ме́дленнее",
+  "uz": "sekinroq, iltimos",
+  "phon": "pa-JA-lu-sta MED-li-ni-ye",
+  "example": "Говори́те, пожа́луйста, ме́дленнее.",
+  "exampleUz": "Iltimos, sekinroq gapiring."
+ },
+ {
+  "id": "ru-392",
+  "deck": "ru-phrases",
+  "term": "как дела́",
+  "uz": "ishlar qalay",
+  "phon": "kak di-LA",
+  "example": "Как дела́? — Хорошо́, спаси́бо.",
+  "exampleUz": "Ishlar qalay? — Yaxshi, rahmat."
+ },
+ {
+  "id": "ru-393",
+  "deck": "ru-phrases",
+  "term": "прия́тно познако́миться",
+  "uz": "tanishganimdan xursandman",
+  "phon": "pri-YAT-na paz-na-KO-mit-sya",
+  "example": "Мне о́чень прия́тно познако́миться.",
+  "exampleUz": "Tanishganimdan juda xursandman."
+ },
+ {
+  "id": "ru-394",
+  "deck": "ru-phrases",
+  "term": "всего́ до́брого",
+  "uz": "omad tilayman",
+  "phon": "fsi-VO DO-bra-va",
+  "example": "Всего́ до́брого, до встре́чи!",
+  "exampleUz": "Omad, ko'rishguncha!"
+ },
+ {
+  "id": "ru-395",
+  "deck": "ru-phrases",
+  "term": "с днём рожде́ния",
+  "uz": "tug'ilgan kuningiz bilan",
+  "phon": "s dnyom razh-DE-ni-ya",
+  "example": "С днём рожде́ния, ба́бушка!",
+  "exampleUz": "Tug'ilgan kuning bilan, buvi!"
+ },
+ {
+  "id": "ru-396",
+  "deck": "ru-question",
+  "term": "кто",
+  "uz": "kim",
+  "phon": "kto",
+  "example": "Кто э́то?",
+  "exampleUz": "Bu kim?"
+ },
+ {
+  "id": "ru-397",
+  "deck": "ru-question",
+  "term": "что",
+  "uz": "nima",
+  "phon": "shto",
+  "example": "Что э́то?",
+  "exampleUz": "Bu nima?"
+ },
+ {
+  "id": "ru-398",
+  "deck": "ru-question",
+  "term": "где",
+  "uz": "qayerda",
+  "phon": "gde",
+  "example": "Где ва́ша су́мка?",
+  "exampleUz": "Sumkangiz qayerda?"
+ },
+ {
+  "id": "ru-399",
+  "deck": "ru-question",
+  "term": "куда́",
+  "uz": "qayerga",
+  "phon": "ku-DA",
+  "example": "Куда́ вы идёте?",
+  "exampleUz": "Qayerga ketyapsiz?"
+ },
+ {
+  "id": "ru-400",
+  "deck": "ru-question",
+  "term": "отку́да",
+  "uz": "qayerdan",
+  "phon": "at-KU-da",
+  "example": "Я не знал, отку́да э́то пришло́.",
+  "exampleUz": "Bu qayerdan kelganini bilmasdim."
+ },
+ {
+  "id": "ru-401",
+  "deck": "ru-question",
+  "term": "когда́",
+  "uz": "qachon",
+  "phon": "kag-DA",
+  "example": "Когда́-то я хоте́л быть астрофи́зиком.",
+  "exampleUz": "Bir paytlar men astrofizik bo'lishni xohlardim."
+ },
+ {
+  "id": "ru-402",
+  "deck": "ru-question",
+  "term": "почему́",
+  "uz": "nega",
+  "phon": "pa-chi-MU",
+  "example": "Почему́ вы не идёте?",
+  "exampleUz": "Nega bormayapsiz?"
+ },
+ {
+  "id": "ru-403",
+  "deck": "ru-question",
+  "term": "заче́м",
+  "uz": "nima uchun",
+  "phon": "za-CHEM",
+  "example": "Заче́м вам э́то?",
+  "exampleUz": "Sizga bu nega kerak?"
+ },
+ {
+  "id": "ru-404",
+  "deck": "ru-question",
+  "term": "как",
+  "uz": "qanday",
+  "phon": "kak",
+  "example": "Как вас зову́т?",
+  "exampleUz": "Ismingiz nima?"
+ },
+ {
+  "id": "ru-405",
+  "deck": "ru-question",
+  "term": "како́й",
+  "uz": "qanday (sifat)",
+  "phon": "ka-KOY",
+  "example": "Како́й сего́дня день?",
+  "exampleUz": "Bugun qaysi kun?"
+ },
+ {
+  "id": "ru-406",
+  "deck": "ru-question",
+  "term": "ско́лько",
+  "uz": "qancha",
+  "phon": "SKOL-ka",
+  "example": "Ско́лько сто́ит хлеб?",
+  "exampleUz": "Non qancha turadi?"
+ },
+ {
+  "id": "ru-407",
+  "deck": "ru-question",
+  "term": "чей",
+  "uz": "kimning",
+  "phon": "chey",
+  "example": "Чей э́то телефо́н?",
+  "exampleUz": "Bu kimning telefoni?"
+ },
+ {
+  "id": "ru-408",
+  "deck": "ru-question",
+  "term": "я",
+  "uz": "men",
+  "phon": "ya",
+  "example": "Я здесь.",
+  "exampleUz": "Men shu yerdaman."
+ },
+ {
+  "id": "ru-409",
+  "deck": "ru-question",
+  "term": "ты",
+  "uz": "sen",
+  "phon": "ty",
+  "example": "Ты до́лжен рискну́ть, что́бы сде́лать э́то.",
+  "exampleUz": "Buni qilish uchun sen tavakkal qilishing kerak."
+ },
+ {
+  "id": "ru-410",
+  "deck": "ru-question",
+  "term": "он",
+  "uz": "u (erkak)",
+  "phon": "on",
+  "example": "Он врач.",
+  "exampleUz": "U shifokor."
+ },
+ {
+  "id": "ru-411",
+  "deck": "ru-question",
+  "term": "она́",
+  "uz": "u (ayol)",
+  "phon": "a-NA",
+  "example": "Она́ была́ краси́вой в своё вре́мя.",
+  "exampleUz": "U o'z davrida go'zal edi."
+ },
+ {
+  "id": "ru-412",
+  "deck": "ru-question",
+  "term": "оно́",
+  "uz": "u (narsa)",
+  "phon": "a-NO",
+  "example": "Оно́ рабо́тает.",
+  "exampleUz": "U ishlayapti."
+ },
+ {
+  "id": "ru-413",
+  "deck": "ru-question",
+  "term": "мы",
+  "uz": "biz",
+  "phon": "my",
+  "example": "Мы в па́рке.",
+  "exampleUz": "Biz parkdamiz."
+ },
+ {
+  "id": "ru-414",
+  "deck": "ru-question",
+  "term": "вы",
+  "uz": "siz / sizlar",
+  "phon": "vy",
+  "example": "Вы говори́те по-ру́сски?",
+  "exampleUz": "Siz ruscha gapirasizmi?"
+ },
+ {
+  "id": "ru-415",
+  "deck": "ru-question",
+  "term": "они́",
+  "uz": "ular",
+  "phon": "a-NI",
+  "example": "Они́ до́ма.",
+  "exampleUz": "Ular uyda."
+ },
+ {
+  "id": "ru-416",
+  "deck": "ru-question",
+  "term": "э́то",
+  "uz": "bu",
+  "phon": "E-ta",
+  "example": "Э́то мой брат.",
+  "exampleUz": "Bu mening akam."
+ },
+ {
+  "id": "ru-417",
+  "deck": "ru-question",
+  "term": "здесь",
+  "uz": "bu yerda",
+  "phon": "zdes",
+  "example": "Здесь хорошо́.",
+  "exampleUz": "Bu yerda yaxshi."
+ },
+ {
+  "id": "ru-418",
+  "deck": "ru-question",
+  "term": "там",
+  "uz": "u yerda",
+  "phon": "tam",
+  "example": "Там апте́ка.",
+  "exampleUz": "U yerda dorixona."
+ },
+ {
+  "id": "ru-419",
+  "deck": "ru-question",
+  "term": "сюда́",
+  "uz": "bu yoqqa",
+  "phon": "syu-DA",
+  "example": "Иди́те сюда́.",
+  "exampleUz": "Bu yoqqa keling."
+ }
 ];

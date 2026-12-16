@@ -10,7 +10,6 @@ export interface LangConfig {
   track: 'en' | 'ru';
   title: string;
   sub: string;
-  lang: 'en-US' | 'ru-RU';
   path: PathStep[];
   grammar: GrammarLesson[];
   dialogues: Dialogue[];
@@ -20,11 +19,11 @@ export interface LangConfig {
 }
 
 export const enConfig: LangConfig = {
-  track: 'en', title: 'Ingliz tili', sub: "A0 dan B1 gacha — o'zbek tilida tushuntirish bilan.", lang: 'en-US',
+  track: 'en', title: 'Ingliz tili', sub: "A0 dan B1 gacha — o'zbek tilida tushuntirish bilan.",
   path: enPath, grammar: enGrammar, dialogues: enDialogues, decks: enDecks, words: enWords,
 };
 export const ruConfig: LangConfig = {
-  track: 'ru', title: 'Rus tili', sub: "A0 dan B1 gacha — o'zbek tilida tushuntirish bilan.", lang: 'ru-RU',
+  track: 'ru', title: 'Rus tili', sub: "A0 dan B1 gacha — o'zbek tilida tushuntirish bilan.",
   path: ruPath, grammar: ruGrammar, dialogues: ruDialogues, decks: ruDecks, words: ruWords,
   extra: { label: 'Kirill va talaffuz', node: <RussianAlphabet /> },
 };

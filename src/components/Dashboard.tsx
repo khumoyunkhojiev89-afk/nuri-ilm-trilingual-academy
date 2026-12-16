@@ -1,8 +1,10 @@
 import { useRef, useState } from 'react';
-import { Flame, Download, Upload, Play, Star } from 'lucide-react';
+import { Flame, Download, Upload, Play, Star, CloudDownload } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useApp, patch, exportJson, importJson, addCard, getState } from '../lib/store';
 import { cards, cardById, trackName, type Track } from '../lib/cards';
+import { dueCount } from '../lib/sm2';
+import { cacheAllAudio } from '../lib/audio';
 import { useT, BookmarkBtn } from './ui';
 import type { TabId } from '../App';
 
@@ -24,7 +26,14 @@ export default function Dashboard({ go }: { go: (t: TabId) => void }) {
   const q = QUOTES[day % QUOTES.length];
   const pct = Math.min(1, s.todayXp / s.dailyGoal);
   const R = 52, C = 2 * Math.PI * R;
-  const due = Object.values(s.srs).filter((c) => c.due <= Date.now()).length;
+  const due = dueCount(s.srs);
+  const [prog, setProg] = useState<[number, number] | null>(null);
+  const downloadAudio = async () => {
+    setProg([0, 1]);
+    const failed = await cacheAllAudio((d, n) => setProg([d, n]));
+    setMsg(failed ? `${failed} ta audio yuklanmadi. Internetni tekshirib, qayta urinib ko'ring.` : "Barcha audio oflayn rejim uchun saqlandi ✓");
+    setProg(null);
+  };
 
   // Smart daily mix: top up each track with 4 new cards, then open flashcards.
   const startMix = () => {
@@ -83,6 +92,11 @@ export default function Dashboard({ go }: { go: (t: TabId) => void }) {
         </div>
       </div>
 
+      <button className="card w-full flex items-center justify-between text-left border-gold" onClick={() => go('practice')}>
+        <span><b className="text-lg">{t('Takrorlash kerak')}</b><br /><span className="text-sm text-ink/60">Нужно повторить · Review due</span></span>
+        <span aria-label={`${due} ta karta`} className="rounded-full bg-gold text-ink font-bold text-xl px-4 py-1">{due}</span>
+      </button>
+
       <div className="card bg-emerald text-white">
         <h2 className="font-bold text-lg">{t('Bugungi Dars')}</h2>
         <p className="text-white/85 mb-3">{t("Har bir yo'nalishdan 4 tadan yangi so'z va takrorlash kartalari.")}</p>
@@ -117,6 +131,7 @@ export default function Dashboard({ go }: { go: (t: TabId) => void }) {
         <label className="flex items-center gap-2"><input type="checkbox" checked={s.cyr} onChange={(e) => patch({ cyr: e.target.checked })} />
           {t("O'zbekcha tushuntirishlar Kirill alifbosida")} (Ўзбек)</label>
         <div className="flex gap-2 flex-wrap">
+          <button className="btn-ghost" disabled={!!prog} onClick={() => { void downloadAudio(); }}><CloudDownload size={18} /> {prog ? `${prog[0]}/${prog[1]}` : t("Audioni oflayn yuklab olish")}</button>
           <button className="btn-ghost" onClick={doExport}><Download size={18} /> {t('Zaxira nusxa (JSON)')}</button>
           <button className="btn-ghost" onClick={() => file.current?.click()}><Upload size={18} /> {t('Tiklash')}</button>
           <input ref={file} type="file" accept="application/json" hidden onChange={(e) => { void onImport(e.target.files?.[0]); e.target.value = ''; }} />

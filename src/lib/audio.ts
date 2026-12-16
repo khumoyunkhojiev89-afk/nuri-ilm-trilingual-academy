@@ -1,74 +1,49 @@
-import { globalAyah } from './quranIndex';
+import { audioMap } from '../data/audioMap';
 
-const pad = (n: number, w = 3) => String(n).padStart(w, '0');
+// Human recordings only (Quran reciter, Wikimedia Commons / Lingua Libre speakers, Tatoeba contributors).
+// Items without a verified local recording simply have no audio key and show no play button.
 let current: HTMLAudioElement | null = null;
-let loopToken = 0;
+let token = 0;
+
+export const hasAudio = (key: string) => key in audioMap;
+export const ayahKey = (surah: number, ayah: number) => `ay:${surah}:${ayah}`;
 
 export function stopAll() {
-  loopToken++;
+  token++;
   if (current) { current.pause(); current = null; }
-  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 }
 
-function playUrls(urls: string[], rate: number, loop: boolean): Promise<boolean> {
+/** Plays a recording by key. Resolves false if the key has no file or the file fails to play. */
+export function play(key: string, rate = 1, loop = false): Promise<boolean> {
+  const src = audioMap[key];
+  if (!src) return Promise.resolve(false);
+  stopAll();
+  const mine = token;
   return new Promise((resolve) => {
-    const token = ++loopToken;
-    if (current) current.pause();
-    let i = 0;
-    const tryNext = () => {
-      if (token !== loopToken) return resolve(true);
-      if (i >= urls.length) return resolve(false);
-      const a = new Audio(urls[i++]);
-      current = a;
-      a.preload = 'auto';
-      a.playbackRate = rate;
-      a.onerror = tryNext;
-      a.onended = () => { if (loop && token === loopToken) { a.currentTime = 0; void a.play(); } else resolve(true); };
-      a.play().catch(tryNext);
+    const a = new Audio(src); // relative path: works under a GitHub Pages sub-path
+    current = a;
+    a.playbackRate = rate;
+    a.onerror = () => resolve(false);
+    a.onended = () => {
+      if (loop && mine === token) { a.currentTime = 0; void a.play(); } else resolve(true);
     };
-    tryNext();
+    a.play().catch(() => resolve(false));
   });
 }
 
-/** Full-ayah recitation (Mishary Alafasy). Falls back from Islamic Network to EveryAyah. Returns false if offline & uncached. */
-export function playAyah(surah: number, ayah: number, rate = 1, loop = false) {
-  const g = globalAyah(surah, ayah);
-  return playUrls([
-    `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${g}.mp3`,
-    `https://everyayah.com/data/Alafasy_128kbps/${pad(surah)}${pad(ayah)}.mp3`,
-  ], rate, loop);
-}
+export const playAyah = (surah: number, ayah: number, rate = 1, loop = false) => play(ayahKey(surah, ayah), rate, loop);
+export const playWord = (surah: number, ayah: number, word: number, rate = 1) => play(`w:${surah}:${ayah}:${word}`, rate);
 
-/** Single word audio; falls back to device Arabic voice if the CDN is unreachable. */
-export async function playWord(surah: number, ayah: number, word: number, text: string, rate = 1) {
-  const ok = await playUrls([`https://verses.quran.com/wbw/${pad(surah)}_${pad(ayah)}_${pad(word)}.mp3`], rate, false);
-  if (!ok) speak(text, 'ar-SA', rate);
-}
-
-let voices: SpeechSynthesisVoice[] = [];
-const loadVoices = () => { if ('speechSynthesis' in window) voices = window.speechSynthesis.getVoices(); };
-if ('speechSynthesis' in window) { loadVoices(); window.speechSynthesis.onvoiceschanged = loadVoices; }
-
-const FEMALE = /female|zira|hazel|samantha|aria|jenny|susan|libby|sonia|svetlana|irina|milena|katya|tatyana|yelena|victoria|karen|moira|tessa|fiona|google (uk english female|us english|русский)/i;
-
-function pickVoice(lang: string): SpeechSynthesisVoice | undefined {
-  const base = lang.slice(0, 2);
-  const pool = voices.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(base));
-  const exact = pool.filter((v) => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase());
-  const order = [...exact, ...pool];
-  return order.find((v) => FEMALE.test(v.name)) ?? order[0];
-}
-
-export function ttsAvailable(lang: string) { return 'speechSynthesis' in window && !!pickVoice(lang); }
-
-/** Native speech via the browser. `slow` = 0.7x. Russian stress marks are stripped for the engine. */
-export function speak(text: string, lang: 'en-US' | 'en-GB' | 'ru-RU' | 'ar-SA', rate = 1) {
-  if (!('speechSynthesis' in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text.replace(/́/g, ''));
-  u.lang = lang;
-  u.rate = rate;
-  const v = pickVoice(lang) ?? (lang === 'en-US' ? pickVoice('en-GB') : undefined);
-  if (v) u.voice = v;
-  window.speechSynthesis.speak(u);
+/** Downloads every recording into the offline cache; reports progress. */
+export async function cacheAllAudio(onProgress: (done: number, total: number) => void): Promise<number> {
+  const urls = Array.from(new Set(Object.values(audioMap)));
+  const cache = await caches.open('nuri-ilm-audio-v1');
+  let done = 0, failed = 0;
+  for (let i = 0; i < urls.length; i += 6) {
+    await Promise.all(urls.slice(i, i + 6).map(async (u) => {
+      try { if (!(await cache.match(u))) await cache.add(u); } catch { failed++; }
+      onProgress(++done, urls.length);
+    }));
+  }
+  return failed;
 }

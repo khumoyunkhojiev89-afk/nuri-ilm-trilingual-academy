@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { cards, allCards, cardById, stripStress, trackName, type Card, type Track } from '../lib/cards';
+import { cards, allCards, cardById, stripStress, trackName, playCard, type Track } from '../lib/cards';
 import { letters, harakat } from '../data/arabicData';
 import { enGrammar } from '../data/englishData';
 import { ruGrammar } from '../data/russianData';
-import { speak } from '../lib/audio';
+import { dueCount, whenLabel, type Grade } from '../lib/sm2';
 import { addXp, addCard, gradeCard, useApp } from '../lib/store';
 import type { BuilderTask } from '../types';
 import { Page, SubTabs, SpeakBtn, useT } from './ui';
@@ -19,7 +19,6 @@ type Q =
   | { kind: 'build'; title: string; task: BuilderTask };
 
 const choicesFrom = (pool: string[], answer: string) => shuffle([answer, ...pick(pool.filter((x) => x !== answer), 3)]);
-const langOf = (c: Card) => (c.track === 'ru' ? 'ru-RU' : 'en-US');
 
 function makeQuestion(track: Track | 'all'): Q {
   const tr: Track = track === 'all' ? (['en', 'ru', 'ar'] as Track[])[Math.floor(Math.random() * 3)] : track;
@@ -28,7 +27,7 @@ function makeQuestion(track: Track | 'all'): Q {
   const pool = cards[tr];
   if (type === 'listen') {
     const c = pick(pool, 1)[0];
-    return { kind: 'choice', title: 'Tinglang va tanlang', prompt: 'Qaysi so\'zni eshitdingiz?', audio: () => speak(c.front, langOf(c), 0.9), options: choicesFrom(pool.map((x) => x.front), c.front), answer: c.front };
+    return { kind: 'choice', title: 'Tinglang va tanlang', prompt: 'Qaysi so\'zni eshitdingiz?', audio: () => { void playCard(c); }, options: choicesFrom(pool.map((x) => x.front), c.front), answer: c.front };
   }
   if (type === 'match') {
     const set = pick(pool, 5);
@@ -40,8 +39,8 @@ function makeQuestion(track: Track | 'all'): Q {
     return { kind: 'build', title: 'Gapni tuzing', task: b };
   }
   if (type === 'fill') {
-    const withBlank = pool.filter((c) => stripStress(c.example).toLowerCase().includes(stripStress(c.front).toLowerCase()));
-    const c = pick(withBlank.length ? withBlank : pool, 1)[0];
+    const withBlank = pool.filter((c) => c.example && stripStress(c.example).toLowerCase().includes(stripStress(c.front).toLowerCase()));
+    const c = pick(withBlank.length ? withBlank : pool.filter((x) => x.example), 1)[0];
     const ex = stripStress(c.example);
     const term = stripStress(c.front);
     const i = ex.toLowerCase().indexOf(term.toLowerCase());
@@ -141,38 +140,61 @@ function Quiz({ track, onExit }: { track: Track | 'all'; onExit: () => void }) {
   );
 }
 
+const GRADES: { g: Grade; uz: string; ru: string; en: string; cls: string }[] = [
+  { g: 0, uz: 'Qayta', ru: 'Снова', en: 'Again', cls: 'bg-red-700 text-white' },
+  { g: 1, uz: 'Qiyin', ru: 'Трудно', en: 'Hard', cls: 'bg-gold text-ink' },
+  { g: 2, uz: 'Yaxshi', ru: 'Хорошо', en: 'Good', cls: 'bg-emerald text-white' },
+  { g: 3, uz: 'Oson', ru: 'Легко', en: 'Easy', cls: 'bg-emerald-dark text-white' },
+];
+
 function Flashcards() {
   const t = useT();
   const { srs } = useApp();
   const [shown, setShown] = useState(false);
-  const due = Object.values(srs).filter((c) => c.due <= Date.now()).sort((a, b) => a.due - b.due);
+  const [last, setLast] = useState('');
+  const now = Date.now();
+  const due = Object.values(srs).filter((c) => c.due <= now).sort((a, b) => a.due - b.due);
   const cur = due[0];
   const card = cur && cardById.get(cur.id);
   const addNew = (tr: Track) => {
     let n = 0;
     for (const c of cards[tr]) { if (n >= 5) break; if (!srs[c.id]) { addCard({ id: c.id, track: tr }); n++; } }
   };
+  const grade = (g: Grade) => {
+    if (!cur) return;
+    setLast(whenLabel(cur, g));
+    gradeCard(cur.id, g);
+    setShown(false);
+  };
   return (
     <div className="space-y-3">
       <div className="card flex flex-wrap gap-2 items-center text-sm">
-        <span>{t('Takrorlash kerak')}: <b>{due.length}</b> / {Object.keys(srs).length}</span>
+        <span>{t('Takrorlash kerak')} · Нужно повторить · Review due: <b>{dueCount(srs)}</b> / {Object.keys(srs).length}</span>
         {(['en', 'ru', 'ar'] as Track[]).map((tr) => <button key={tr} className="chip" onClick={() => addNew(tr)}>+5 {t(trackName[tr])}</button>)}
       </div>
+      {last && <p role="status" className="text-sm text-emerald">{t('Keyingi takrorlash')} · Следующее повторение · Next review: {last}</p>}
       {!card || !cur ? (
-        <div className="card text-center">{Object.keys(srs).length ? t("Bugungi takrorlash tugadi. Barakalla! 🌙") : t("Boshlash uchun yuqoridan yangi so'zlar qo'shing.")}</div>
+        <div className="card text-center space-y-1">
+          <p>{Object.keys(srs).length ? t("Bugungi takrorlash tugadi. Barakalla! 🌙") : t("Boshlash uchun yuqoridan yangi so'zlar qo'shing.")}</p>
+          <p className="text-sm text-ink/60">Повторение на сегодня завершено · All reviews done for today</p>
+        </div>
       ) : (
         <div className="card text-center space-y-3">
           <div className="text-xs text-ink/50">{t(trackName[card.track])}</div>
           <div className={card.track === 'ar' ? 'ar ar-xl' : 'text-4xl font-bold text-emerald-dark'}>{card.front}</div>
-          <SpeakBtn onPlay={(s) => card.play(s)} />
+          <SpeakBtn k={card.key} />
           {shown ? (
             <>
               <div className="text-xl">{t(card.back)} <span className="text-ink/60 text-base">[{t(card.phon)}]</span></div>
-              <div className={`text-sm text-ink/70 ${card.track === 'ar' ? 'ar text-xl' : ''}`}>{card.example}<br />{t(card.exampleUz)}</div>
-              <div className="grid grid-cols-3 gap-2">
-                <button className="btn bg-red-700" onClick={() => { gradeCard(cur.id, 0); setShown(false); }}>{t('Qiyin')}</button>
-                <button className="btn bg-gold text-ink" onClick={() => { gradeCard(cur.id, 1); setShown(false); }}>{t("O'rtacha")}</button>
-                <button className="btn" onClick={() => { gradeCard(cur.id, 2); setShown(false); }}>{t('Oson')}</button>
+              {card.example && <div className={`text-sm text-ink/70 ${card.track === 'ar' ? 'ar text-xl' : ''}`}>{card.example}<br />{t(card.exampleUz)}</div>}
+              {card.exKey && <SpeakBtn small slow={false} k={card.exKey} />}
+              <div className="grid grid-cols-4 gap-2">
+                {GRADES.map((x) => (
+                  <button key={x.g} className={`btn flex-col !px-1 ${x.cls}`} onClick={() => grade(x.g)}>
+                    <span>{t(x.uz)}</span><span className="text-[11px] font-normal opacity-90">{x.ru} · {x.en}</span>
+                    <span className="text-[10px] font-normal opacity-80">{whenLabel(cur, x.g).split(' · ')[0]}</span>
+                  </button>
+                ))}
               </div>
             </>
           ) : <button className="btn" onClick={() => setShown(true)}>{t("Javobni ko'rsatish")}</button>}

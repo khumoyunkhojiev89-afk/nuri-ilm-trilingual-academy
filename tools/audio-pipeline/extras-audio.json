@@ -1,0 +1,685 @@
+{
+ "ru": {
+  "мы": {
+   "title": "File:Ru-мы.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ru-%D0%BC%D1%8B.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "рыба": {
+   "title": "File:Ru-рыба.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ru-%D1%80%D1%8B%D0%B1%D0%B0.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 2.0 fr"
+  },
+  "сын": {
+   "title": "File:Ru-сын.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ru-%D1%81%D1%8B%D0%BD.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "дым": {
+   "title": "File:Ru-дым.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ru-%D0%B4%D1%8B%D0%BC.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "сыр": {
+   "title": "File:Ru-сыр.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ru-%D1%81%D1%8B%D1%80.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "вы": {
+   "title": "File:Ru-вы.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ru-%D0%B2%D1%8B.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "борщ": {
+   "title": "File:Ru-борщ.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ru-%D0%B1%D0%BE%D1%80%D1%89.ogg",
+   "artist": "Gulnara Streit (Shtooka Project)",
+   "license": "CC BY 2.0 fr"
+  },
+  "щётка": {
+   "title": "File:Ru-щётка.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ru-%D1%89%D1%91%D1%82%D0%BA%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "щука": {
+   "title": "File:Ru-щука.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ru-%D1%89%D1%83%D0%BA%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "овощи": {
+   "title": "File:Ru-овощи.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ru-%D0%BE%D0%B2%D0%BE%D1%89%D0%B8.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "цена": {
+   "title": "File:Ru-цена.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ru-%D1%86%D0%B5%D0%BD%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "цветок": {
+   "title": "File:Ru-цветок.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ru-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 2.0 fr"
+  },
+  "курица": {
+   "title": "File:Ru-курица.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ru-%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "птица": {
+   "title": "File:Ru-птица.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ru-%D0%BF%D1%82%D0%B8%D1%86%D0%B0.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 2.0 fr"
+  },
+  "цирк": {
+   "title": "File:Ru-цирк.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ru-%D1%86%D0%B8%D1%80%D0%BA.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "улица": {
+   "title": "File:Ru-улица.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ru-%D1%83%D0%BB%D0%B8%D1%86%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "жена": {
+   "title": "File:Ru-жена.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ru-%D0%B6%D0%B5%D0%BD%D0%B0.ogg",
+   "artist": "Tsca.bot",
+   "license": "CC BY 2.0 fr"
+  },
+  "жить": {
+   "title": "File:Ru-жить.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ru-%D0%B6%D0%B8%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "жарко": {
+   "title": "File:Ru-жарко.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ru-%D0%B6%D0%B0%D1%80%D0%BA%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "нож": {
+   "title": "File:Ru-нож.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ru-%D0%BD%D0%BE%D0%B6.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "раньше": {
+   "title": "File:Ru-раньше.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ru-%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "очень": {
+   "title": "File:Ru-очень.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ru-%D0%BE%D1%87%D0%B5%D0%BD%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "школа": {
+   "title": "File:Ru-школа.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ru-%D1%88%D0%BA%D0%BE%D0%BB%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "шапка": {
+   "title": "File:Ru-шапка.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ru-%D1%88%D0%B0%D0%BF%D0%BA%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "шесть": {
+   "title": "File:Ru-шесть.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ru-%D1%88%D0%B5%D1%81%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "хорошо": {
+   "title": "File:Ru-хорошо.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ru-%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "машина": {
+   "title": "File:Ru-машина.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ru-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "мать": {
+   "title": "File:Ru-мать.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ru-%D0%BC%D0%B0%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "день": {
+   "title": "File:Ru-день.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ru-%D0%B4%D0%B5%D0%BD%D1%8C.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "соль": {
+   "title": "File:Ru-соль.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ru-%D1%81%D0%BE%D0%BB%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "пальто": {
+   "title": "File:Ru-пальто.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ru-%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "семья": {
+   "title": "File:Ru-семья.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ru-%D1%81%D0%B5%D0%BC%D1%8C%D1%8F.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "учитель": {
+   "title": "File:Ru-учитель.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ru-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.ogg",
+   "artist": "Elena Krizhanovsky",
+   "license": "Public domain"
+  },
+  "подъезд": {
+   "title": "File:Ru-подъезд.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ru-%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%B7%D0%B4.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "объяснить": {
+   "title": "File:Ru-объяснить.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ru-%D0%BE%D0%B1%D1%8A%D1%8F%D1%81%D0%BD%D0%B8%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "съесть": {
+   "title": "File:Ru-съесть.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ru-%D1%81%D1%8A%D0%B5%D1%81%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "въезд": {
+   "title": "File:Ru-въезд.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ru-%D0%B2%D1%8A%D0%B5%D0%B7%D0%B4.ogg",
+   "artist": "1640max",
+   "license": "CC BY-SA 4.0"
+  },
+  "река": {
+   "title": "File:Ru-река.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ru-%D1%80%D0%B5%D0%BA%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "рынок": {
+   "title": "File:Ru-рынок.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ru-%D1%80%D1%8B%D0%BD%D0%BE%D0%BA.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "работа": {
+   "title": "File:Ru-работа.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ru-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "трудный": {
+   "title": "File:Ru-трудный.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ru-%D1%82%D1%80%D1%83%D0%B4%D0%BD%D1%8B%D0%B9.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "спасибо": {
+   "title": "File:Ru-спасибо.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ru-%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "хлеб": {
+   "title": "File:Ru-хлеб.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ru-%D1%85%D0%BB%D0%B5%D0%B1.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "ходить": {
+   "title": "File:Ru-ходить.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ru-%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "ухо": {
+   "title": "File:Ru-ухо.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ru-%D1%83%D1%85%D0%BE.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 2.0 fr"
+  },
+  "тихо": {
+   "title": "File:Ru-тихо.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ru-%D1%82%D0%B8%D1%85%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "муха": {
+   "title": "File:Ru-муха.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ru-%D0%BC%D1%83%D1%85%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "чай": {
+   "title": "File:Ru-чай.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ru-%D1%87%D0%B0%D0%B9.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "час": {
+   "title": "File:Ru-час.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ru-%D1%87%D0%B0%D1%81.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "человек": {
+   "title": "File:Ru-человек.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ru-%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "конечно": {
+   "title": "File:Ru-конечно.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ru-%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "молоко": {
+   "title": "File:Ru-молоко.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ru-%D0%BC%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "вода": {
+   "title": "File:Ru-вода.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ru-%D0%B2%D0%BE%D0%B4%D0%B0.ogg",
+   "artist": "Alexander Mikhalenko",
+   "license": "CC BY-SA 3.0"
+  },
+  "замок": {
+   "title": "File:Ru-замок.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ru-%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "голова": {
+   "title": "File:Ru-голова.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ru-%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr"
+  },
+  "собака": {
+   "title": "File:Ru-собака.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ru-%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "дома": {
+   "title": "File:Ru-дома.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ru-%D0%B4%D0%BE%D0%BC%D0%B0.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "арбуз": {
+   "title": "File:Ru-арбуз.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ru-%D0%B0%D1%80%D0%B1%D1%83%D0%B7.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "банан": {
+   "title": "File:Ru-банан.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ru-%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "газета": {
+   "title": "File:Ru-газета.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ru-%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr"
+  },
+  "дорога": {
+   "title": "File:Ru-дорога.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ru-%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "еда": {
+   "title": "File:Ru-еда.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ru-%D0%B5%D0%B4%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "ёлка": {
+   "title": "File:Ru-ёлка.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ru-%D1%91%D0%BB%D0%BA%D0%B0.ogg",
+   "artist": "1640max",
+   "license": "CC BY-SA 4.0"
+  },
+  "зима": {
+   "title": "File:Ru-зима.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ru-%D0%B7%D0%B8%D0%BC%D0%B0.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 3.0 fr"
+  },
+  "игра": {
+   "title": "File:Ru-игра.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ru-%D0%B8%D0%B3%D1%80%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "книга": {
+   "title": "File:Ru-книга.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ru-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "луна": {
+   "title": "File:Ru-луна.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ru-%D0%BB%D1%83%D0%BD%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "небо": {
+   "title": "File:Ru-небо.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ru-%D0%BD%D0%B5%D0%B1%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "окно": {
+   "title": "File:Ru-окно.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ru-%D0%BE%D0%BA%D0%BD%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "папа": {
+   "title": "File:Ru-папа.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ru-%D0%BF%D0%B0%D0%BF%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "сестра": {
+   "title": "File:Ru-сестра.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ru-%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "тетрадь": {
+   "title": "File:Ru-тетрадь.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ru-%D1%82%D0%B5%D1%82%D1%80%D0%B0%D0%B4%D1%8C.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "утро": {
+   "title": "File:Ru-утро.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ru-%D1%83%D1%82%D1%80%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "фрукты": {
+   "title": "File:Ru-фрукты.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ru-%D1%84%D1%80%D1%83%D0%BA%D1%82%D1%8B.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "часы": {
+   "title": "File:Ru-часы.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ru-%D1%87%D0%B0%D1%81%D1%8B.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "это": {
+   "title": "File:Ru-это.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ru-%D1%8D%D1%82%D0%BE.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "юбка": {
+   "title": "File:Ru-юбка.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ru-%D1%8E%D0%B1%D0%BA%D0%B0.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 3.0 us"
+  },
+  "яблоко": {
+   "title": "File:Ru-яблоко.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ru-%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE.ogg",
+   "artist": "",
+   "license": "CC BY 2.0 fr"
+  },
+  "йогурт": {
+   "title": "File:LL-Q7737 (rus)-Rominf-йогурт.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/LL-Q7737_%28rus%29-Rominf-%D0%B9%D0%BE%D0%B3%D1%83%D1%80%D1%82.wav",
+   "artist": "Speaker: Rominf\nRecorder: Rominf",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "letters": {
+  "А": {
+   "title": "File:Ru-01-буква-А.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ru-01-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%90.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Б": {
+   "title": "File:Ru-02-буква-Б.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ru-02-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%91.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "В": {
+   "title": "File:Ru-03-буква-В.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ru-03-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%92.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Г": {
+   "title": "File:Ru-04-буква-Г.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ru-04-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%93.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Д": {
+   "title": "File:Ru-05-буква-Д.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ru-05-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%94.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Е": {
+   "title": "File:Ru-06-буква-Е.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ru-06-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%95.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ё": {
+   "title": "File:Ru-07-буква-Ё.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ru-07-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%81.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ж": {
+   "title": "File:Ru-08-буква-Ж.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ru-08-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%96.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "З": {
+   "title": "File:Ru-09-буква-З.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ru-09-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%97.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "И": {
+   "title": "File:Ru-10-буква-И.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ru-10-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%98.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Й": {
+   "title": "File:Ru-11-буква-Й.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ru-11-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%99.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "К": {
+   "title": "File:Ru-12-буква-К.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ru-12-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9A.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Л": {
+   "title": "File:Ru-13-буква-Л.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ru-13-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9B.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "М": {
+   "title": "File:Ru-14-буква-М.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ru-14-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9C.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Н": {
+   "title": "File:Ru-15-буква-Н.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ru-15-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9D.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "О": {
+   "title": "File:Ru-16-буква-О.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ru-16-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9E.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "П": {
+   "title": "File:Ru-17-буква-П.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ru-17-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%9F.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Р": {
+   "title": "File:Ru-18-буква-Р.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ru-18-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A0.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "С": {
+   "title": "File:Ru-19-буква-С.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ru-19-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A1.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Т": {
+   "title": "File:Ru-20-буква-Т.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ru-20-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A2.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "У": {
+   "title": "File:Ru-21-буква-У.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ru-21-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A3.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ф": {
+   "title": "File:Ru-22-буква-Ф.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ru-22-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A4.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Х": {
+   "title": "File:Ru-23-буква-Х.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ru-23-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A5.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ц": {
+   "title": "File:Ru-24-буква-Ц.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ru-24-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A6.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ч": {
+   "title": "File:Ru-25-буква-Ч.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ru-25-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A7.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ш": {
+   "title": "File:Ru-26-буква-Ш.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ru-26-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A8.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Щ": {
+   "title": "File:Ru-27-буква-Щ.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ru-27-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%A9.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ъ": {
+   "title": "File:Ru-28-буква-Ъ.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ru-28-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AA.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ы": {
+   "title": "File:Ru-29-буква-Ы.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ru-29-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AB.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ь": {
+   "title": "File:Ru-30-буква-Ь.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ru-30-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AC.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Э": {
+   "title": "File:Ru-31-буква-Э.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ru-31-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AD.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ю": {
+   "title": "File:Ru-32-буква-Ю.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Ru-32-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AE.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  },
+  "Я": {
+   "title": "File:Ru-33-буква-Я.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ru-33-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0-%D0%AF.ogg",
+   "artist": "Cherus",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "arLetters": {},
+ "alphabetAr": {
+  "title": "File:حروف الأبجدية العربية Arabic alphabet.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D8%AD%D8%B1%D9%88%D9%81_%D8%A7%D9%84%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_Arabic_alphabet.ogg",
+  "artist": "Ibraheem alex at Arabic Wikipedia",
+  "license": "GFDL"
+ }
+}

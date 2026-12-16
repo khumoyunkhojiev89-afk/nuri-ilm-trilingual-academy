@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import type { AppState, SrsCard } from '../types';
-import { review } from './sm2';
+import { review, type Grade } from './sm2';
 
 const KEY = 'nuri-ilm-state-v1';
 export const today = () => new Date().toLocaleDateString('sv-SE');
@@ -59,13 +59,13 @@ export function addCard(card: Pick<SrsCard, 'id' | 'track'>) {
   set({ ...state, srs: { ...state.srs, [card.id]: { ...card, ease: 2.5, interval: 0, reps: 0, due: 0 } } });
 }
 
-export function gradeCard(id: string, q: 0 | 1 | 2) {
+export function gradeCard(id: string, q: Grade) {
   const c = state.srs[id];
   if (!c) return;
   const next = review(c, q);
   const mastered = next.interval >= 21 ? Array.from(new Set([...state.mastered, id])) : state.mastered.filter((x) => x !== id);
   set({ ...state, srs: { ...state.srs, [id]: next }, mastered });
-  addXp(q === 0 ? 2 : q === 1 ? 4 : 6);
+  addXp([1, 3, 5, 7][q]);
 }
 
 export function exportJson(): string { return JSON.stringify(state, null, 2); }

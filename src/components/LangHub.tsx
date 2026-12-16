@@ -3,14 +3,14 @@ import { CheckCircle2 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import type { Dialogue } from '../types';
 import type { LangConfig } from './langConfigs';
-import { speak } from '../lib/audio';
+import { play, hasAudio } from '../lib/audio';
 import { addXp, addCard, useApp } from '../lib/store';
 import { Page, SubTabs, SpeakBtn, BookmarkBtn, useT } from './ui';
 import TileBuilder from './TileBuilder';
 
 type V = 'path' | 'grammar' | 'dialogs' | 'vocab' | 'extra';
 
-function Roleplay({ d, lang }: { d: Dialogue; lang: LangConfig['lang'] }) {
+function Roleplay({ d }: { d: Dialogue }) {
   const t = useT();
   const roles = Array.from(new Set(d.lines.map((l) => l.speaker)));
   const [me, setMe] = useState(roles[0]);
@@ -22,7 +22,7 @@ function Roleplay({ d, lang }: { d: Dialogue; lang: LangConfig['lang'] }) {
     if (step + 1 >= d.lines.length) { addXp(10); confetti({ particleCount: 80, spread: 70 }); setStep(0); setShown(false); return; }
     const n = d.lines[step + 1];
     setStep(step + 1); setShown(false);
-    if (n.speaker !== me) speak(n.text, lang, 0.9);
+    if (n.speaker !== me) void play(`dlg:${d.id}:${step + 1}`);
   };
   return (
     <div className="space-y-2 bg-emerald-soft rounded-xl p-3">
@@ -39,7 +39,7 @@ function Roleplay({ d, lang }: { d: Dialogue; lang: LangConfig['lang'] }) {
         <div>
           <p className="text-lg font-semibold">{line.text}</p>
           <p className="text-sm">{t(line.uz)} · <i>{t(line.phon)}</i></p>
-          <SpeakBtn onPlay={(s) => speak(line.text, lang, s ? 0.7 : 1)} />
+          <SpeakBtn k={`dlg:${d.id}:${step}`} />
         </div>
       )}
       <button className="btn" onClick={next}>{step + 1 >= d.lines.length ? t('Tugatish (+10 XP)') : t('Keyingi')}</button>
@@ -85,8 +85,8 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
             <h2 className="font-bold text-lg">{t(g.title)}</h2>
             {g.body.map((p, i) => <p key={i}>{t(p)}</p>)}
             <ul className="divide-y text-sm">
-              {g.examples.map((e) => (
-                <li key={e.src} className="py-1 flex items-center justify-between gap-2"><span><b>{e.src}</b><br /><span className="text-ink/70">{t(e.uz)}</span></span><SpeakBtn small onPlay={(s) => speak(e.src, cfg.lang, s ? 0.7 : 1)} /></li>
+              {g.examples.map((e, i) => (
+                <li key={e.src} className="py-1 flex items-center justify-between gap-2"><span><b>{e.src}</b><br /><span className="text-ink/70">{t(e.uz)}</span></span><SpeakBtn small k={`gr:${g.id}:${i}`} /></li>
               ))}
             </ul>
           </div>
@@ -109,13 +109,13 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
             <button className={`chip ${!role ? 'chip-on' : ''}`} onClick={() => setRole(false)}>{t("O'qish")}</button>
             <button className={`chip ${role ? 'chip-on' : ''}`} onClick={() => setRole(true)}>{t('Rolli mashq')}</button>
           </div>
-          {role ? <Roleplay key={dlg.id} d={dlg} lang={cfg.lang} /> : (
+          {role ? <Roleplay key={dlg.id} d={dlg} /> : (
             <div className="card divide-y">
               {dlg.lines.map((l, i) => (
                 <div key={i} className="py-2 flex items-start justify-between gap-2">
                   <div><span className="text-xs text-gold font-semibold">{l.speaker}</span>
                     <p className="font-semibold">{l.text}</p><p className="text-sm">{t(l.uz)}</p><p className="text-sm text-ink/60 italic">{t(l.phon)}</p></div>
-                  <SpeakBtn small onPlay={(s) => { speak(l.text, cfg.lang, s ? 0.7 : 1); addXp(1); }} />
+                  <SpeakBtn small k={`dlg:${dlg.id}:${i}`} />
                 </div>
               ))}
             </div>
@@ -130,10 +130,10 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
               <div>
                 <div className="text-lg font-bold">{w.term} <span className="text-sm font-normal text-ink/60">[{t(w.phon)}]</span></div>
                 <div>{t(w.uz)}</div>
-                <div className="text-sm text-ink/70">{w.example} — {t(w.exampleUz)}</div>
+                {w.example && <div className="text-sm text-ink/70">{w.example} — {t(w.exampleUz)}</div>}
               </div>
               <div className="flex flex-col items-end">
-                <span className="flex"><BookmarkBtn id={w.id} /><SpeakBtn small onPlay={(s) => speak(w.term, cfg.lang, s ? 0.7 : 1)} /></span>
+                <span className="flex"><BookmarkBtn id={w.id} /><SpeakBtn small k={w.id} />{hasAudio(w.id + ':ex') && <SpeakBtn small slow={false} k={w.id + ':ex'} />}</span>
                 <button className="text-sm text-emerald underline mt-1" disabled={!!srs[w.id]} onClick={() => addCard({ id: w.id, track: cfg.track })}>{srs[w.id] ? <CheckCircle2 size={16} /> : t("Takrorlashga")}</button>
               </div>
             </div>

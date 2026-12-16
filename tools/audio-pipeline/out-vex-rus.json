@@ -1,0 +1,2042 @@
+{
+ "ru-001": {
+  "sid": "467790",
+  "text": "Ма́ма купи́ла две буты́лки апельси́нового со́ка.",
+  "uz": "Onam ikkita shisha apelsin sharbati sotib oldi."
+ },
+ "ru-002": {
+  "sid": "591328",
+  "text": "Па́па и ма́ма подари́ли мне велосипе́д.",
+  "uz": "Dadam va onam menga velosiped sovg'a qilishdi."
+ },
+ "ru-003": {
+  "sid": "408007",
+  "text": "Я делю́ кварти́ру со свои́м бра́том.",
+  "uz": "Men ukam (akam) bilan kvartirani baham ko'raman."
+ },
+ "ru-004": {
+  "sid": "407361",
+  "text": "Это твой стака́н или твое́й сестры́?",
+  "uz": "Bu sening stakaningmi yoki opangning (singlingning)?"
+ },
+ "ru-005": {
+  "skip": true,
+  "sid": "398934",
+  "text": "Она провела в комнату старого мужчину."
+ },
+ "ru-006": {
+  "skip": true,
+  "sid": "435739",
+  "text": "Я скажу женщине то, что знаю."
+ },
+ "ru-007": {
+  "sid": "409772",
+  "text": "Он рассказа́л своему́ сы́ну интере́сную исто́рию.",
+  "uz": "U o'g'liga qiziqarli bir voqeani aytib berdi."
+ },
+ "ru-008": {
+  "skip": true,
+  "sid": "352405",
+  "text": "Её дочь сбежала с молодым писателем."
+ },
+ "ru-009": {
+  "sid": "408147",
+  "text": "Мы волну́емся за де́душку и ба́бушку.",
+  "uz": "Biz bobo va buvimiz uchun xavotirdamiz."
+ },
+ "ru-010": {
+  "sid": "408147",
+  "text": "Мы волну́емся за де́душку и ба́бушку.",
+  "uz": "Biz bobo va buvimiz uchun xavotirdamiz."
+ },
+ "ru-011": {
+  "sid": "407838",
+  "text": "Ребёнок приста́вал к нему́ с вопро́сами.",
+  "uz": "Bola unga savollar bilan yopishib oldi."
+ },
+ "ru-012": {
+  "sid": "370845",
+  "text": "Нелюби́мые де́ти прочне́й стоя́т на нога́х.",
+  "uz": "Sevilmagan bolalar oyog'ida mustahkamroq turadi."
+ },
+ "ru-013": {
+  "skip": true,
+  "sid": "410631",
+  "text": "У семи нянек дитя без глазу."
+ },
+ "ru-014": {
+  "sid": "412503",
+  "text": "Она́ не хо́чет зави́сеть от роди́телей.",
+  "uz": "U ota-onasiga qaram bo'lishni xohlamaydi."
+ },
+ "ru-015": {
+  "skip": true,
+  "sid": "399180",
+  "text": "Вам остаётся только доверять друг другу."
+ },
+ "ru-016": {
+  "sid": "408378",
+  "text": "У неё ма́ло друзе́й и подру́г.",
+  "uz": "Uning do'stlari va dugonalari kam."
+ },
+ "ru-017": {
+  "skip": true,
+  "sid": "415909",
+  "text": "Их так много, что не сосчитать."
+ },
+ "ru-018": {
+  "skip": true,
+  "sid": "442271",
+  "text": "Эта провинция снабжает соседей различным сырьём."
+ },
+ "ru-019": {
+  "sid": "583855",
+  "text": "Мой дя́дя живёт ря́дом со шко́лой.",
+  "uz": "Amakim (tog'am) maktab yonida yashaydi."
+ },
+ "ru-020": {
+  "sid": "415923",
+  "text": "Я провёл ле́то у мое́й тёти.",
+  "uz": "Men yozni xolam (ammam) uyida o'tkazdim."
+ },
+ "ru-022": {
+  "skip": true,
+  "sid": "423153",
+  "text": "Я запер дверь, оставив ключи внутри."
+ },
+ "ru-023": {
+  "sid": "397819",
+  "text": "Челове́к-пау́к кру́той. А пауки́ — нет.",
+  "uz": "O'rgimchak odam zo'r. Lekin o'rgimchaklar unday emas."
+ },
+ "ru-024": {
+  "sid": "435739",
+  "text": "Я скажу́ же́нщине то, что зна́ю.",
+  "uz": "Men ayolga bilganimni aytaman."
+ },
+ "ru-025": {
+  "sid": "398934",
+  "text": "Она́ провела́ в ко́мнату ста́рого мужчи́ну.",
+  "uz": "U keksa erkakni xonaga olib kirdi."
+ },
+ "ru-026": {
+  "sid": "407270",
+  "text": "Что э́то за ма́льчик там пла́вает?",
+  "uz": "U yerda suzayotgan bu qanday bola?"
+ },
+ "ru-027": {
+  "sid": "419126",
+  "text": "Над де́вочкой смея́лись все её однокла́ссники.",
+  "uz": "Qizchani barcha sinfdoshlari ustidan kulishdi."
+ },
+ "ru-028": {
+  "sid": "441453",
+  "text": "Он отрасти́л бороду́, что́бы выгляде́ть взросле́е.",
+  "uz": "U kattaroq ko'rinish uchun soqol qo'ydirdi."
+ },
+ "ru-029": {
+  "sid": "439716",
+  "text": "Она́ гото́вит хлеб свои́м со́бственным спо́собом.",
+  "uz": "U non tayyorlashni o'ziga xos usulda qiladi."
+ },
+ "ru-030": {
+  "sid": "337577",
+  "text": "Этот сыр изгото́влен из овечьего молока́.",
+  "uz": "Bu pishloq qo'y sutidan tayyorlangan."
+ },
+ "ru-031": {
+  "skip": true,
+  "sid": "407817",
+  "text": "Не водись с этим дрянным мальчишкой."
+ },
+ "ru-032": {
+  "sid": "427248",
+  "text": "Не́которые лю́бят чай, други́е предпочита́ют ко́фе.",
+  "uz": "Ba'zilar choyni yoqtiradi, boshqalar qahvani afzal ko'radi."
+ },
+ "ru-033": {
+  "sid": "415907",
+  "text": "Вы не принесёте мне ча́шечку ко́фе?",
+  "uz": "Menga bir finjon qahva olib kelmaysizmi?"
+ },
+ "ru-034": {
+  "sid": "466955",
+  "text": "Тума́н сего́дня густо́й как горо́ховый суп.",
+  "uz": "Bugun tuman no'xat sho'rvadek quyuq."
+ },
+ "ru-035": {
+  "sid": "441450",
+  "text": "На днях я купи́л фунт мя́са.",
+  "uz": "Yaqinda men bir funt go'sht sotib oldim."
+ },
+ "ru-036": {
+  "skip": true,
+  "sid": "411281",
+  "text": "Учащимся запрещено курить на территории школы."
+ },
+ "ru-037": {
+  "sid": "374664",
+  "text": "Джим пошёл лови́ть ры́бу на молу́.",
+  "uz": "Jim molda baliq tutgani ketdi."
+ },
+ "ru-038": {
+  "sid": "468032",
+  "text": "Яйца́ дешевы́ в э́то вре́мя го́да.",
+  "uz": "Yilning shu faslida tuxum arzon."
+ },
+ "ru-039": {
+  "sid": "337577",
+  "text": "Этот сыр изгото́влен из овечьего молока́.",
+  "uz": "Bu pishloq qo'y sutidan tayyorlangan."
+ },
+ "ru-040": {
+  "skip": true,
+  "sid": "399580",
+  "text": "Масако обычно идёт в школу пешком."
+ },
+ "ru-041": {
+  "sid": "418366",
+  "text": "Она́ постоя́нно пу́тает соль и са́хар.",
+  "uz": "U doim tuz bilan shakarni adashtiradi."
+ },
+ "ru-042": {
+  "sid": "418366",
+  "text": "Она́ постоя́нно пу́тает соль и са́хар.",
+  "uz": "U doim tuz bilan shakarni adashtiradi."
+ },
+ "ru-043": {
+  "skip": true,
+  "sid": "5500",
+  "text": "Ты должен рискнуть, чтобы сделать это."
+ },
+ "ru-044": {
+  "sid": "425662",
+  "text": "Я бы хоте́л бифште́кс с печёной карто́шкой.",
+  "uz": "Men pishirilgan kartoshkali bifshteks istardim."
+ },
+ "ru-045": {
+  "sid": "1208965",
+  "text": "Пасте́рнак - двухле́тнее расте́ние, как и морко́вь.",
+  "uz": "Oq sabzi ham xuddi sabzidek ikki yillik o'simlikdir."
+ },
+ "ru-046": {
+  "skip": true,
+  "sid": "528141",
+  "text": "Коренные американцы воевали с луком и стрелами."
+ },
+ "ru-047": {
+  "sid": "831920",
+  "text": "Моя́ тётя выра́щивает в огоро́де помидо́ры.",
+  "uz": "Xolam (ammam) bog'ida pomidor yetishtiradi."
+ },
+ "ru-048": {
+  "sid": "489022",
+  "text": "Како́й дли́нный огуре́ц!",
+  "uz": "Qanday uzun bodring!"
+ },
+ "ru-049": {
+  "skip": true,
+  "sid": "408354",
+  "text": "Я посадил в своем саду яблоню."
+ },
+ "ru-050": {
+  "skip": true,
+  "sid": "412667",
+  "text": "Банк открывается в 9:00 и закрывается в 15:00."
+ },
+ "ru-051": {
+  "sid": "511611",
+  "text": "Бо́льше всего́ я люблю́ виногра́дное желе́.",
+  "uz": "Men eng ko'p uzum jelesini yaxshi ko'raman."
+ },
+ "ru-052": {
+  "sid": "374154",
+  "text": "На столе́ в но́мере был арбу́з.",
+  "uz": "Xonadagi stolda tarvuz bor edi."
+ },
+ "ru-053": {
+  "sid": "426859",
+  "text": "Эту ды́ню бу́дет хорошо́ съесть за́втра.",
+  "uz": "Bu qovunni ertaga yegan yaxshi bo'ladi."
+ },
+ "ru-054": {
+  "sid": "1184523",
+  "text": "Чай с лимо́ном без са́хара, пожа́луйста.",
+  "uz": "Limonli, shakarsiz choy, iltimos."
+ },
+ "ru-055": {
+  "sid": "410512",
+  "text": "Она́ попыта́лась вы́жать сок из апельси́на.",
+  "uz": "U apelsindan sharbat siqib olishga urindi."
+ },
+ "ru-056": {
+  "skip": true,
+  "sid": "507047",
+  "text": "Сам кашу заварил, сам и расхлёбывай."
+ },
+ "ru-057": {
+  "sid": "501202",
+  "text": "Де́ти лю́бят макаро́ны с тома́тным со́усом.",
+  "uz": "Bolalar pomidor sousli makaronni yaxshi ko'radi."
+ },
+ "ru-058": {
+  "sid": "888704",
+  "text": "Мне нра́вится кита́йская ку́хня, осо́бенно пельме́ни и рис.",
+  "uz": "Menga xitoy oshxonasi, ayniqsa pelmen va guruch yoqadi."
+ },
+ "ru-059": {
+  "skip": true,
+  "sid": "370887",
+  "text": "Красивые цветы хороших плодов не приносят."
+ },
+ "ru-061": {
+  "sid": "330497",
+  "text": "\"Где твой дом?\" – \"Он вон там\".",
+  "uz": "\"Uying qayerda?\" - \"U anavi yerda.\""
+ },
+ "ru-062": {
+  "sid": "351228",
+  "text": "Мне понадобилось 3 дня, что́бы убра́ть ко́мнату.",
+  "uz": "Xonani yig'ishtirish uchun menga 3 kun kerak bo'ldi."
+ },
+ "ru-063": {
+  "sid": "408007",
+  "text": "Я делю́ кварти́ру со свои́м бра́том.",
+  "uz": "Men kvartirani akam (ukam) bilan baham ko'raman."
+ },
+ "ru-064": {
+  "skip": true,
+  "sid": "470607",
+  "text": "Какие блюда японской кухни вам нравятся?"
+ },
+ "ru-065": {
+  "sid": "351413",
+  "text": "Как то́лько дверь откры́лась, они́ убежа́ли.",
+  "uz": "Eshik ochilishi bilan ular yugurib ketishdi."
+ },
+ "ru-066": {
+  "sid": "407377",
+  "text": "Мэ́ри оста́вила сестру́, что́бы помы́ть о́кна.",
+  "uz": "Meri derazalarni yuvish uchun singlisini qoldirdi."
+ },
+ "ru-067": {
+  "skip": true,
+  "sid": "5433",
+  "text": "Я зарабатываю сто евро в день."
+ },
+ "ru-068": {
+  "skip": true,
+  "sid": "408101",
+  "text": "Немного студентов, которые читают на латыни."
+ },
+ "ru-069": {
+  "sid": "424464",
+  "text": "Он тогда́ лежа́л на той же крова́ти.",
+  "uz": "U o'shanda ayni shu karavotda yotgan edi."
+ },
+ "ru-070": {
+  "sid": "425238",
+  "text": "Этот дива́н занима́ет сли́шком мно́го ме́ста.",
+  "uz": "Bu divan juda ko'p joy egallaydi."
+ },
+ "ru-071": {
+  "sid": "446094",
+  "text": "Он порылся в шкафу́ в поиска́х ключа́.",
+  "uz": "U kalitni qidirib shkafni titkiladi."
+ },
+ "ru-072": {
+  "sid": "498799",
+  "text": "Свет от ла́мпы мерца́л в тума́не.",
+  "uz": "Lampaning nuri tumanda milt-milt qilardi."
+ },
+ "ru-073": {
+  "sid": "412746",
+  "text": "Вы бы не могли́ вы́ключить телеви́зор?",
+  "uz": "Televizorni o'chirib qo'ysangiz bo'ladimi?"
+ },
+ "ru-074": {
+  "sid": "547805",
+  "text": "Я никогда́ не ви́дел кра́сных холоди́льников.",
+  "uz": "Men hech qachon qizil muzlatgichni ko'rmaganman."
+ },
+ "ru-075": {
+  "skip": true,
+  "sid": "634877",
+  "text": "Они молились, подстелив под колени коврик."
+ },
+ "ru-076": {
+  "sid": "423153",
+  "text": "Я запер дверь, оста́вив ключи́ внутри́.",
+  "uz": "Men kalitlarni ichkarida qoldirib, eshikni qulfladim."
+ },
+ "ru-077": {
+  "skip": true,
+  "sid": "351213",
+  "text": "Даже если постирать, цвет не полиняет."
+ },
+ "ru-078": {
+  "sid": "370853",
+  "text": "Сте́ны име́ют у́ши, а сёдзи - глаза́.",
+  "uz": "Devorning qulog'i bor, shojining ko'zi bor."
+ },
+ "ru-079": {
+  "sid": "598327",
+  "text": "На потолке́ висе́ла краси́вая лю́стра.",
+  "uz": "Shiftda chiroyli qandil osilib turardi."
+ },
+ "ru-080": {
+  "skip": true,
+  "sid": "424553",
+  "text": "Большинство японцев принимает ванну каждый день."
+ },
+ "ru-081": {
+  "sid": "427198",
+  "text": "Дверь в туале́т в де́тской была́ закры́та.",
+  "uz": "Bolalar xonasidagi hojatxonaning eshigi yopiq edi."
+ },
+ "ru-082": {
+  "sid": "412749",
+  "text": "Моя́ рабо́та по до́му — мыть посу́ду.",
+  "uz": "Uydagi vazifam idish-tovoq yuvish."
+ },
+ "ru-083": {
+  "skip": true,
+  "sid": "408098",
+  "text": "Закрывайте окно, прежде чем ложиться спать."
+ },
+ "ru-084": {
+  "skip": true,
+  "sid": "682912",
+  "text": "Собака следовала за хозяином, виляя хвостом."
+ },
+ "ru-085": {
+  "sid": "613112",
+  "text": "Не разреша́йте ребёнку игра́ть с ножо́м.",
+  "uz": "Bolaga pichoq bilan o'ynashga ruxsat bermang."
+ },
+ "ru-086": {
+  "sid": "858441",
+  "text": "Не помо́жешь мне вы́мыть э́ти таре́лки?",
+  "uz": "Bu likopchalarni yuvishga yordam bermaysanmi?"
+ },
+ "ru-087": {
+  "sid": "415907",
+  "text": "Вы не принесёте мне ча́шечку ко́фе?",
+  "uz": "Menga bir finjon qahva olib kelmaysizmi?"
+ },
+ "ru-088": {
+  "sid": "444289",
+  "text": "Подожди́, пока́ ча́йник не засвисти́т.",
+  "uz": "Choynak hushtak chalguncha kutib tur."
+ },
+ "ru-089": {
+  "sid": "894641",
+  "text": "Он вчера́ купи́л шесть куско́в мы́ла.",
+  "uz": "U kecha olti bo'lak sovun sotib oldi."
+ },
+ "ru-090": {
+  "skip": true,
+  "sid": "439794",
+  "text": "У него довольно много ценных полотен."
+ },
+ "ru-091": {
+  "sid": "543141",
+  "text": "Зимо́й я сплю под двумя́ одея́лами.",
+  "uz": "Qishda men ikkita ko'rpa ostida uxlayman."
+ },
+ "ru-092": {
+  "sid": "427209",
+  "text": "Он положи́л го́лову на поду́шку.",
+  "uz": "U boshini yostiqqa qo'ydi."
+ },
+ "ru-093": {
+  "skip": true,
+  "sid": "407641",
+  "text": "Мы пока еще не слишком голодны."
+ },
+ "ru-094": {
+  "sid": "412485",
+  "text": "Он положи́л ру́ку мне на плечо́.",
+  "uz": "U qo'lini yelkamga qo'ydi."
+ },
+ "ru-095": {
+  "sid": "370845",
+  "text": "Нелюби́мые де́ти прочне́й стоя́т на нога́х.",
+  "uz": "Sevilmagan bolalar oyog'ida mustahkamroq turadi."
+ },
+ "ru-096": {
+  "sid": "370853",
+  "text": "Сте́ны име́ют у́ши, а сёдзи - глаза́.",
+  "uz": "Devorning qulog'i bor, shojining ko'zi bor."
+ },
+ "ru-097": {
+  "skip": true,
+  "sid": "445474",
+  "text": "Девочка носила в волосах жёлтые ленты."
+ },
+ "ru-098": {
+  "sid": "426514",
+  "text": "Прикрыва́й рот, когда́ ка́шляешь, чиха́ешь и́ли зева́ешь.",
+  "uz": "Yo'talganda, aksa urganda yoki esnaganda og'zingni yop."
+ },
+ "ru-099": {
+  "sid": "468844",
+  "text": "Он подслу́шивал, прислони́в у́хо к две́ри.",
+  "uz": "U qulog'ini eshikka tirab, tinglab turardi."
+ },
+ "ru-100": {
+  "sid": "423423",
+  "text": "Дарёному коню́ в зу́бы не смо́трят.",
+  "uz": "Sovg'a otning tishiga qarashmaydi."
+ },
+ "ru-101": {
+  "skip": true,
+  "sid": "414220",
+  "text": "Ваше имя стоит первым в списке."
+ },
+ "ru-102": {
+  "skip": true,
+  "sid": "397366",
+  "text": "Как долго живёт Кен в Кобе?"
+ },
+ "ru-103": {
+  "sid": "441523",
+  "text": "Наконе́ц-то я завоева́ла его́ се́рдце.",
+  "uz": "Nihoyat men uning yuragini zabt etdim."
+ },
+ "ru-104": {
+  "skip": true,
+  "sid": "351499",
+  "text": "Эта гора покрыта снегом круглый год."
+ },
+ "ru-105": {
+  "skip": true,
+  "sid": "424722",
+  "text": "Мужчина выдохнул ей в лицо дым."
+ },
+ "ru-106": {
+  "sid": "441426",
+  "text": "Пол пропусти́л ру́ку че́рез свои́ во́лосы.",
+  "uz": "Pol qo'lini sochlari orasidan o'tkazdi."
+ },
+ "ru-107": {
+  "skip": true,
+  "sid": "412516",
+  "text": "Мне нравится это пальто. Можно примерить?"
+ },
+ "ru-108": {
+  "sid": "330495",
+  "text": "Пойди́ к врачу́ взять про́писанное лека́рство!",
+  "uz": "Shifokorga borib, buyurilgan dorini ol!"
+ },
+ "ru-109": {
+  "sid": "584496",
+  "text": "Ну́жно ли мне остава́ться в больни́це?",
+  "uz": "Men kasalxonada qolishim kerakmi?"
+ },
+ "ru-110": {
+  "sid": "738300",
+  "text": "До кото́рого ча́са откры́та ва́ша апте́ка?",
+  "uz": "Dorixonangiz soat nechagacha ochiq?"
+ },
+ "ru-111": {
+  "sid": "330495",
+  "text": "Пойди́ к врачу́ взять про́писанное лека́рство!",
+  "uz": "Shifokorga borib, buyurilgan dorini ol!"
+ },
+ "ru-112": {
+  "skip": true,
+  "sid": "5444",
+  "text": "Мне всегда больше нравились таинственные персонажи."
+ },
+ "ru-113": {
+  "sid": "447507",
+  "text": "Те́ло бы́стро адапти́руется к переме́не температу́ры.",
+  "uz": "Tana haroratning o'zgarishiga tez moslashadi."
+ },
+ "ru-114": {
+  "sid": "903095",
+  "text": "У меня́ ка́шель и немно́го лихора́дит.",
+  "uz": "Mening yo'talim bor va biroz isitmalayapman."
+ },
+ "ru-115": {
+  "sid": "1055838",
+  "text": "Имея си́льный на́сморк, он отсу́тствовал в шко́ле сего́дня.",
+  "uz": "Qattiq burni bitgani uchun u bugun maktabda yo'q edi."
+ },
+ "ru-116": {
+  "sid": "498269",
+  "text": "Тре́нер до́лжен ду́мать о её здоро́вье.",
+  "uz": "Murabbiy uning sog'lig'i haqida o'ylashi kerak."
+ },
+ "ru-117": {
+  "sid": "441843",
+  "text": "Она́ вы́глядела так, бу́дто была́ больна́.",
+  "uz": "U go'yo kasaldek ko'rinardi."
+ },
+ "ru-118": {
+  "skip": true,
+  "sid": "498269",
+  "text": "Тренер должен думать о её здоровье."
+ },
+ "ru-120": {
+  "sid": "416080",
+  "text": "Фармаце́вт соста́вил для меня́ реце́пт.",
+  "uz": "Dorishunos men uchun retsept yozdi."
+ },
+ "ru-121": {
+  "skip": true,
+  "sid": "675543",
+  "text": "Под давлением силы и закон отступает."
+ },
+ "ru-122": {
+  "sid": "412329",
+  "text": "У меня́ аллерги́я на ры́бу.",
+  "uz": "Menda baliqqa allergiya bor."
+ },
+ "ru-123": {
+  "skip": true,
+  "sid": "351499",
+  "text": "Эта гора покрыта снегом круглый год."
+ },
+ "ru-124": {
+  "sid": "424918",
+  "text": "На обледене́лых у́лицах сло́жно сохраня́ть равнове́сие.",
+  "uz": "Muzlagan ko'chalarda muvozanatni saqlash qiyin."
+ },
+ "ru-125": {
+  "skip": true,
+  "sid": "370871",
+  "text": "На дороге смерти не бывает королей."
+ },
+ "ru-126": {
+  "sid": "337487",
+  "text": "Продаю́т ли в э́том магази́не тетра́ди?",
+  "uz": "Bu do'konda daftar sotiladimi?"
+ },
+ "ru-127": {
+  "sid": "424599",
+  "text": "Мать ка́ждый день хо́дит на ры́нок.",
+  "uz": "Onam har kuni bozorga boradi."
+ },
+ "ru-128": {
+  "sid": "5654",
+  "text": "Я не хочу́ идти́ в шко́лу.",
+  "uz": "Men maktabga borishni xohlamayman."
+ },
+ "ru-129": {
+  "sid": "412667",
+  "text": "Банк открыва́ется в 9:00 и закрыва́ется в 15:00.",
+  "uz": "Bank soat 9:00 da ochiladi va 15:00 da yopiladi."
+ },
+ "ru-130": {
+  "skip": true,
+  "sid": "412358",
+  "text": "Эта пара влюблённых продолжала пылкую переписку."
+ },
+ "ru-131": {
+  "sid": "749048",
+  "text": "Здесь где́-нибудь есть мече́ть?",
+  "uz": "Bu yerda biror joyda masjid bormi?"
+ },
+ "ru-132": {
+  "skip": true,
+  "sid": "430576",
+  "text": "Водитель не мог остановиться на сигнал."
+ },
+ "ru-133": {
+  "sid": "411243",
+  "text": "Я е́зжу в шко́лу на авто́бусе.",
+  "uz": "Men maktabga avtobusda boraman."
+ },
+ "ru-134": {
+  "skip": true,
+  "sid": "425167",
+  "text": "Мост имеет пролёт в сто метров."
+ },
+ "ru-135": {
+  "skip": true,
+  "sid": "5465",
+  "text": "Если бы я мог быть таким..."
+ },
+ "ru-136": {
+  "skip": true,
+  "sid": "374647",
+  "text": "Я бы хотел поехать в Лондон."
+ },
+ "ru-137": {
+  "sid": "407939",
+  "text": "Отсю́да до вокза́ла де́сять мину́т езды́.",
+  "uz": "Bu yerdan vokzalgacha o'n daqiqalik yo'l."
+ },
+ "ru-138": {
+  "sid": "412374",
+  "text": "Аэропо́рт был закры́т из-за тума́на.",
+  "uz": "Tuman sababli aeroport yopilgan edi."
+ },
+ "ru-139": {
+  "skip": true,
+  "sid": "407425",
+  "text": "Здешний климат мягче, чем в Москве."
+ },
+ "ru-140": {
+  "sid": "405907",
+  "text": "Пло́щадь Ры́нок — истори́ческий центр го́рода.",
+  "uz": "Rynok maydoni - shaharning tarixiy markazi."
+ },
+ "ru-141": {
+  "sid": "824053",
+  "text": "Мой ржа́вый \"фо́рд\" слома́лся, перегороди́в перекрёсток.",
+  "uz": "Zang bosgan \"Ford\"im buzilib, chorrahani to'sib qo'ydi."
+ },
+ "ru-142": {
+  "sid": "445710",
+  "text": "Сигна́л светофо́ра смени́лся на кра́сный.",
+  "uz": "Svetofor signali qizilga o'zgardi."
+ },
+ "ru-143": {
+  "sid": "415720",
+  "text": "В э́том рестора́не пода́ются превосхо́дные блю́да.",
+  "uz": "Bu restoranda ajoyib taomlar taqdim etiladi."
+ },
+ "ru-144": {
+  "skip": true,
+  "sid": "514269",
+  "text": "Я бы хотел работать в кафетерии."
+ },
+ "ru-145": {
+  "skip": true,
+  "sid": "5466",
+  "text": "Почему-то по ночам я бодрее."
+ },
+ "ru-146": {
+  "skip": true,
+  "sid": "338491",
+  "text": "Мне нравятся музыка и английский язык."
+ },
+ "ru-147": {
+  "sid": "518482",
+  "text": "Пожа́луйста, ти́ше. В теа́тре запрещено́ шуме́ть.",
+  "uz": "Iltimos, jimroq bo'ling. Teatrda shovqin qilish taqiqlangan."
+ },
+ "ru-148": {
+  "sid": "426935",
+  "text": "Гости́ница располага́ет но́мерами на тысячу посети́телей.",
+  "uz": "Mehmonxonada ming mehmonga mo'ljallangan xonalar bor."
+ },
+ "ru-149": {
+  "sid": "398918",
+  "text": "Он без колеба́ний прода́л свою́ маши́ну.",
+  "uz": "U ikkilanmay mashinasini sotdi."
+ },
+ "ru-150": {
+  "sid": "441025",
+  "text": "Ты одолжи́шь мне на час велосипе́д?",
+  "uz": "Menga bir soatga velosipedingni qarzga berasanmi?"
+ },
+ "ru-151": {
+  "skip": true,
+  "sid": "338469",
+  "text": "Билл старше меня на два года."
+ },
+ "ru-152": {
+  "skip": true,
+  "sid": "412721",
+  "text": "Я выполню своё предназначение любой ценой."
+ },
+ "ru-153": {
+  "sid": "5433",
+  "text": "Я зараба́тываю сто е́вро в день.",
+  "uz": "Men kuniga yuz yevro topaman."
+ },
+ "ru-154": {
+  "sid": "5466",
+  "text": "Почему́-то по ноча́м я бодре́е.",
+  "uz": "Negadir tunlari o'zimni tetikroq his qilaman."
+ },
+ "ru-155": {
+  "sid": "366841",
+  "text": "Ка́ждое у́тро они́ просыпа́ются в 6 часо́в.",
+  "uz": "Har kuni ertalab ular soat 6 da uyg'onishadi."
+ },
+ "ru-156": {
+  "skip": true,
+  "sid": "5481",
+  "text": "Мне потребуется вечность, чтобы всё объяснить."
+ },
+ "ru-157": {
+  "sid": "5596",
+  "text": "Я гада́л, поя́вишься ли ты сего́дня.",
+  "uz": "Bugun kelasanmi, deb o'ylab yurgandim."
+ },
+ "ru-158": {
+  "sid": "366816",
+  "text": "Я вчера́ прочита́л о́чень интере́сный расска́з.",
+  "uz": "Kecha men juda qiziqarli hikoya o'qidim."
+ },
+ "ru-159": {
+  "sid": "407630",
+  "text": "У меня́ есть вре́мя за́втра у́тром.",
+  "uz": "Ertaga ertalab mening vaqtim bor."
+ },
+ "ru-160": {
+  "sid": "5532",
+  "text": "На сле́дующей неде́ле мо́гут быть заморо́зки.",
+  "uz": "Kelasi haftada sovuq tushishi mumkin."
+ },
+ "ru-161": {
+  "sid": "351202",
+  "text": "Он стра́нствовал по Евро́пе не́сколько ме́сяцев.",
+  "uz": "U bir necha oy Yevropa bo'ylab sayohat qildi."
+ },
+ "ru-162": {
+  "skip": true,
+  "sid": "5543",
+  "text": "Мой компьютер кое на что годится."
+ },
+ "ru-163": {
+  "skip": true,
+  "sid": "337481",
+  "text": "Ты не знаешь, где мои часы?"
+ },
+ "ru-164": {
+  "sid": "400363",
+  "text": "Подожди́те меня́. Бу́ду мину́т че́рез де́сять.",
+  "uz": "Meni kuting. O'n daqiqadan keyin bo'laman."
+ },
+ "ru-165": {
+  "sid": "577545",
+  "text": "Пожа́луйста, на секу́нду, останьтесь на ли́нии.",
+  "uz": "Iltimos, bir soniya liniyada qoling."
+ },
+ "ru-166": {
+  "sid": "407832",
+  "text": "Како́е сейча́с вре́мя по ва́шим часа́м?",
+  "uz": "Soatingiz bo'yicha hozir soat necha?"
+ },
+ "ru-167": {
+  "skip": true,
+  "sid": "5481",
+  "text": "Мне потребуется вечность, чтобы всё объяснить."
+ },
+ "ru-168": {
+  "skip": true,
+  "sid": "426525",
+  "text": "Сначала мы нанесём удар по Киото."
+ },
+ "ru-169": {
+  "sid": "5444",
+  "text": "Мне всегда́ бо́льше нра́вились таи́нственные персона́жи.",
+  "uz": "Menga har doim sirli qahramonlar ko'proq yoqqan."
+ },
+ "ru-170": {
+  "sid": "412750",
+  "text": "Мы никогда́ не рабо́таем по воскресе́ньям.",
+  "uz": "Biz yakshanba kunlari hech qachon ishlamaymiz."
+ },
+ "ru-171": {
+  "skip": true,
+  "sid": "337481",
+  "text": "Ты не знаешь, где мои часы?"
+ },
+ "ru-172": {
+  "sid": "5483",
+  "text": "Иногда́ я не могу́ сдержа́ть эмо́ций.",
+  "uz": "Ba'zan his-tuyg'ularimni ushlab tura olmayman."
+ },
+ "ru-173": {
+  "sid": "426917",
+  "text": "Вы должны́ сдать отчёты в понеде́льник.",
+  "uz": "Siz hisobotlarni dushanbagacha topshirishingiz kerak."
+ },
+ "ru-174": {
+  "sid": "1283595",
+  "text": "Вечери́нка была́ отло́жена до сле́дующего вто́рника.",
+  "uz": "Ziyofat keyingi seshanbagacha qoldirildi."
+ },
+ "ru-175": {
+  "skip": true,
+  "sid": "370834",
+  "text": "Среди дурманящих цветов, куда действительность ушла?"
+ },
+ "ru-176": {
+  "skip": true,
+  "sid": "424167",
+  "text": "Мальчики маршировали по четверо в ряд."
+ },
+ "ru-177": {
+  "sid": "605784",
+  "text": "Я уви́жу его́ в сле́дующую пя́тницу.",
+  "uz": "Men uni keyingi juma kuni ko'raman."
+ },
+ "ru-178": {
+  "sid": "407906",
+  "text": "Ка́ждую суббо́ту мы игра́ем в футбо́л.",
+  "uz": "Har shanba kuni biz futbol o'ynaymiz."
+ },
+ "ru-179": {
+  "sid": "351433",
+  "text": "Ты за́нят в воскресе́нье по́сле полу́дня?",
+  "uz": "Yakshanba kuni tushdan keyin bandmisan?"
+ },
+ "ru-180": {
+  "sid": "337575",
+  "text": "Этот сад лу́чше всего́ выглядит весно́й.",
+  "uz": "Bu bog' eng chiroyli ko'rinishi bahorda."
+ },
+ "ru-181": {
+  "skip": true,
+  "sid": "374354",
+  "text": "Я пять лет изучал английский язык."
+ },
+ "ru-182": {
+  "sid": "419344",
+  "text": "Этой о́сенью я е́ду в Пари́ж.",
+  "uz": "Bu kuzda men Parijga ketaman."
+ },
+ "ru-183": {
+  "sid": "424182",
+  "text": "Зимо́й у нас тут мно́го снега́.",
+  "uz": "Qishda bizda bu yerda qor ko'p bo'ladi."
+ },
+ "ru-184": {
+  "sid": "374873",
+  "text": "Она́ была́ краси́вой в своё вре́мя.",
+  "uz": "U o'z davrida go'zal edi."
+ },
+ "ru-185": {
+  "skip": true,
+  "sid": "374653",
+  "text": "Он будет дома чуть раньше пяти."
+ },
+ "ru-186": {
+  "sid": "467154",
+  "text": "Оте́ц Джи́ма всегда́ прихо́дит домо́й по́здно.",
+  "uz": "Jimning otasi uyga doim kech keladi."
+ },
+ "ru-187": {
+  "sid": "935886",
+  "text": "Ноль стои́т пе́ред едини́цей.",
+  "uz": "Nol birdan oldin turadi."
+ },
+ "ru-188": {
+  "sid": "337590",
+  "text": "Пожа́луйста, дайте мне ещё оди́н шанс.",
+  "uz": "Iltimos, menga yana bir imkoniyat bering."
+ },
+ "ru-189": {
+  "sid": "338469",
+  "text": "Билл ста́рше меня́ на два го́да.",
+  "uz": "Bill mendan ikki yosh katta."
+ },
+ "ru-190": {
+  "sid": "351587",
+  "text": "Он ста́рше меня́ на три го́да.",
+  "uz": "U mendan uch yosh katta."
+ },
+ "ru-191": {
+  "sid": "397218",
+  "text": "Обы́чно я иду́ домо́й в четы́ре.",
+  "uz": "Odatda men soat to'rtda uyga ketaman."
+ },
+ "ru-192": {
+  "sid": "374354",
+  "text": "Я пять лет изуча́л англи́йский язы́к.",
+  "uz": "Men besh yil ingliz tilini o'rganganman."
+ },
+ "ru-193": {
+  "sid": "425432",
+  "text": "Мой де́душка обы́чно за́втракает в шесть.",
+  "uz": "Bobom odatda soat oltida nonushta qiladi."
+ },
+ "ru-194": {
+  "skip": true,
+  "sid": "410631",
+  "text": "У семи нянек дитя без глазу."
+ },
+ "ru-195": {
+  "sid": "447037",
+  "text": "Самолёт вылета́ет в во́семь часо́в утра́.",
+  "uz": "Samolyot ertalab soat sakkizda uchadi."
+ },
+ "ru-196": {
+  "sid": "441447",
+  "text": "Оди́н сте́жок, но во́время, сто́ит девяти́.",
+  "uz": "Bir chok, lekin o'z vaqtida, to'qqiztaga arziydi."
+ },
+ "ru-197": {
+  "sid": "400363",
+  "text": "Подожди́те меня́. Бу́ду мину́т че́рез де́сять.",
+  "uz": "Meni kuting. O'n daqiqadan keyin bo'laman."
+ },
+ "ru-198": {
+  "sid": "419736",
+  "text": "Моя́ семья́ жила́ здесь два́дцать лет.",
+  "uz": "Oilam bu yerda yigirma yil yashagan."
+ },
+ "ru-199": {
+  "sid": "417731",
+  "text": "Ей не мо́жет быть бо́льше тридцати́.",
+  "uz": "Uning yoshi o'ttizdan oshgan bo'lishi mumkin emas."
+ },
+ "ru-200": {
+  "sid": "424108",
+  "text": "На го́нку бы́ло заявлено́ пятьдеся́т уча́стников.",
+  "uz": "Poygaga ellik ishtirokchi ro'yxatdan o'tgan edi."
+ },
+ "ru-201": {
+  "sid": "5433",
+  "text": "Я зараба́тываю сто е́вро в день.",
+  "uz": "Men kuniga yuz yevro topaman."
+ },
+ "ru-202": {
+  "sid": "426509",
+  "text": "Тысячи люде́й бы́ли обману́ты э́той рекла́мой.",
+  "uz": "Minglab odamlar bu reklama tufayli aldandi."
+ },
+ "ru-203": {
+  "sid": "413212",
+  "text": "Дава́йте сде́лаем э́то как пе́рвый шаг.",
+  "uz": "Buni birinchi qadam sifatida qilaylik."
+ },
+ "ru-204": {
+  "sid": "439658",
+  "text": "Второ́е предложе́ние бы́ло сто́ль же дли́нным.",
+  "uz": "Ikkinchi gap ham xuddi shunday uzun edi."
+ },
+ "ru-205": {
+  "sid": "599829",
+  "text": "На тре́тьем часу́ у нас англи́йский.",
+  "uz": "Uchinchi soatda bizda ingliz tili."
+ },
+ "ru-206": {
+  "sid": "5576",
+  "text": "Я уже́ не зна́ю, что де́лать.",
+  "uz": "Men endi nima qilishni bilmayman."
+ },
+ "ru-207": {
+  "sid": "400572",
+  "text": "Он говори́л с тру́бкой во рту́.",
+  "uz": "U og'zida trubka bilan gapirardi."
+ },
+ "ru-208": {
+  "sid": "407443",
+  "text": "Ты до́лжен чита́ть по-англи́йски вслух.",
+  "uz": "Sen inglizcha ovoz chiqarib o'qishing kerak."
+ },
+ "ru-209": {
+  "skip": true,
+  "sid": "352405",
+  "text": "Её дочь сбежала с молодым писателем."
+ },
+ "ru-210": {
+  "sid": "5524",
+  "text": "Есть пробле́ма, кото́рую ты не понима́ешь.",
+  "uz": "Sen tushunmaydigan bir muammo bor."
+ },
+ "ru-211": {
+  "sid": "5517",
+  "text": "Я не знал, отку́да э́то пришло́.",
+  "uz": "Bu qayerdan kelganini bilmasdim."
+ },
+ "ru-212": {
+  "sid": "5450",
+  "text": "Когда́-то я хоте́л быть астрофи́зиком.",
+  "uz": "Bir paytlar men astrofizik bo'lishni xohlardim."
+ },
+ "ru-213": {
+  "skip": true,
+  "sid": "666820",
+  "text": "У меня в моче была кровь."
+ },
+ "ru-214": {
+  "sid": "374868",
+  "text": "Я зна́ю, что он лю́бит джаз.",
+  "uz": "Men uning jazni yaxshi ko'rishini bilaman."
+ },
+ "ru-215": {
+  "sid": "424637",
+  "text": "Всего́ лишь дыша́ть не зна́чит жить.",
+  "uz": "Faqat nafas olish yashash degani emas."
+ },
+ "ru-216": {
+  "sid": "397594",
+  "text": "Он рабо́тает на о́чень сумасше́дших прое́ктах.",
+  "uz": "U juda aqldan ozgan loyihalar ustida ishlaydi."
+ },
+ "ru-217": {
+  "skip": true,
+  "sid": "5427",
+  "text": "Каждый, в итоге, должен учиться сам."
+ },
+ "ru-218": {
+  "sid": "5427",
+  "text": "Ка́ждый, в ито́ге, до́лжен учи́ться сам.",
+  "uz": "Oxir-oqibat har kim o'zi o'qishi kerak."
+ },
+ "ru-219": {
+  "sid": "5654",
+  "text": "Я не хочу́ идти́ в шко́лу.",
+  "uz": "Men maktabga borishni xohlamayman."
+ },
+ "ru-220": {
+  "sid": "448057",
+  "text": "Нет ничего́ прия́тнее, чем е́хать домо́й.",
+  "uz": "Uyga ketishdan yoqimliroq narsa yo'q."
+ },
+ "ru-221": {
+  "sid": "424496",
+  "text": "Моя́ мать не лю́бит смотре́ть телеви́зор.",
+  "uz": "Onam televizor ko'rishni yoqtirmaydi."
+ },
+ "ru-222": {
+  "sid": "417685",
+  "text": "Студе́нты ти́хо сиде́ли и слу́шали ле́кцию.",
+  "uz": "Talabalar jim o'tirib, ma'ruzani tinglashdi."
+ },
+ "ru-223": {
+  "sid": "5456",
+  "text": "Большинство́ люде́й ду́мает, что я сумасше́дший.",
+  "uz": "Ko'pchilik meni aqldan ozgan deb o'ylaydi."
+ },
+ "ru-224": {
+  "sid": "5521",
+  "text": "Она́ спра́шивает, как э́то возмо́жно.",
+  "uz": "U bu qanday mumkinligini so'rayapti."
+ },
+ "ru-225": {
+  "skip": true,
+  "sid": "467281",
+  "text": "Билл часто не отвечает за базар."
+ },
+ "ru-226": {
+  "skip": true,
+  "sid": "413212",
+  "text": "Давайте сделаем это как первый шаг."
+ },
+ "ru-227": {
+  "skip": true,
+  "sid": "408007",
+  "text": "Я делю квартиру со своим братом."
+ },
+ "ru-228": {
+  "sid": "408698",
+  "text": "Ду́маю, он хо́чет купи́ть но́вый словарь.",
+  "uz": "Menimcha, u yangi lug'at sotib olmoqchi."
+ },
+ "ru-229": {
+  "skip": true,
+  "sid": "5524",
+  "text": "Есть проблема, которую ты не понимаешь."
+ },
+ "ru-230": {
+  "skip": true,
+  "sid": "426823",
+  "text": "Эти бездомные питаются тем, что найдут."
+ },
+ "ru-231": {
+  "skip": true,
+  "sid": "351667",
+  "text": "Он рисковал жизнью, чтобы спасти её."
+ },
+ "ru-232": {
+  "skip": true,
+  "sid": "426604",
+  "text": "Мы всегда должны готовиться к худшему."
+ },
+ "ru-233": {
+  "skip": true,
+  "sid": "412667",
+  "text": "Банк открывается в 9:00 и закрывается в 15:00."
+ },
+ "ru-234": {
+  "sid": "408098",
+  "text": "Закрыва́йте окно́, пре́жде чем ложи́ться спать.",
+  "uz": "Uxlashga yotishdan oldin derazani yoping."
+ },
+ "ru-235": {
+  "sid": "5572",
+  "text": "Я не хочу́ ждать так до́лго.",
+  "uz": "Men bunchalik uzoq kutishni xohlamayman."
+ },
+ "ru-236": {
+  "sid": "445496",
+  "text": "Её сын звони́л из Нью-Йо́рка.",
+  "uz": "Uning o'g'li Nyu-Yorkdan qo'ng'iroq qildi."
+ },
+ "ru-237": {
+  "sid": "425157",
+  "text": "Три бра́та должны́ помога́ть друг дру́гу.",
+  "uz": "Uch aka-uka bir-biriga yordam berishi kerak."
+ },
+ "ru-238": {
+  "sid": "424599",
+  "text": "Мать ка́ждый день хо́дит на ры́нок.",
+  "uz": "Onam har kuni bozorga boradi."
+ },
+ "ru-239": {
+  "sid": "415785",
+  "text": "На ум ему́ приходи́ли стра́нные мы́сли.",
+  "uz": "Uning xayoliga g'alati fikrlar kelardi."
+ },
+ "ru-240": {
+  "sid": "785493",
+  "text": "Боле́знь бы́стро прихо́дит, да ту́го уходи́т.",
+  "uz": "Kasallik tez keladi, lekin qiyin ketadi."
+ },
+ "ru-241": {
+  "sid": "467535",
+  "text": "Ты до́лжен находи́ться здесь до пяти́.",
+  "uz": "Sen beshgacha shu yerda bo'lishing kerak."
+ },
+ "ru-242": {
+  "sid": "437449",
+  "text": "Бери́ без предопла́ты, плати́ без перепла́ты.",
+  "uz": "Oldindan to'lovsiz ol, ortiqcha to'lamasdan to'la."
+ },
+ "ru-243": {
+  "skip": true,
+  "sid": "414220",
+  "text": "Ваше имя стоит первым в списке."
+ },
+ "ru-244": {
+  "skip": true,
+  "sid": "475360",
+  "text": "Немного дней отдыха тебе не помешают."
+ },
+ "ru-245": {
+  "sid": "408098",
+  "text": "Закрыва́йте окно́, пре́жде чем ложи́ться спать.",
+  "uz": "Uxlashga yotishdan oldin derazani yoping."
+ },
+ "ru-246": {
+  "skip": true,
+  "sid": "5444",
+  "text": "Мне всегда больше нравились таинственные персонажи."
+ },
+ "ru-247": {
+  "sid": "412659",
+  "text": "Они́ жа́ловались на свою́ ма́ленькую зарпла́ту.",
+  "uz": "Ular o'zlarining kichik maoshidan shikoyat qilishdi."
+ },
+ "ru-248": {
+  "skip": true,
+  "sid": "351794",
+  "text": "Эта книга хорошо продавалась в Японии."
+ },
+ "ru-249": {
+  "sid": "400321",
+  "text": "Не́которые лю́ди хоро́шие, не́которые лю́ди плохи́е.",
+  "uz": "Ba'zi odamlar yaxshi, ba'zilari yomon."
+ },
+ "ru-250": {
+  "skip": true,
+  "sid": "5561",
+  "text": "Нет, это не мой новый бойфренд."
+ },
+ "ru-251": {
+  "skip": true,
+  "sid": "338469",
+  "text": "Билл старше меня на два года."
+ },
+ "ru-252": {
+  "skip": true,
+  "sid": "352405",
+  "text": "Её дочь сбежала с молодым писателем."
+ },
+ "ru-253": {
+  "sid": "370887",
+  "text": "Краси́вые цветы́ хоро́ших плодо́в не прино́сят.",
+  "uz": "Chiroyli gullar yaxshi meva bermaydi."
+ },
+ "ru-254": {
+  "sid": "598902",
+  "text": "Они́ сказа́ли «спаси́бо, о́чень вку́сно» пригото́вившему.",
+  "uz": "Ular tayyorlagan kishiga «rahmat, juda mazali» deyishdi."
+ },
+ "ru-255": {
+  "sid": "437109",
+  "text": "У вас есть что́-нибудь горя́чее?",
+  "uz": "Sizda biror issiq narsa bormi?"
+ },
+ "ru-256": {
+  "sid": "447780",
+  "text": "Ты не до́лжен есть ничего́ холо́дного.",
+  "uz": "Sen hech qanday sovuq narsa yemasliging kerak."
+ },
+ "ru-257": {
+  "skip": true,
+  "sid": "370871",
+  "text": "На дороге смерти не бывает королей."
+ },
+ "ru-258": {
+  "sid": "808492",
+  "text": "Это са́мый дешёвый магази́н в го́роде.",
+  "uz": "Bu shahardagi eng arzon do'kon."
+ },
+ "ru-259": {
+  "skip": true,
+  "sid": "492954",
+  "text": "Отель был очень близко от озера."
+ },
+ "ru-260": {
+  "sid": "650603",
+  "text": "О далёких стра́нах врать сподру́чнее.",
+  "uz": "Uzoq o'lkalar haqida yolg'on gapirish qulayroq."
+ },
+ "ru-261": {
+  "skip": true,
+  "sid": "416580",
+  "text": "Врач подумал, что пульс пациента высоковат."
+ },
+ "ru-262": {
+  "sid": "447895",
+  "text": "Этот стул для меня́ сли́шком ни́зкий.",
+  "uz": "Bu stul men uchun juda past."
+ },
+ "ru-263": {
+  "sid": "423763",
+  "text": "Этот расска́з намно́го длинне́е, чем тот.",
+  "uz": "Bu hikoya anavisidan ancha uzunroq."
+ },
+ "ru-264": {
+  "sid": "409334",
+  "text": "Жизнь сли́шком коротка́, что́бы изуча́ть неме́цкий.",
+  "uz": "Hayot nemis tilini o'rganish uchun juda qisqa."
+ },
+ "ru-265": {
+  "skip": true,
+  "sid": "468315",
+  "text": "Я должен отдать костюм в чистку."
+ },
+ "ru-266": {
+  "sid": "416079",
+  "text": "Не ла́пай мои́ кни́ги гря́зными рука́ми.",
+  "uz": "Kitoblarimni iflos qo'llaring bilan ushlama."
+ },
+ "ru-267": {
+  "skip": true,
+  "sid": "567426",
+  "text": "Он с лёгкостью решил сложную задачу."
+ },
+ "ru-268": {
+  "skip": true,
+  "sid": "370885",
+  "text": "Жизнь прожить трудно, а умереть легко."
+ },
+ "ru-269": {
+  "sid": "470783",
+  "text": "Не́бо бы́ло све́тлым и чи́стым.",
+  "uz": "Osmon yorug' va toza edi."
+ },
+ "ru-270": {
+  "sid": "441524",
+  "text": "Почти́ у всех япо́нцев тёмные во́лосы.",
+  "uz": "Deyarli barcha yaponlarning sochi qora."
+ },
+ "ru-271": {
+  "skip": true,
+  "sid": "419772",
+  "text": "Говорят, погода в горах быстро меняется."
+ },
+ "ru-272": {
+  "skip": true,
+  "sid": "410454",
+  "text": "Она медленно скрылась в туманном лесу."
+ },
+ "ru-273": {
+  "skip": true,
+  "sid": "442302",
+  "text": "Я не полагаюсь на него полностью."
+ },
+ "ru-274": {
+  "skip": true,
+  "sid": "422418",
+  "text": "Я не одобрил пустую трату времени."
+ },
+ "ru-275": {
+  "sid": "446625",
+  "text": "Права́ ли́чности ва́жны в свобо́дном о́бществе.",
+  "uz": "Shaxs huquqlari erkin jamiyatda muhim."
+ },
+ "ru-276": {
+  "skip": true,
+  "sid": "469236",
+  "text": "К рыбе не подходит красное вино."
+ },
+ "ru-277": {
+  "sid": "424132",
+  "text": "Это си́нее пла́тье тебе́ о́чень идёт.",
+  "uz": "Bu ko'k ko'ylak senga juda yarashadi."
+ },
+ "ru-278": {
+  "sid": "562453",
+  "text": "Трава́ в па́рке зелёная и краси́вая.",
+  "uz": "Parkdagi o't yashil va chiroyli."
+ },
+ "ru-279": {
+  "sid": "445474",
+  "text": "Де́вочка носи́ла в волоса́х жёлтые ле́нты.",
+  "uz": "Qizcha sochiga sariq lentalar taqib yurardi."
+ },
+ "ru-280": {
+  "sid": "405141",
+  "text": "«Чего́ ты жела́ешь?» — спроси́л бе́лый крольчо́нок.",
+  "uz": "«Nima istaysan?» - deb so'radi oq quyoncha."
+ },
+ "ru-281": {
+  "sid": "412617",
+  "text": "Чёрный кро́льчонок вдруг сел и погрустне́л.",
+  "uz": "Qora quyoncha birdan o'tirib, xafa bo'ldi."
+ },
+ "ru-282": {
+  "sid": "412721",
+  "text": "Я вы́полню своё предназначе́ние любо́й це́ной.",
+  "uz": "Men o'z vazifamni har qanday narxda bajaraman."
+ },
+ "ru-283": {
+  "skip": true,
+  "sid": "5433",
+  "text": "Я зарабатываю сто евро в день."
+ },
+ "ru-284": {
+  "skip": true,
+  "sid": "5456",
+  "text": "Большинство людей думает, что я сумасшедший."
+ },
+ "ru-285": {
+  "sid": "609621",
+  "text": "Мы импорти́руем большо́е коли́чество проду́ктов пита́ния.",
+  "uz": "Biz juda ko'p oziq-ovqat mahsulotlari import qilamiz."
+ },
+ "ru-286": {
+  "sid": "430356",
+  "text": "Мы хоти́м порекомендова́ть вам сле́дующие ски́дки.",
+  "uz": "Biz sizga quyidagi chegirmalarni tavsiya qilmoqchimiz."
+ },
+ "ru-287": {
+  "skip": true,
+  "sid": "423185",
+  "text": "Я усердно занимался, чтобы сдать экзамен."
+ },
+ "ru-288": {
+  "sid": "598843",
+  "text": "Я могу́ оплати́ть кни́гу че́ком?",
+  "uz": "Kitob uchun chek bilan to'lasam bo'ladimi?"
+ },
+ "ru-289": {
+  "sid": "1020452",
+  "text": "Вы хоти́те пласти́ковый и́ли бума́жный паке́т?",
+  "uz": "Plastik paket istaysizmi yoki qog'ozmi?"
+ },
+ "ru-290": {
+  "sid": "544830",
+  "text": "Со́тни люде́й жда́ли пе́ред биле́тной ка́ссой.",
+  "uz": "Yuzlab odamlar chipta kassasi oldida kutishdi."
+ },
+ "ru-291": {
+  "sid": "412401",
+  "text": "Он сказа́л, что оста́вил кошелёк до́ма.",
+  "uz": "U hamyonini uyda qoldirganini aytdi."
+ },
+ "ru-292": {
+  "sid": "398916",
+  "text": "Я разложи́л большу́ю ка́рту на столе́.",
+  "uz": "Men katta xaritani stol ustiga yoydim."
+ },
+ "ru-293": {
+  "sid": "410511",
+  "text": "Моя́ мо́края оде́жда ли́пла к те́лу.",
+  "uz": "Ho'l kiyimim badanimga yopishib qolgan edi."
+ },
+ "ru-294": {
+  "sid": "424132",
+  "text": "Это си́нее пла́тье тебе́ о́чень идёт.",
+  "uz": "Bu ko'k ko'ylak senga juda yarashadi."
+ },
+ "ru-295": {
+  "sid": "469217",
+  "text": "Эти руба́шки одина́ковые. Они́ одного́ цве́та.",
+  "uz": "Bu ko'ylaklar bir xil. Ularning rangi bir."
+ },
+ "ru-296": {
+  "sid": "402556",
+  "text": "Что мне наде́ть — брю́ки и́ли ю́бку?",
+  "uz": "Nima kiyay - shimmi yoki yubkami?"
+ },
+ "ru-297": {
+  "sid": "408432",
+  "text": "Эти ту́фли мои́, а те твои́.",
+  "uz": "Bu tuflilar meniki, anavilar seniki."
+ },
+ "ru-298": {
+  "sid": "414908",
+  "text": "Я вы́брал в магази́не но́вую ша́пку.",
+  "uz": "Men do'konda yangi bosh kiyim tanladim."
+ },
+ "ru-299": {
+  "skip": true,
+  "sid": "5456",
+  "text": "Большинство людей думает, что я сумасшедший."
+ },
+ "ru-300": {
+  "skip": true,
+  "sid": "444149",
+  "text": "Он размышлял о своей будущей жизни."
+ },
+ "ru-301": {
+  "sid": "412516",
+  "text": "Мне нра́вится э́то пальто́. Мо́жно приме́рить?",
+  "uz": "Menga bu palto yoqdi. Kiyib ko'rsam bo'ladimi?"
+ },
+ "ru-302": {
+  "skip": true,
+  "sid": "351794",
+  "text": "Эта книга хорошо продавалась в Японии."
+ },
+ "ru-303": {
+  "sid": "468234",
+  "text": "Они́ еще́ не нашли́ покупа́теля для того́ до́ма.",
+  "uz": "Ular hali o'sha uy uchun xaridor topishmadi."
+ },
+ "ru-304": {
+  "sid": "611530",
+  "text": "У неё была́ корзи́на, по́лная я́блок.",
+  "uz": "Uning olmaga to'la savati bor edi."
+ },
+ "ru-305": {
+  "skip": true,
+  "sid": "445498",
+  "text": "Этим летом я набрала два килограмма."
+ },
+ "ru-306": {
+  "skip": true,
+  "sid": "412823",
+  "text": "Это животные, находящиеся на грани исчезновения."
+ },
+ "ru-307": {
+  "skip": true,
+  "sid": "507720",
+  "text": "Белинский нанёс русской литературе непоправимый ущерб."
+ },
+ "ru-308": {
+  "sid": "469571",
+  "text": "На столе́ была́ пачка бума́ги.",
+  "uz": "Stolda bir pachka qog'oz bor edi."
+ },
+ "ru-309": {
+  "skip": true,
+  "sid": "437103",
+  "text": "Думаю, я начну с бутылки пива."
+ },
+ "ru-310": {
+  "sid": "412516",
+  "text": "Мне нра́вится э́то пальто́. Мо́жно приме́рить?",
+  "uz": "Menga bu palto yoqdi. Kiyib ko'rsam bo'ladimi?"
+ },
+ "ru-311": {
+  "skip": true,
+  "sid": "424132",
+  "text": "Это синее платье тебе очень идёт."
+ },
+ "ru-312": {
+  "skip": true,
+  "sid": "445474",
+  "text": "Девочка носила в волосах жёлтые ленты."
+ },
+ "ru-313": {
+  "sid": "446914",
+  "text": "Над тротуа́ром был на́вес от со́лнца.",
+  "uz": "Yo'lak ustida quyoshdan saqlovchi soyabon bor edi."
+ },
+ "ru-314": {
+  "sid": "351653",
+  "text": "Земля́ приме́рно в 6 раз бо́льше Луны́.",
+  "uz": "Yer taxminan Oydan 6 marta katta."
+ },
+ "ru-315": {
+  "skip": true,
+  "sid": "411344",
+  "text": "Лучше новая еда, чем новая звезда."
+ },
+ "ru-316": {
+  "skip": true,
+  "sid": "407972",
+  "text": "Я хочу дать тебе небольшой совет."
+ },
+ "ru-317": {
+  "sid": "408406",
+  "text": "Я попа́л под дождь и промо́к.",
+  "uz": "Men yomg'irga tushib, ho'l bo'lib qoldim."
+ },
+ "ru-318": {
+  "sid": "337615",
+  "text": "У нас в январе́ идёт снег.",
+  "uz": "Bizda yanvarda qor yog'adi."
+ },
+ "ru-319": {
+  "sid": "425729",
+  "text": "Небольша́я ло́дка была́ на ми́лости ве́тра.",
+  "uz": "Kichik qayiq shamolning ixtiyorida edi."
+ },
+ "ru-320": {
+  "skip": true,
+  "sid": "418374",
+  "text": "Он — эксперт в области городского планирования."
+ },
+ "ru-321": {
+  "sid": "419772",
+  "text": "Говоря́т, пого́да в гора́х бы́стро меня́ется.",
+  "uz": "Aytishlaricha, tog'larda ob-havo tez o'zgarar ekan."
+ },
+ "ru-322": {
+  "skip": true,
+  "sid": "447606",
+  "text": "У меня сегодня жар в 38,9 градусов."
+ },
+ "ru-323": {
+  "skip": true,
+  "sid": "415879",
+  "text": "Окна моего дома смотрят на море."
+ },
+ "ru-324": {
+  "sid": "351499",
+  "text": "Эта гора́ покры́та снего́м кру́глый год.",
+  "uz": "Bu tog' yil bo'yi qor bilan qoplangan."
+ },
+ "ru-325": {
+  "skip": true,
+  "sid": "426509",
+  "text": "Тысячи людей были обмануты этой рекламой."
+ },
+ "ru-326": {
+  "sid": "415879",
+  "text": "Окна́ моего́ до́ма смо́трят на мо́ре.",
+  "uz": "Uyimning derazalari dengizga qaraydi."
+ },
+ "ru-327": {
+  "sid": "470795",
+  "text": "Похо́же, она́ жила́ ря́дом с о́зером.",
+  "uz": "Ko'rinishidan, u ko'l yonida yashagan."
+ },
+ "ru-328": {
+  "skip": true,
+  "sid": "413096",
+  "text": "Деревню связывает с нашим городом мост."
+ },
+ "ru-329": {
+  "skip": true,
+  "sid": "351213",
+  "text": "Даже если постирать, цвет не полиняет."
+ },
+ "ru-330": {
+  "skip": true,
+  "sid": "422418",
+  "text": "Я не одобрил пустую трату времени."
+ },
+ "ru-331": {
+  "sid": "412823",
+  "text": "Это живо́тные, находя́щиеся на грани́ исчезнове́ния.",
+  "uz": "Bu yo'qolib ketish arafasidagi hayvonlar."
+ },
+ "ru-332": {
+  "sid": "413485",
+  "text": "Он принёс свою́ соба́ку в шко́лу.",
+  "uz": "U itini maktabga olib keldi."
+ },
+ "ru-333": {
+  "skip": true,
+  "sid": "412401",
+  "text": "Он сказал, что оставил кошелёк дома."
+ },
+ "ru-334": {
+  "sid": "438034",
+  "text": "Ма́льчик весь день наблюда́л за пти́цами.",
+  "uz": "Bola kun bo'yi qushlarni kuzatdi."
+ },
+ "ru-335": {
+  "sid": "439787",
+  "text": "Слепо́й ло́шади что кива́й, что подми́гивай.",
+  "uz": "Ko'r otga bosh irg'ab ham, ko'z qisib ham baribir."
+ },
+ "ru-336": {
+  "skip": true,
+  "sid": "351653",
+  "text": "Земля примерно в 6 раз больше Луны."
+ },
+ "ru-337": {
+  "skip": true,
+  "sid": "370871",
+  "text": "На дороге смерти не бывает королей."
+ },
+ "ru-338": {
+  "skip": true,
+  "sid": "650689",
+  "text": "Волк всегда найдёт повод съесть овцу."
+ },
+ "ru-339": {
+  "skip": true,
+  "sid": "374646",
+  "text": "Твои часы лежат на рабочем столе."
+ },
+ "ru-340": {
+  "sid": "426931",
+  "text": "О́фис весь день был за́нят рабо́той.",
+  "uz": "Ofis kun bo'yi ish bilan band edi."
+ },
+ "ru-341": {
+  "skip": true,
+  "sid": "419312",
+  "text": "Урожай в прошлом году не удался."
+ },
+ "ru-342": {
+  "skip": true,
+  "sid": "408328",
+  "text": "Он — недавнее дополнение к учительскому коллективу."
+ },
+ "ru-343": {
+  "sid": "789776",
+  "text": "Учи́тельница и ученики́ нахо́дятся в музе́е.",
+  "uz": "O'qituvchi va o'quvchilar muzeyda."
+ },
+ "ru-344": {
+  "sid": "414089",
+  "text": "Не все ученики́ бы́ли на ме́сте.",
+  "uz": "Hamma o'quvchilar joyida emas edi."
+ },
+ "ru-345": {
+  "sid": "408101",
+  "text": "Немно́го студе́нтов, кото́рые чита́ют на латыни́.",
+  "uz": "Lotin tilida o'qiydigan talabalar kam."
+ },
+ "ru-346": {
+  "sid": "351794",
+  "text": "Эта кни́га хорошо́ продава́лась в Япо́нии.",
+  "uz": "Bu kitob Yaponiyada yaxshi sotilgan."
+ },
+ "ru-347": {
+  "sid": "337487",
+  "text": "Продаю́т ли в э́том магази́не тетра́ди?",
+  "uz": "Bu do'konda daftar sotiladimi?"
+ },
+ "ru-348": {
+  "sid": "398090",
+  "text": "«У тебя́ есть ру́чка?» — «Да, есть».",
+  "uz": "«Sening ruchkang bormi?» - «Ha, bor.»"
+ },
+ "ru-349": {
+  "sid": "411327",
+  "text": "Кто́-то ушёл, забра́в мой карандаш.",
+  "uz": "Kimdir mening qalamimni olib ketib qoldi."
+ },
+ "ru-350": {
+  "skip": true,
+  "sid": "5624",
+  "text": "Довольно сложно выучить французский за 2—3 года."
+ },
+ "ru-351": {
+  "sid": "439658",
+  "text": "Второ́е предложе́ние бы́ло сто́ль же дли́нным.",
+  "uz": "Ikkinchi gap ham xuddi shunday uzun edi."
+ },
+ "ru-352": {
+  "sid": "5551",
+  "text": "Мне ну́жно зада́ть тебе́ глу́пый вопро́с.",
+  "uz": "Sendan bitta ahmoqona savol so'rashim kerak."
+ },
+ "ru-353": {
+  "skip": true,
+  "sid": "407442",
+  "text": "Это я несу ответственность за ошибку."
+ },
+ "ru-354": {
+  "sid": "407442",
+  "text": "Это я несу́ отве́тственность за оши́бку.",
+  "uz": "Xato uchun men javobgarman."
+ },
+ "ru-355": {
+  "skip": true,
+  "sid": "412083",
+  "text": "Где я могу взять телефонную карточку?"
+ },
+ "ru-356": {
+  "sid": "5543",
+  "text": "Мой компью́тер ко́е на что́ годи́тся.",
+  "uz": "Kompyuterim ayrim narsalarga yaraydi."
+ },
+ "ru-357": {
+  "skip": true,
+  "sid": "777137",
+  "text": "Он встретил свою жену в интернете."
+ },
+ "ru-358": {
+  "sid": "412115",
+  "text": "Я откры́л конве́рт и доста́л письмо́.",
+  "uz": "Men konvertni ochib, xatni oldim."
+ },
+ "ru-359": {
+  "sid": "520139",
+  "text": "Пожа́луйста, дайте мне посмотре́ть ваш па́спорт.",
+  "uz": "Iltimos, pasportingizni ko'rsatib yuboring."
+ },
+ "ru-360": {
+  "sid": "468541",
+  "text": "Сего́дня я подам докуме́нты на ви́зу.",
+  "uz": "Bugun men viza uchun hujjatlarni topshiraman."
+ },
+ "ru-361": {
+  "sid": "412659",
+  "text": "Они́ жа́ловались на свою́ ма́ленькую зарпла́ту.",
+  "uz": "Ular o'zlarining kichik maoshidan shikoyat qilishdi."
+ },
+ "ru-362": {
+  "sid": "528191",
+  "text": "Мы должны́ написа́ть официа́льное письмо́ дире́ктору.",
+  "uz": "Biz direktorga rasmiy xat yozishimiz kerak."
+ },
+ "ru-363": {
+  "skip": true,
+  "sid": "408328",
+  "text": "Он — недавнее дополнение к учительскому коллективу."
+ },
+ "ru-364": {
+  "skip": true,
+  "sid": "697667",
+  "text": "Я профессионально занимаюсь переводами. Я переводчик."
+ },
+ "ru-365": {
+  "sid": "338491",
+  "text": "Мне нра́вятся му́зыка и англи́йский язы́к.",
+  "uz": "Menga musiqa va ingliz tili yoqadi."
+ },
+ "ru-366": {
+  "sid": "596714",
+  "text": "Ему́ бы́ло предначерта́но стать вели́ким перево́дчиком.",
+  "uz": "Unga buyuk tarjimon bo'lish nasib etgan edi."
+ },
+ "ru-367": {
+  "skip": true,
+  "sid": "511590",
+  "text": "Моя младшая сестра не сказала \"здравствуй\"."
+ },
+ "ru-368": {
+  "skip": true,
+  "sid": "418194",
+  "text": "У него была привычка вставать рано."
+ },
+ "ru-369": {
+  "skip": true,
+  "sid": "351499",
+  "text": "Эта гора покрыта снегом круглый год."
+ },
+ "ru-371": {
+  "sid": "437198",
+  "text": "«Хоти́те ещё ча́шечку ко́фе?» - «Нет, спаси́бо».",
+  "uz": "«Yana bir finjon qahva istaysizmi?» - «Yo'q, rahmat.»"
+ },
+ "ru-372": {
+  "sid": "337590",
+  "text": "Пожа́луйста, дайте мне ещё оди́н шанс.",
+  "uz": "Iltimos, menga yana bir imkoniyat bering."
+ },
+ "ru-373": {
+  "sid": "441062",
+  "text": "Извини́те, могу́ я поговори́ть с Ма́йком?",
+  "uz": "Kechirasiz, Mayk bilan gaplashsam bo'ladimi?"
+ },
+ "ru-374": {
+  "skip": true,
+  "sid": "514250",
+  "text": "Прошу меня простить за моё опоздание."
+ },
+ "ru-375": {
+  "skip": true,
+  "sid": "337590",
+  "text": "Пожалуйста, дайте мне ещё один шанс."
+ },
+ "ru-376": {
+  "skip": true,
+  "sid": "5561",
+  "text": "Нет, это не мой новый бойфренд."
+ },
+ "ru-377": {
+  "sid": "351794",
+  "text": "Эта кни́га хорошо́ продава́лась в Япо́нии.",
+  "uz": "Bu kitob Yaponiyada yaxshi sotilgan."
+ },
+ "ru-378": {
+  "skip": true,
+  "sid": "632964",
+  "text": "Дело, кажется, пойдёт теперь на лад."
+ },
+ "ru-379": {
+  "skip": true,
+  "sid": "407412",
+  "text": "Очевидно, теорема верна для конечных множеств."
+ },
+ "ru-380": {
+  "sid": "498264",
+  "text": "Всем бы́ло поня́тно, что он уста́л.",
+  "uz": "Hammaga uning charchaganligi tushunarli edi."
+ },
+ "ru-381": {
+  "sid": "407622",
+  "text": "Включи́ свет, я ничего́ не ви́жу.",
+  "uz": "Chiroqni yoq, men hech narsa ko'rmayapman."
+ },
+ "ru-383": {
+  "sid": "5429",
+  "text": "Учи́ться нельзя́ заставля́ть. Учёбу ну́жно поощря́ть.",
+  "uz": "O'qishga majburlab bo'lmaydi. O'qishni rag'batlantirish kerak."
+ },
+ "ru-384": {
+  "skip": true,
+  "sid": "5609",
+  "text": "Выносить что-либо может быть невыносимо."
+ },
+ "ru-385": {
+  "sid": "5429",
+  "text": "Учи́ться нельзя́ заставля́ть. Учёбу ну́жно поощря́ть.",
+  "uz": "O'qishga majburlab bo'lmaydi. O'qishni rag'batlantirish kerak."
+ },
+ "ru-386": {
+  "sid": "337594",
+  "text": "Бы́ло о́чень прия́тно уви́деть тебя́ сно́ва.",
+  "uz": "Seni yana ko'rish juda yoqimli bo'ldi."
+ },
+ "ru-387": {
+  "sid": "408417",
+  "text": "«Она́ то́же придёт?» — «Наде́юсь, что да».",
+  "uz": "«U ham keladimi?» - «Umid qilaman, ha.»"
+ },
+ "ru-388": {
+  "skip": true,
+  "sid": "351413",
+  "text": "Как только дверь открылась, они убежали."
+ },
+ "ru-389": {
+  "sid": "402556",
+  "text": "Что мне наде́ть — брю́ки и́ли ю́бку?",
+  "uz": "Nima kiyay - shimmi yoki yubkami?"
+ },
+ "ru-396": {
+  "sid": "398500",
+  "text": "Кто ра́но встаёт, тому́ Бог даёт.",
+  "uz": "Kim erta tursa, unga Xudo beradi."
+ },
+ "ru-397": {
+  "sid": "5456",
+  "text": "Большинство́ люде́й ду́мает, что я сумасше́дший.",
+  "uz": "Ko'pchilik meni aqldan ozgan deb o'ylaydi."
+ },
+ "ru-398": {
+  "sid": "330497",
+  "text": "\"Где твой дом?\" – \"Он вон там\".",
+  "uz": "\"Uying qayerda?\" - \"U anavi yerda.\""
+ },
+ "ru-399": {
+  "skip": true,
+  "sid": "370834",
+  "text": "Среди дурманящих цветов, куда действительность ушла?"
+ },
+ "ru-400": {
+  "sid": "5517",
+  "text": "Я не знал, отку́да э́то пришло́.",
+  "uz": "Bu qayerdan kelganini bilmasdim."
+ },
+ "ru-401": {
+  "sid": "5450",
+  "text": "Когда́-то я хоте́л быть астрофи́зиком.",
+  "uz": "Bir paytlar men astrofizik bo'lishni xohlardim."
+ },
+ "ru-402": {
+  "skip": true,
+  "sid": "5466",
+  "text": "Почему-то по ночам я бодрее."
+ },
+ "ru-403": {
+  "sid": "607123",
+  "text": "Заче́м ты купи́л тако́й дорого́й слова́рь?",
+  "uz": "Nega bunday qimmat lug'atni sotib oldingiz?"
+ },
+ "ru-404": {
+  "skip": true,
+  "sid": "5581",
+  "text": "Какие у меня есть еще варианты?"
+ },
+ "ru-405": {
+  "sid": "5581",
+  "text": "Каки́е у меня́ есть еще́ вариа́нты?",
+  "uz": "Menda yana qanday variantlar bor?"
+ },
+ "ru-406": {
+  "sid": "410474",
+  "text": "Во ско́лько у вас зака́нчиваются заня́тия?",
+  "uz": "Darslaringiz soat nechada tugaydi?"
+ },
+ "ru-407": {
+  "sid": "811943",
+  "text": "Вдруг он услы́шал чей-то го́лос.",
+  "uz": "To'satdan u kimningdir ovozini eshitdi."
+ },
+ "ru-408": {
+  "sid": "5433",
+  "text": "Я зараба́тываю сто е́вро в день.",
+  "uz": "Men kuniga yuz yevro topaman."
+ },
+ "ru-409": {
+  "sid": "5500",
+  "text": "Ты до́лжен рискну́ть, что́бы сде́лать э́то.",
+  "uz": "Buni qilish uchun sen tavakkal qilishing kerak."
+ },
+ "ru-410": {
+  "sid": "5642",
+  "text": "Он был бы рад услы́шать э́то.",
+  "uz": "U buni eshitsa xursand bo'lardi."
+ },
+ "ru-411": {
+  "sid": "374873",
+  "text": "Она́ была́ краси́вой в своё вре́мя.",
+  "uz": "U o'z davrida go'zal edi."
+ },
+ "ru-412": {
+  "sid": "664615",
+  "text": "Оно́ вста́ло мне костью в го́рле.",
+  "uz": "U tomog'imga suyak bo'lib qoldi."
+ },
+ "ru-413": {
+  "sid": "407641",
+  "text": "Мы пока́ еще́ не сли́шком голо́дны.",
+  "uz": "Biz hali juda och emasmiz."
+ },
+ "ru-414": {
+  "skip": true,
+  "sid": "5609",
+  "text": "Выносить что-либо может быть невыносимо."
+ },
+ "ru-415": {
+  "sid": "351413",
+  "text": "Как то́лько дверь откры́лась, они́ убежа́ли.",
+  "uz": "Eshik ochilishi bilan ular yugurib ketishdi."
+ },
+ "ru-416": {
+  "sid": "5496",
+  "text": "Это то, что раскрыва́ется под коне́ц.",
+  "uz": "Bu oxirida ochiladigan narsa."
+ },
+ "ru-417": {
+  "skip": true,
+  "sid": "407425",
+  "text": "Здешний климат мягче, чем в Москве."
+ },
+ "ru-418": {
+  "sid": "330497",
+  "text": "\"Где твой дом?\" – \"Он вон там\".",
+  "uz": "\"Uying qayerda?\" - \"U anavi yerda.\""
+ },
+ "ru-419": {
+  "sid": "416000",
+  "text": "Она́ сказа́ла: «Я прибы́ла сюда́ вчера́».",
+  "uz": "U: «Men bu yerga kecha keldim», dedi."
+ }
+}

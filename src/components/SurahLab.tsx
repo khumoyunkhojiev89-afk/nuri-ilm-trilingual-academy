@@ -45,7 +45,7 @@ export default function SurahLab() {
               const on = pick?.a === a.n && pick.w === i;
               return (
                 <button key={i} className={`rounded-lg px-1 ${on ? 'bg-gold text-ink' : 'hover:bg-emerald-soft'}`}
-                  onClick={() => { setPick({ a: a.n, w: i }); void playWord(S.id, a.n, i + 1, w.ar, recitationSpeed); }}>{w.ar}</button>
+                  onClick={() => { setPick({ a: a.n, w: i }); void playWord(S.id, a.n, i + 1, recitationSpeed); }}>{w.ar}</button>
               );
             })}
           </p>

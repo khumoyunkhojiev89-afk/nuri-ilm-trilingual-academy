@@ -1,0 +1,1632 @@
+{
+ "en-001": {
+  "sid": "21121",
+  "text": "The thermometer went down below zero.",
+  "uz": "Termometr noldan pastga tushdi."
+ },
+ "en-002": {
+  "sid": "1413",
+  "text": "One can't expect everything from schools.",
+  "uz": "Maktablardan hamma narsani kutib bo'lmaydi."
+ },
+ "en-003": {
+  "sid": "19458",
+  "text": "I bought two bottles of milk.",
+  "uz": "Men ikki shisha sut sotib oldim."
+ },
+ "en-004": {
+  "sid": "1839",
+  "text": "Hey, look, a three-headed monkey!",
+  "uz": "Hoy, qarang, uch boshli maymun!"
+ },
+ "en-005": {
+  "sid": "22508",
+  "text": "The meeting broke up at four.",
+  "uz": "Yig'ilish soat to'rtda tugadi."
+ },
+ "en-006": {
+  "sid": "16821",
+  "text": "You must be here till five.",
+  "uz": "Siz soat beshgacha shu yerda bo'lishingiz kerak."
+ },
+ "en-007": {
+  "sid": "20259",
+  "text": "The train was due at six.",
+  "uz": "Qaroqchilar yetti dengizda suzgan."
+ },
+ "en-008": {
+  "sid": "22163",
+  "text": "The pirates sailed the seven seas.",
+  "uz": "Dars sakkiz yarimgacha boshlanmaydi."
+ },
+ "en-009": {
+  "sid": "1525",
+  "text": "Class doesn't begin until eight-thirty.",
+  "uz": "Kitobingizni to'qqizinchi sahifaga oching."
+ },
+ "en-010": {
+  "sid": "18406",
+  "text": "Open your book to page nine.",
+  "uz": "Soatingiz o'n daqiqa orqada qolyapti."
+ },
+ "en-011": {
+  "sid": "17107",
+  "text": "Your watch is ten minutes slow.",
+  "uz": "Soatingiz o'n daqiqa orqada qolyapti."
+ },
+ "en-012": {
+  "sid": "22284",
+  "text": "There go the twelve bars blues.",
+  "skip": true
+ },
+ "en-013": {
+  "sid": "23855",
+  "text": "Twenty people perished in the blaze.",
+  "uz": "Yong'inda yigirma kishi halok bo'ldi."
+ },
+ "en-014": {
+  "sid": "1525",
+  "text": "Class doesn't begin until eight-thirty.",
+  "skip": true
+ },
+ "en-015": {
+  "sid": "21105",
+  "text": "The bill amounts to fifty dollars.",
+  "uz": "Hisob ellik dollarni tashkil qiladi."
+ },
+ "en-016": {
+  "sid": "24449",
+  "text": "We shot pheasants by the hundred.",
+  "skip": true
+ },
+ "en-017": {
+  "sid": "54401",
+  "text": "A thousand thanks for your kindness.",
+  "uz": "Mehribonchiligingiz uchun ming bor rahmat."
+ },
+ "en-018": {
+  "sid": "21394",
+  "text": "Half of the students are absent.",
+  "uz": "Talabalarning yarmi yo'q."
+ },
+ "en-019": {
+  "sid": "16285",
+  "text": "First, you have to stop smoking.",
+  "uz": "Avvalo, siz chekishni tashlashingiz kerak."
+ },
+ "en-020": {
+  "sid": "56588",
+  "text": "Take this medicine twice a day.",
+  "uz": "Bu dorini kuniga ikki marta iching."
+ },
+ "en-021": {
+  "sid": "238877",
+  "text": "Any day will do except Monday.",
+  "uz": "Dushanbadan boshqa istalgan kun to'g'ri keladi."
+ },
+ "en-022": {
+  "sid": "22438",
+  "text": "The meeting was arranged for Tuesday.",
+  "uz": "Uchrashuv seshanbaga belgilandi."
+ },
+ "en-023": {
+  "sid": "242324",
+  "text": "Do you have anything next Wednesday?",
+  "uz": "Kelasi chorshanba kuni biror rejangiz bormi?"
+ },
+ "en-024": {
+  "sid": "243676",
+  "text": "How about two weeks from Thursday?",
+  "uz": "Payshanbadan boshlab ikki haftadan keyin qanday bo'ladi?"
+ },
+ "en-025": {
+  "sid": "18478",
+  "text": "Are you free on Friday afternoon?",
+  "uz": "Juma kuni tushdan keyin bo'shmisiz?"
+ },
+ "en-026": {
+  "sid": "44540",
+  "text": "Christmas fell on Saturday that year.",
+  "uz": "O'sha yili Rojdestvo shanba kuniga to'g'ri kelgan."
+ },
+ "en-027": {
+  "sid": "16681",
+  "text": "Where did you go last Sunday?",
+  "uz": "O'tgan yakshanba qayerga bordingiz?"
+ },
+ "en-028": {
+  "sid": "21296",
+  "text": "Did you have a good weekend?",
+  "uz": "Dam olish kunlaringiz yaxshi o'tdimi?"
+ },
+ "en-029": {
+  "sid": "73176",
+  "text": "January is usually the coldest month.",
+  "uz": "Yanvar odatda eng sovuq oy bo'ladi."
+ },
+ "en-030": {
+  "sid": "59734",
+  "text": "This monument was erected in February, 1985.",
+  "uz": "Bu haykal 1985-yil fevral oyida o'rnatilgan."
+ },
+ "en-031": {
+  "sid": "34945",
+  "text": "The band has played a march.",
+  "skip": true
+ },
+ "en-032": {
+  "sid": "21519",
+  "text": "School begins on April the tenth.",
+  "uz": "Maktab aprelning o'ninchi kuni boshlanadi."
+ },
+ "en-033": {
+  "sid": "1619",
+  "text": "May I talk to Ms. Brown?",
+  "skip": true
+ },
+ "en-034": {
+  "sid": "72448",
+  "text": "It rains a lot in June.",
+  "uz": "Iyun oyida ko'p yomg'ir yog'adi."
+ },
+ "en-035": {
+  "sid": "6054",
+  "text": "He was born on July 28th, 1888.",
+  "uz": "U 1888-yil 28-iyulda tug'ilgan."
+ },
+ "en-036": {
+  "sid": "53148",
+  "text": "Jack was born on August tenth.",
+  "uz": "Jek o'ninchi avgustda tug'ilgan."
+ },
+ "en-037": {
+  "sid": "281139",
+  "text": "The dry spell continued into September.",
+  "uz": "Qurg'oqchilik sentyabrgacha davom etdi."
+ },
+ "en-038": {
+  "sid": "73257",
+  "text": "Please settle this account by October 28, 1998.",
+  "uz": "Iltimos, bu hisobni 1998-yil 28-oktyabrgacha to'lang."
+ },
+ "en-039": {
+  "sid": "805485",
+  "text": "The treaty was signed on November 18, 1903.",
+  "uz": "Shartnoma 1903-yil 18-noyabrda imzolangan."
+ },
+ "en-040": {
+  "sid": "243675",
+  "text": "The month after next is December.",
+  "uz": "Ikki oydan keyingi oy dekabrdir."
+ },
+ "en-041": {
+  "sid": "17403",
+  "text": "Your mother is in critical condition.",
+  "uz": "Onangizning ahvoli og'ir."
+ },
+ "en-042": {
+  "sid": "17408",
+  "text": "I'd like to see your father.",
+  "uz": "Men otangizni ko'rmoqchiman."
+ },
+ "en-043": {
+  "sid": "16860",
+  "text": "Your parents didn't come, did they?",
+  "uz": "Ota-onangiz kelmadi, shundaymi?"
+ },
+ "en-044": {
+  "sid": "32357",
+  "text": "Maria's late husband was a violinist.",
+  "skip": true
+ },
+ "en-045": {
+  "sid": "19413",
+  "text": "I lost my wife last year.",
+  "skip": true
+ },
+ "en-046": {
+  "sid": "16453",
+  "text": "Why do you accuse my son?",
+  "uz": "Nega o'g'limni ayblayapsiz?"
+ },
+ "en-047": {
+  "sid": "64366",
+  "text": "I ask to see your daughter.",
+  "uz": "Qizingizni ko'rishga ruxsat so'rayman."
+ },
+ "en-048": {
+  "sid": "1900",
+  "text": "My little brother is watching TV.",
+  "uz": "Ukam televizor ko'ryapti."
+ },
+ "en-049": {
+  "sid": "16903",
+  "text": "What has become of your sister?",
+  "uz": "Opangiz nima bo'ldi?"
+ },
+ "en-050": {
+  "sid": "70986",
+  "text": "Your grandmother is a charming lady.",
+  "uz": "Buvingiz juda yoqimli ayol."
+ },
+ "en-051": {
+  "sid": "65097",
+  "text": "I take care of my grandfather.",
+  "uz": "Men bobomga qarayman."
+ },
+ "en-052": {
+  "sid": "33835",
+  "text": "Helen visits her uncle every Sunday.",
+  "uz": "Xelen har yakshanba tog'asinikiga boradi."
+ },
+ "en-053": {
+  "sid": "29070",
+  "text": "My aunt lives in New York.",
+  "uz": "Xolam Nyu-Yorkda yashaydi."
+ },
+ "en-054": {
+  "sid": "253171",
+  "text": "I borrowed 1,000 yen from my cousin.",
+  "uz": "Men amakivachchamdan 1000 yen qarz oldim."
+ },
+ "en-055": {
+  "sid": "16592",
+  "text": "You must look after the child.",
+  "uz": "Siz bolaga qarashingiz kerak."
+ },
+ "en-056": {
+  "sid": "1848",
+  "text": "This baby penguin is too cute!",
+  "uz": "Bu pingvin bolasi juda yoqimtoy!"
+ },
+ "en-057": {
+  "sid": "24063",
+  "text": "All my family is very well.",
+  "uz": "Butun oilam juda yaxshi."
+ },
+ "en-058": {
+  "sid": "298019",
+  "text": "He is my next-door neighbor.",
+  "uz": "U mening qo'shnimdir."
+ },
+ "en-059": {
+  "sid": "16468",
+  "text": "You're a friend of Tom's, eh?",
+  "uz": "Siz Tomning do'stisiz, a?"
+ },
+ "en-060": {
+  "sid": "243325",
+  "text": "Let's toast the guest of honor!",
+  "skip": true
+ },
+ "en-061": {
+  "sid": "15894",
+  "text": "Do you have bread for lunch?",
+  "uz": "Tushlikka noningiz bormi?"
+ },
+ "en-062": {
+  "sid": "54339",
+  "text": "Rice is good with miso soup.",
+  "uz": "Guruch miso sho'rva bilan yaxshi ketadi."
+ },
+ "en-063": {
+  "sid": "44617",
+  "text": "That's the meat of a hen.",
+  "uz": "Bu tovuqning go'shti."
+ },
+ "en-064": {
+  "sid": "251159",
+  "text": "Just my old standby: lemon chicken.",
+  "uz": "Mening eski tanish taomim: limonli tovuq."
+ },
+ "en-065": {
+  "sid": "16607",
+  "text": "Did you ever see the fish?",
+  "uz": "Siz hech baliqni ko'rganmisiz?"
+ },
+ "en-066": {
+  "sid": "49844",
+  "text": "The hen has laid an egg.",
+  "uz": "Tovuq tuxum qo'ydi."
+ },
+ "en-067": {
+  "sid": "19458",
+  "text": "I bought two bottles of milk.",
+  "uz": "Men ikki shisha sut sotib oldim."
+ },
+ "en-068": {
+  "sid": "22474",
+  "text": "We'll resume the meeting after tea.",
+  "uz": "Choydan keyin yig'ilishni davom ettiramiz."
+ },
+ "en-069": {
+  "sid": "18583",
+  "text": "Gold is far heavier than water.",
+  "uz": "Oltin suvdan ancha og'ir."
+ },
+ "en-070": {
+  "sid": "29632",
+  "text": "The apple fell from the tree.",
+  "uz": "Olma daraxtdan tushdi."
+ },
+ "en-071": {
+  "sid": "478596",
+  "text": "Have you eaten a banana pie?",
+  "uz": "Siz banan pirogini yedingizmi?"
+ },
+ "en-072": {
+  "sid": "1620",
+  "text": "\"Yes, orange juice please,\" says Mike.",
+  "uz": "\"Ha, apelsin sharbati bo'lsin,\" dedi Mayk."
+ },
+ "en-073": {
+  "sid": "261563",
+  "text": "I like grape jelly best.",
+  "uz": "Menga uzumli jele hammasidan ko'proq yoqadi."
+ },
+ "en-074": {
+  "sid": "630952",
+  "text": "Potato chips are not good for you.",
+  "uz": "Kartoshka chipslari sizga foydali emas."
+ },
+ "en-075": {
+  "sid": "299250",
+  "text": "He raised tomato plants from seed.",
+  "uz": "U pomidor ko'chatlarini urug'dan o'stirdi."
+ },
+ "en-076": {
+  "sid": "639657",
+  "text": "Eh, it's an onion-flavoured bagel!",
+  "uz": "Voy, bu piyoz ta'mli bagel-ku!"
+ },
+ "en-077": {
+  "sid": "824434",
+  "text": "A carrot is a healthy snack.",
+  "uz": "Sabzi foydali gazakdir."
+ },
+ "en-078": {
+  "sid": "40274",
+  "text": "Cheese cuts easily with a knife.",
+  "uz": "Pishloq pichoq bilan oson kesiladi."
+ },
+ "en-079": {
+  "sid": "52321",
+  "text": "Don't make noise while eating soup.",
+  "uz": "Sho'rva ichayotganda shovqin qilmang."
+ },
+ "en-080": {
+  "sid": "52336",
+  "text": "Add more salt to the soup.",
+  "uz": "Sho'rvaga yana tuz soling."
+ },
+ "en-081": {
+  "sid": "21001",
+  "text": "Sugar replaced honey as a sweetener.",
+  "uz": "Shakar shirinlik sifatida asalning o'rnini egalladi."
+ },
+ "en-082": {
+  "sid": "33403",
+  "text": "Pour melted butter over the popcorn.",
+  "uz": "Popkornning ustiga erigan saryog' quying."
+ },
+ "en-083": {
+  "sid": "17289",
+  "text": "What direction does your house face?",
+  "uz": "Uyingizning old tomoni qaysi tomonga qaragan?"
+ },
+ "en-084": {
+  "sid": "9582",
+  "text": "You must keep your room clean.",
+  "uz": "Xonangizni toza saqlashingiz kerak."
+ },
+ "en-085": {
+  "sid": "23866",
+  "text": "The fire started in the kitchen.",
+  "uz": "Yong'in oshxonada boshlandi."
+ },
+ "en-086": {
+  "sid": "462968",
+  "text": "The towel is in the bathroom.",
+  "uz": "Sochiq hammomda."
+ },
+ "en-087": {
+  "sid": "50207",
+  "text": "The door opens into the bedroom.",
+  "uz": "Eshik yotoqxonaga ochiladi."
+ },
+ "en-088": {
+  "sid": "1897",
+  "text": "Close the door when you leave.",
+  "uz": "Ketayotganda eshikni yoping."
+ },
+ "en-089": {
+  "sid": "16831",
+  "text": "Did you leave the window open?",
+  "uz": "Derazani ochiq qoldirdingizmi?"
+ },
+ "en-090": {
+  "sid": "22015",
+  "text": "Could we have a table outside?",
+  "uz": "Tashqaridan stol topib bera olasizmi?"
+ },
+ "en-091": {
+  "sid": "17420",
+  "text": "Your chair is identical to mine.",
+  "uz": "Stulingiz meniki bilan bir xil."
+ },
+ "en-092": {
+  "sid": "1395",
+  "text": "I have to go to bed.",
+  "uz": "Men uxlashga yotishim kerak."
+ },
+ "en-093": {
+  "sid": "43245",
+  "text": "May I lie on the sofa?",
+  "uz": "Divanga yotsam bo'ladimi?"
+ },
+ "en-094": {
+  "sid": "61252",
+  "text": "This carpet was a real bargain.",
+  "uz": "Bu gilam haqiqatan arzon tushdi."
+ },
+ "en-095": {
+  "sid": "50920",
+  "text": "I must replace that fluorescent lamp.",
+  "uz": "Men o'sha lyuminestsent chiroqni almashtirishim kerak."
+ },
+ "en-096": {
+  "sid": "38200",
+  "text": "Where did you find the key?",
+  "uz": "Kalitni qayerdan topdingiz?"
+ },
+ "en-097": {
+  "sid": "1766",
+  "text": "The car crashed into the wall.",
+  "skip": true
+ },
+ "en-098": {
+  "sid": "1888",
+  "text": "Your glasses fell on the floor.",
+  "uz": "Ko'zoynagingiz polga tushib ketdi."
+ },
+ "en-099": {
+  "sid": "46857",
+  "text": "That car has a roof rack.",
+  "skip": true
+ },
+ "en-100": {
+  "sid": "23576",
+  "text": "If only we had a garden!",
+  "uz": "Kash bizning ham bog'imiz bo'lsa edi!"
+ },
+ "en-101": {
+  "sid": "1691",
+  "text": "I never saw a red fridge.",
+  "uz": "Men hech qachon qizil muzlatgichni ko'rmaganman."
+ },
+ "en-102": {
+  "sid": "290308",
+  "text": "He warmed himself at the stove.",
+  "uz": "U plita yonida isindi."
+ },
+ "en-103": {
+  "sid": "19196",
+  "text": "The robber bashed her head in.",
+  "skip": true
+ },
+ "en-104": {
+  "sid": "17289",
+  "text": "What direction does your house face?",
+  "skip": true
+ },
+ "en-105": {
+  "sid": "35153",
+  "text": "Ichiro hit an eye-popping double.",
+  "skip": true
+ },
+ "en-106": {
+  "sid": "256326",
+  "text": "I have no ear for music.",
+  "skip": true
+ },
+ "en-107": {
+  "sid": "35123",
+  "text": "Your nose is running. Blow it.",
+  "uz": "Burningizdan suv oqyapti. Uni tozalang."
+ },
+ "en-108": {
+  "sid": "48177",
+  "text": "That word dropped from his mouth.",
+  "uz": "Bu so'z uning og'zidan chiqib ketdi."
+ },
+ "en-109": {
+  "sid": "243566",
+  "text": "My lower left back tooth hurts.",
+  "uz": "Pastki chap orqa tishim og'riyapti."
+ },
+ "en-110": {
+  "sid": "16066",
+  "text": "You write a very good hand.",
+  "skip": true
+ },
+ "en-111": {
+  "sid": "53604",
+  "text": "But no one's lifted a finger.",
+  "skip": true
+ },
+ "en-112": {
+  "sid": "24530",
+  "text": "Somebody caught me by the arm.",
+  "uz": "Kimdir meni qo'limdan ushlab oldi."
+ },
+ "en-113": {
+  "sid": "253960",
+  "text": "I broke my leg while skiing.",
+  "uz": "Chang'i uchayotib oyog'imni sindirib oldim."
+ },
+ "en-114": {
+  "sid": "34368",
+  "text": "The owl is slow on foot.",
+  "skip": true
+ },
+ "en-115": {
+  "sid": "2118",
+  "text": "My heart was filled with happiness.",
+  "uz": "Yuragim baxtga to'ldi."
+ },
+ "en-116": {
+  "sid": "18166",
+  "text": "My stomach is clenched with hunger.",
+  "uz": "Qornim ochlikdan qisilib ketdi."
+ },
+ "en-117": {
+  "sid": "2441",
+  "text": "I'm glad to see you back.",
+  "skip": true
+ },
+ "en-118": {
+  "sid": "241513",
+  "text": "The bone caught in my throat.",
+  "uz": "Suyak tomog'imga tiqilib qoldi."
+ },
+ "en-119": {
+  "sid": "28045",
+  "text": "I'd like to see a doctor.",
+  "uz": "Men shifokorga ko'rinmoqchiman."
+ },
+ "en-120": {
+  "sid": "16380",
+  "text": "Have you taken your medicine yet?",
+  "uz": "Dorini ichdingizmi?"
+ },
+ "en-121": {
+  "sid": "18383",
+  "text": "His face is distorted by pain.",
+  "uz": "Uning yuzi og'riqdan burishib ketgan."
+ },
+ "en-122": {
+  "sid": "38381",
+  "text": "I seem to have a fever.",
+  "uz": "Menda isitma bor shekilli."
+ },
+ "en-123": {
+  "sid": "21838",
+  "text": "Do you have any cough medicine?",
+  "uz": "Sizda yo'talga qarshi dori bormi?"
+ },
+ "en-124": {
+  "sid": "19946",
+  "text": "Smoking is bad for the health.",
+  "uz": "Chekish salomatlik uchun zararli."
+ },
+ "en-125": {
+  "sid": "32373",
+  "text": "Mayuko designed a dress for herself.",
+  "uz": "Mayuko o'ziga ko'ylak tikdi."
+ },
+ "en-126": {
+  "sid": "16620",
+  "text": "You look smart in the shirt.",
+  "uz": "Bu ko'ylakda siz chiroyli ko'rinasiz."
+ },
+ "en-127": {
+  "sid": "254040",
+  "text": "I bought two pairs of trousers.",
+  "uz": "Men ikki dona shim sotib oldim."
+ },
+ "en-128": {
+  "sid": "48614",
+  "text": "The shoes match this white skirt.",
+  "uz": "Poyabzal bu oq yubkaga mos keladi."
+ },
+ "en-129": {
+  "sid": "21245",
+  "text": "Hang your coat on the hook.",
+  "uz": "Paltongizni ilgakka osing."
+ },
+ "en-130": {
+  "sid": "46234",
+  "text": "The jacket was cut too long.",
+  "uz": "Kurtka haddan ziyod uzun kesilgan."
+ },
+ "en-131": {
+  "sid": "18099",
+  "text": "I bought a pair of shoes.",
+  "uz": "Men bir juft poyabzal sotib oldim."
+ },
+ "en-132": {
+  "sid": "32156",
+  "text": "Everybody pulled their socks up, yeah.",
+  "skip": true
+ },
+ "en-133": {
+  "sid": "2111",
+  "text": "She was wearing a black hat.",
+  "uz": "U qora shlyapa kiygan edi."
+ },
+ "en-134": {
+  "sid": "60975",
+  "text": "This scarf feels soft and smooth.",
+  "uz": "Bu ro'mol yumshoq va silliq."
+ },
+ "en-135": {
+  "sid": "258467",
+  "text": "I bought a pair of gloves.",
+  "uz": "Men bir juft qo'lqop sotib oldim."
+ },
+ "en-136": {
+  "sid": "271764",
+  "text": "I have to tighten my belt.",
+  "skip": true
+ },
+ "en-137": {
+  "sid": "17687",
+  "text": "Only you can carry the bag.",
+  "uz": "Sumkani faqat siz ko'tara olasiz."
+ },
+ "en-138": {
+  "sid": "72035",
+  "text": "I don't live in his pocket.",
+  "skip": true
+ },
+ "en-139": {
+  "sid": "16937",
+  "text": "Your second button is coming off.",
+  "uz": "Ikkinchi tugmangiz uzilib ketayapti."
+ },
+ "en-140": {
+  "sid": "51355",
+  "text": "You're wearing your sweater inside out.",
+  "uz": "Siz sviteringizni teskari kiyib olibsiz."
+ },
+ "en-141": {
+  "sid": "550751",
+  "text": "I ate breakfast in my pajamas.",
+  "uz": "Men nonushtani pijamada qildim."
+ },
+ "en-142": {
+  "sid": "17401",
+  "text": "I took your umbrella by mistake.",
+  "uz": "Men sizning soyaboningizni adashib olib ketibman."
+ },
+ "en-143": {
+  "sid": "17107",
+  "text": "Your watch is ten minutes slow.",
+  "uz": "Soatingiz o'n daqiqa orqada qolyapti."
+ },
+ "en-144": {
+  "sid": "21574",
+  "text": "I heard the school bell ring.",
+  "skip": true
+ },
+ "en-145": {
+  "sid": "39041",
+  "text": "The door is opened every morning.",
+  "uz": "Eshik har kuni ertalab ochiladi."
+ },
+ "en-146": {
+  "sid": "18478",
+  "text": "Are you free on Friday afternoon?",
+  "uz": "Juma kuni tushdan keyin bo'shmisiz?"
+ },
+ "en-147": {
+  "sid": "21292",
+  "text": "Thank you for the pleasant evening.",
+  "uz": "Yoqimli kech uchun rahmat."
+ },
+ "en-148": {
+  "sid": "16113",
+  "text": "Did you go out last night?",
+  "uz": "Kecha kechqurun tashqariga chiqdingizmi?"
+ },
+ "en-149": {
+  "sid": "58945",
+  "text": "This clock strikes the quarter hour.",
+  "uz": "Bu soat har chorak soatda uradi."
+ },
+ "en-150": {
+  "sid": "35327",
+  "text": "Buses are running at 20-minute intervals.",
+  "uz": "Avtobuslar 20 daqiqa oralatib qatnaydi."
+ },
+ "en-151": {
+  "sid": "16937",
+  "text": "Your second button is coming off.",
+  "skip": true
+ },
+ "en-152": {
+  "sid": "1883",
+  "text": "I started learning Chinese last week.",
+  "uz": "Men o'tgan hafta xitoy tilini o'rganishni boshladim."
+ },
+ "en-153": {
+  "sid": "22428",
+  "text": "There was a convention last month.",
+  "uz": "O'tgan oy anjuman bo'ldi."
+ },
+ "en-154": {
+  "sid": "1890",
+  "text": "We went to London last year.",
+  "uz": "Biz o'tgan yili Londonga bordik."
+ },
+ "en-155": {
+  "sid": "16391",
+  "text": "You must go to bed now.",
+  "uz": "Siz hozir uxlashga yotishingiz kerak."
+ },
+ "en-156": {
+  "sid": "16131",
+  "text": "You'd better not go out today.",
+  "uz": "Bugun tashqariga chiqmasangiz yaxshi bo'ladi."
+ },
+ "en-157": {
+  "sid": "5997",
+  "text": "You don't have to come tomorrow.",
+  "uz": "Ertaga kelishingiz shart emas."
+ },
+ "en-158": {
+  "sid": "1876",
+  "text": "I went to the zoo yesterday.",
+  "uz": "Men kecha hayvonot bog'iga bordim."
+ },
+ "en-159": {
+  "sid": "35325",
+  "text": "The bus was two minutes early.",
+  "uz": "Avtobus ikki daqiqa erta keldi."
+ },
+ "en-160": {
+  "sid": "1473",
+  "text": "What keeps you up so late?",
+  "uz": "Nima sizni bunchalik kech uxlatmayapti?"
+ },
+ "en-161": {
+  "sid": "1310",
+  "text": "I always liked mysterious characters more.",
+  "uz": "Men doim sirli qahramonlarni ko'proq yoqtirganman."
+ },
+ "en-162": {
+  "sid": "1287",
+  "text": "This is never going to end.",
+  "uz": "Bunga hech qachon oxir bo'lmaydi."
+ },
+ "en-163": {
+  "sid": "1349",
+  "text": "Sometimes I can't help showing emotions.",
+  "uz": "Ba'zan his-tuyg'ularimni yashira olmayman."
+ },
+ "en-164": {
+  "sid": "10731",
+  "text": "You must help her, and soon!",
+  "uz": "Siz unga yordam berishingiz kerak, va tez orada!"
+ },
+ "en-165": {
+  "sid": "24498",
+  "text": "Thousands of people visited the city.",
+  "uz": "Minglab odamlar shaharga tashrif buyurdi."
+ },
+ "en-166": {
+  "sid": "23845",
+  "text": "The volcanic eruption threatened the village.",
+  "uz": "Vulqon otilishi qishloqqa xavf solmoqda."
+ },
+ "en-167": {
+  "sid": "44985",
+  "text": "The street is paved with asphalt.",
+  "uz": "Ko'cha asfalt bilan qoplangan."
+ },
+ "en-168": {
+  "sid": "16233",
+  "text": "You may be late for school.",
+  "uz": "Siz maktabga kech qolishingiz mumkin."
+ },
+ "en-169": {
+  "sid": "21056",
+  "text": "The patient was discharged from hospital.",
+  "uz": "Bemor kasalxonadan javob berildi."
+ },
+ "en-170": {
+  "sid": "21203",
+  "text": "The stock market has dropped today.",
+  "skip": true
+ },
+ "en-171": {
+  "sid": "19905",
+  "text": "Customers stopped coming to our shop.",
+  "uz": "Mijozlar do'konimizga kelmay qo'ydi."
+ },
+ "en-172": {
+  "sid": "18422",
+  "text": "The bank isn't open on Sundays.",
+  "uz": "Bank yakshanba kunlari ochiq emas."
+ },
+ "en-173": {
+  "sid": "434714",
+  "text": "Excuse me. Is this the pharmacy?",
+  "uz": "Kechirasiz. Bu dorixonami?"
+ },
+ "en-174": {
+  "sid": "33619",
+  "text": "There isn't anywhere else to park.",
+  "skip": true
+ },
+ "en-175": {
+  "sid": "21365",
+  "text": "Students have access to the library.",
+  "uz": "Talabalar kutubxonadan foydalana oladi."
+ },
+ "en-176": {
+  "sid": "18134",
+  "text": "I found that restaurant by accident.",
+  "uz": "Men bu restoranni tasodifan topdim."
+ },
+ "en-178": {
+  "sid": "24669",
+  "text": "Which station are you going to?",
+  "uz": "Siz qaysi bekatga ketyapsiz?"
+ },
+ "en-179": {
+  "sid": "18185",
+  "text": "I'll drive you to the airport.",
+  "uz": "Sizni aeroportgacha mashinada olib boraman."
+ },
+ "en-180": {
+  "sid": "20924",
+  "text": "Where is the tourist information office?",
+  "uz": "Turistik ma'lumot ofisi qayerda?"
+ },
+ "en-181": {
+  "sid": "1026752",
+  "text": "Tom can't remember his kindergarten teacher's name.",
+  "uz": "Tom bolalar bog'chasidagi tarbiyachisining ismini eslay olmaydi."
+ },
+ "en-182": {
+  "sid": "434716",
+  "text": "Excuse me. Where is the bakery?",
+  "uz": "Kechirasiz. Novvoyxona qayerda?"
+ },
+ "en-183": {
+  "sid": "18977",
+  "text": "The bridge is made of stone.",
+  "uz": "Ko'prik toshdan qurilgan."
+ },
+ "en-184": {
+  "sid": "1658",
+  "text": "Italy is a very beautiful country.",
+  "uz": "Italiya juda go'zal mamlakat."
+ },
+ "en-185": {
+  "sid": "1395",
+  "text": "I have to go to bed.",
+  "uz": "Men uxlashga borishim kerak."
+ },
+ "en-186": {
+  "sid": "1439",
+  "text": "Why don't you come visit us?",
+  "uz": "Nega bizning oldimizga mehmonga kelmaysiz?"
+ },
+ "en-187": {
+  "sid": "1538",
+  "text": "If you don't eat, you die.",
+  "skip": true
+ },
+ "en-188": {
+  "sid": "1504",
+  "text": "Would you like something to drink?",
+  "uz": "Biror narsa ichishni xohlaysizmi?"
+ },
+ "en-189": {
+  "sid": "18082",
+  "text": "How long does a bear sleep?",
+  "uz": "Ayiq qancha vaqt uxlaydi?"
+ },
+ "en-190": {
+  "sid": "1803",
+  "text": "Take a book and read it.",
+  "uz": "Kitob olib, uni o'qing."
+ },
+ "en-191": {
+  "sid": "16066",
+  "text": "You write a very good hand.",
+  "uz": "Siz juda chiroyli yozasiz."
+ },
+ "en-192": {
+  "sid": "1463",
+  "text": "I don't speak French well enough!",
+  "uz": "Men frantsuz tilida yetarlicha yaxshi gapira olmayman!"
+ },
+ "en-193": {
+  "sid": "60211",
+  "text": "Listen to this music and relax.",
+  "uz": "Bu musiqani tinglang va dam oling."
+ },
+ "en-194": {
+  "sid": "2441",
+  "text": "I'm glad to see you back.",
+  "uz": "Sizni qaytib kelganingizni ko'rib xursandman."
+ },
+ "en-195": {
+  "sid": "1408",
+  "text": "I don't know what you mean.",
+  "uz": "Nimani nazarda tutayotganingizni bilmayman."
+ },
+ "en-196": {
+  "sid": "1446",
+  "text": "I didn't want this to happen.",
+  "uz": "Men bunday bo'lishini xohlamagan edim."
+ },
+ "en-197": {
+  "sid": "1504",
+  "text": "Would you like something to drink?",
+  "uz": "Biror narsa ichishni xohlaysizmi?"
+ },
+ "en-198": {
+  "sid": "23738",
+  "text": "Happy are those who love flowers.",
+  "uz": "Gullarni yaxshi ko'radiganlar baxtlidir."
+ },
+ "en-199": {
+  "sid": "16543",
+  "text": "Who did you give it to?",
+  "uz": "Buni kimga berdingiz?"
+ },
+ "en-200": {
+  "sid": "1803",
+  "text": "Take a book and read it.",
+  "uz": "Kitob olib, uni o'qing."
+ },
+ "en-201": {
+  "sid": "18637",
+  "text": "Money enables you to buy anything.",
+  "uz": "Pul hamma narsani sotib olish imkonini beradi."
+ },
+ "en-202": {
+  "sid": "40512",
+  "text": "Onions cook more quickly than potatoes.",
+  "uz": "Piyoz kartoshkadan tezroq pishadi."
+ },
+ "en-203": {
+  "sid": "25376",
+  "text": "Go downstairs and have a wash.",
+  "skip": true
+ },
+ "en-204": {
+  "sid": "1349",
+  "text": "Sometimes I can't help showing emotions.",
+  "skip": true
+ },
+ "en-205": {
+  "sid": "1575",
+  "text": "Don't open before the train stops.",
+  "uz": "Poyezd to'xtamaguncha eshikni ochmang."
+ },
+ "en-206": {
+  "sid": "1897",
+  "text": "Close the door when you leave.",
+  "uz": "Ketayotganda eshikni yoping."
+ },
+ "en-207": {
+  "sid": "19490",
+  "text": "The cows looked big and docile.",
+  "uz": "Sigirlar katta va bo'ysunuvchan ko'rindi."
+ },
+ "en-208": {
+  "sid": "23335",
+  "text": "Our baseball diamond is very small.",
+  "uz": "Bizning beysbol maydonimiz juda kichik."
+ },
+ "en-209": {
+  "sid": "16066",
+  "text": "You write a very good hand.",
+  "uz": "Siz juda chiroyli yozasiz."
+ },
+ "en-210": {
+  "sid": "2119",
+  "text": "He wishes to erase bad memories.",
+  "uz": "U yomon xotiralarni o'chirib tashlashni istaydi."
+ },
+ "en-211": {
+  "sid": "1427",
+  "text": "No, he's not my new boyfriend.",
+  "skip": true
+ },
+ "en-212": {
+  "sid": "17180",
+  "text": "Your ideas are quite old fashioned.",
+  "uz": "Fikrlaringiz ancha eskicha."
+ },
+ "en-213": {
+  "sid": "19310",
+  "text": "Summers are very hot in Kyoto.",
+  "uz": "Kiotoda yozlar juda issiq."
+ },
+ "en-214": {
+  "sid": "21120",
+  "text": "A cold wave passed over Japan.",
+  "uz": "Yaponiya ustidan sovuq havo to'lqini o'tdi."
+ },
+ "en-215": {
+  "sid": "31990",
+  "text": "Mary swims as fast as Jack.",
+  "uz": "Meri Jek kabi tez suzadi."
+ },
+ "en-216": {
+  "sid": "17107",
+  "text": "Your watch is ten minutes slow.",
+  "uz": "Soatingiz o'n daqiqa orqada qolyapti."
+ },
+ "en-217": {
+  "sid": "16764",
+  "text": "You always take things too easy.",
+  "uz": "Siz har doim ishlarga haddan ziyod yengil qaraysiz."
+ },
+ "en-218": {
+  "sid": "2080",
+  "text": "It's difficult to have great ideas.",
+  "uz": "Ajoyib g'oyalarni o'ylab topish qiyin."
+ },
+ "en-219": {
+  "sid": "1480",
+  "text": "Nothing is beautiful but the truth.",
+  "uz": "Haqiqatdan boshqa hech narsa go'zal emas."
+ },
+ "en-220": {
+  "sid": "9582",
+  "text": "You must keep your room clean.",
+  "uz": "Xonangizni toza saqlashingiz kerak."
+ },
+ "en-221": {
+  "sid": "37313",
+  "text": "Tom always leaves his bicycle dirty.",
+  "uz": "Tom velosipedini doim iflos qoldiradi."
+ },
+ "en-222": {
+  "sid": "42127",
+  "text": "It is both good and cheap.",
+  "uz": "Bu ham yaxshi, ham arzon."
+ },
+ "en-223": {
+  "sid": "45349",
+  "text": "What expensive pictures the man bought!",
+  "uz": "Bu odam qanday qimmat suratlarni sotib oldi!"
+ },
+ "en-224": {
+  "sid": "1541",
+  "text": "I'm sorry, I can't stay long.",
+  "uz": "Kechirasiz, men uzoq qola olmayman."
+ },
+ "en-225": {
+  "sid": "20641",
+  "text": "It's nothing short of a miracle.",
+  "skip": true
+ },
+ "en-226": {
+  "sid": "34042",
+  "text": "Heavy sound is being looked for.",
+  "skip": true
+ },
+ "en-227": {
+  "sid": "23858",
+  "text": "Give me a light, would you?",
+  "skip": true
+ },
+ "en-228": {
+  "sid": "60355",
+  "text": "This is the most delicious apple.",
+  "uz": "Bu eng mazali olma."
+ },
+ "en-229": {
+  "sid": "18609",
+  "text": "The price of gold fluctuates daily.",
+  "uz": "Oltin narxi har kuni o'zgarib turadi."
+ },
+ "en-230": {
+  "sid": "16790",
+  "text": "How much money do you want?",
+  "uz": "Sizga qancha pul kerak?"
+ },
+ "en-231": {
+  "sid": "39365",
+  "text": "I'd like to pay in cash.",
+  "uz": "Men naqd pulda to'lamoqchiman."
+ },
+ "en-232": {
+  "sid": "2238",
+  "text": "Can I pay by credit card?",
+  "uz": "Kredit karta bilan to'lasam bo'ladimi?"
+ },
+ "en-233": {
+  "sid": "239535",
+  "text": "We give a 10% discount for cash.",
+  "uz": "Naqd pul uchun 10 foiz chegirma beramiz."
+ },
+ "en-234": {
+  "sid": "1838",
+  "text": "What made you change your mind?",
+  "skip": true
+ },
+ "en-235": {
+  "sid": "64420",
+  "text": "I am in receipt of your letter.",
+  "skip": true
+ },
+ "en-237": {
+  "sid": "23688",
+  "text": "Attach this label to your package.",
+  "uz": "Bu yorliqni paketingizga yopishtiring."
+ },
+ "en-238": {
+  "sid": "250281",
+  "text": "My basket is under the table.",
+  "uz": "Savatim stol ostida."
+ },
+ "en-239": {
+  "sid": "19904",
+  "text": "The customer did not come.",
+  "uz": "Xaridor kelmadi."
+ },
+ "en-240": {
+  "sid": "611095",
+  "text": "The Bible is a best-seller book.",
+  "skip": true
+ },
+ "en-241": {
+  "sid": "57760",
+  "text": "They sell meat at this store.",
+  "uz": "Bu do'konda go'sht sotishadi."
+ },
+ "en-242": {
+  "sid": "2238",
+  "text": "Can I pay by credit card?",
+  "uz": "Kredit karta bilan to'lasam bo'ladimi?"
+ },
+ "en-243": {
+  "sid": "1632",
+  "text": "The cost of life increased drastically.",
+  "skip": true
+ },
+ "en-244": {
+  "sid": "17519",
+  "text": "You have a gift for music.",
+  "uz": "Sizda musiqaga iste'dod bor."
+ },
+ "en-245": {
+  "sid": "21043",
+  "text": "The bill was paid in coin.",
+  "uz": "Hisob tangalarda to'landi."
+ },
+ "en-246": {
+  "sid": "56541",
+  "text": "This dress is a good bargain.",
+  "skip": true
+ },
+ "en-247": {
+  "sid": "73691",
+  "text": "\"I lost my wallet,\" lamented John.",
+  "uz": "\"Hamyonimni yo'qotib qo'ydim,\" deb afsuslandi Jon."
+ },
+ "en-248": {
+  "sid": "29695",
+  "text": "Her name wasn't on the list.",
+  "uz": "Uning ismi ro'yxatda yo'q edi."
+ },
+ "en-249": {
+  "sid": "20443",
+  "text": "The trip back was very comfortable.",
+  "uz": "Qaytish safari juda qulay bo'ldi."
+ },
+ "en-250": {
+  "sid": "22272",
+  "text": "Show your ticket at the barrier.",
+  "uz": "Chiptangizni to'siqda ko'rsating."
+ },
+ "en-251": {
+  "sid": "35267",
+  "text": "May I see your passport, please?",
+  "uz": "Pasportingizni ko'rsam bo'ladimi, iltimos?"
+ },
+ "en-252": {
+  "sid": "23672",
+  "text": "Would you carry my luggage upstairs?",
+  "uz": "Yukimni yuqoriga ko'tarib chiqib berasizmi?"
+ },
+ "en-253": {
+  "sid": "17381",
+  "text": "What's the weight of your suitcase?",
+  "uz": "Chamadoningiz necha kilogramm?"
+ },
+ "en-254": {
+  "sid": "1575",
+  "text": "Don't open before the train stops.",
+  "uz": "Poyezd to'xtamaguncha eshikni ochmang."
+ },
+ "en-255": {
+  "sid": "19744",
+  "text": "Hurry up! Here comes the bus.",
+  "uz": "Tezroq bo'ling! Avtobus kelyapti."
+ },
+ "en-256": {
+  "sid": "16523",
+  "text": "You needn't have taken a taxi.",
+  "uz": "Taksiga o'tirishingiz shart emas edi."
+ },
+ "en-257": {
+  "sid": "1766",
+  "text": "The car crashed into the wall.",
+  "uz": "Mashina devorga borib urildi."
+ },
+ "en-258": {
+  "sid": "17436",
+  "text": "I'll make you a model plane.",
+  "uz": "Men sizga samolyot modelini yasab beraman."
+ },
+ "en-259": {
+  "sid": "29014",
+  "text": "I'm staying at the Sheraton Hotel.",
+  "uz": "Men Sheraton mehmonxonasida turibman."
+ },
+ "en-260": {
+  "sid": "34392",
+  "text": "Locate Puerto Rico on a map.",
+  "uz": "Puerto-Rikoni xaritadan toping."
+ },
+ "en-261": {
+  "sid": "33682",
+  "text": "The ball rolled across the road.",
+  "uz": "To'p yo'l bo'ylab dumalab ketdi."
+ },
+ "en-262": {
+  "sid": "250908",
+  "text": "My wife is a poor driver.",
+  "uz": "Xotinim yomon haydovchi."
+ },
+ "en-263": {
+  "sid": "19300",
+  "text": "Kyoto depends on the tourist industry.",
+  "uz": "Kioto sayyohlik sanoatiga tayanadi."
+ },
+ "en-264": {
+  "sid": "20129",
+  "text": "Let us know when you'll arrive.",
+  "uz": "Qachon yetib kelishingizni bizga xabar qiling."
+ },
+ "en-265": {
+  "sid": "1897",
+  "text": "Close the door when you leave.",
+  "uz": "Ketayotganda eshikni yoping."
+ },
+ "en-266": {
+  "sid": "34794",
+  "text": "Can I pay with my VISA?",
+  "skip": true
+ },
+ "en-267": {
+  "sid": "20930",
+  "text": "Is there a tour guide available?",
+  "uz": "Gid xizmati mavjudmi?"
+ },
+ "en-268": {
+  "sid": "64663",
+  "text": "Please write down your home address.",
+  "uz": "Iltimos, uy manzilingizni yozib qo'ying."
+ },
+ "en-269": {
+  "sid": "18514",
+  "text": "The rich are not always happy.",
+  "uz": "Boylar har doim ham xursand bo'lavermaydi."
+ },
+ "en-270": {
+  "sid": "1898",
+  "text": "This is such a sad story.",
+  "uz": "Bu juda xafa qiluvchi hikoya."
+ },
+ "en-271": {
+  "sid": "36394",
+  "text": "Why did you get so angry?",
+  "uz": "Nega bunchalik jahlingiz chiqdi?"
+ },
+ "en-272": {
+  "sid": "19177",
+  "text": "There's nothing to be afraid of.",
+  "uz": "Qo'rqadigan hech narsa yo'q."
+ },
+ "en-273": {
+  "sid": "16320",
+  "text": "I'm surprised that you're so naïve.",
+  "uz": "Siz shunchalik soddaligingizdan hayronman."
+ },
+ "en-274": {
+  "sid": "21466",
+  "text": "He is proud of his scholarship.",
+  "uz": "U o'z stipendiyasi bilan faxrlanadi."
+ },
+ "en-275": {
+  "sid": "64602",
+  "text": "I'm not worried about the price.",
+  "uz": "Men narxdan xavotirda emasman."
+ },
+ "en-276": {
+  "sid": "21263",
+  "text": "After a storm comes a calm.",
+  "skip": true
+ },
+ "en-277": {
+  "sid": "17418",
+  "text": "I'm tired of your everlasting grumbles.",
+  "skip": true
+ },
+ "en-278": {
+  "sid": "2073",
+  "text": "When are we eating? I'm hungry!",
+  "uz": "Qachon ovqatlanamiz? Qornim och!"
+ },
+ "en-279": {
+  "sid": "273998",
+  "text": "Make with the beers, I'm thirsty!",
+  "skip": true
+ },
+ "en-280": {
+  "sid": "2092",
+  "text": "You're sick. You have to rest.",
+  "uz": "Siz kasalsiz. Dam olishingiz kerak."
+ },
+ "en-281": {
+  "sid": "253510",
+  "text": "I feel very lonely these days.",
+  "uz": "Bu kunlarda o'zimni juda yolg'iz his qilyapman."
+ },
+ "en-282": {
+  "sid": "20935",
+  "text": "His home run excited the crowd.",
+  "skip": true
+ },
+ "en-283": {
+  "sid": "260548",
+  "text": "I was bored with his speech.",
+  "uz": "Men uning nutqidan zerikdim."
+ },
+ "en-284": {
+  "sid": "54471",
+  "text": "I'm deeply grateful for your kindness.",
+  "uz": "Mehribonchiligingiz uchun chin dildan minnatdorman."
+ },
+ "en-285": {
+  "sid": "44655",
+  "text": "The shy pupil murmured his answer.",
+  "uz": "Uyatchan o'quvchi javobini pichirlab aytdi."
+ },
+ "en-286": {
+  "sid": "1896",
+  "text": "Be patient please. It takes time.",
+  "uz": "Iltimos, sabrli bo'ling. Vaqt kerak bo'ladi."
+ },
+ "en-287": {
+  "sid": "15969",
+  "text": "You were kind to help me.",
+  "uz": "Menga yordam berganingiz mehribonlik edi."
+ },
+ "en-288": {
+  "sid": "42802",
+  "text": "It is not very polite, either.",
+  "uz": "Bu ham unchalik xushmuomalalik emas."
+ },
+ "en-289": {
+  "sid": "5973",
+  "text": "Does it also work without registration?",
+  "uz": "Bu ro'yxatdan o'tmasdan ham ishlaydimi?"
+ },
+ "en-290": {
+  "sid": "16594",
+  "text": "Will you take on the job?",
+  "uz": "Bu ishni zimmangizga olasizmi?"
+ },
+ "en-291": {
+  "sid": "19068",
+  "text": "I intended to become a teacher.",
+  "uz": "Men o'qituvchi bo'lmoqchi edim."
+ },
+ "en-292": {
+  "sid": "16231",
+  "text": "You are nothing but a student.",
+  "uz": "Siz shunchaki talabasiz, xolos."
+ },
+ "en-293": {
+  "sid": "49202",
+  "text": "Have you gone over the lesson?",
+  "uz": "Darsni takrorladingizmi?"
+ },
+ "en-294": {
+  "sid": "1803",
+  "text": "Take a book and read it.",
+  "uz": "Kitob olib, uni o'qing."
+ },
+ "en-295": {
+  "sid": "17355",
+  "text": "Your pen is better than mine.",
+  "uz": "Sizning ruchkangiz meniknidan yaxshi."
+ },
+ "en-296": {
+  "sid": "55221",
+  "text": "Write these words in your notebook.",
+  "uz": "Bu so'zlarni daftaringizga yozing."
+ },
+ "en-297": {
+  "sid": "16729",
+  "text": "You'll certainly pass the coming exam.",
+  "uz": "Siz kelgusi imtihondan albatta o'tasiz."
+ },
+ "en-298": {
+  "sid": "16400",
+  "text": "Have you done all your homework?",
+  "uz": "Barcha uy vazifangizni bajardingizmi?"
+ },
+ "en-299": {
+  "sid": "32379",
+  "text": "Mayuko could not answer my question.",
+  "uz": "Mayuko savolimga javob bera olmadi."
+ },
+ "en-300": {
+  "sid": "16946",
+  "text": "Your answer is to the point.",
+  "uz": "Javobingiz o'rinli."
+ },
+ "en-301": {
+  "sid": "16771",
+  "text": "You are always doubting my word.",
+  "skip": true
+ },
+ "en-302": {
+  "sid": "38544",
+  "text": "Please translate this sentence into Japanese.",
+  "uz": "Iltimos, bu gapni yapon tiliga tarjima qiling."
+ },
+ "en-303": {
+  "sid": "21904",
+  "text": "Learning a foreign language is difficult.",
+  "uz": "Chet tilini o'rganish qiyin."
+ },
+ "en-304": {
+  "sid": "20970",
+  "text": "The nurse is dressed in white.",
+  "uz": "Hamshira oq kiyim kiygan."
+ },
+ "en-305": {
+  "sid": "44525",
+  "text": "That farmer cultivated a 200 acre plantation.",
+  "uz": "O'sha dehqon 200 akr plantatsiyani ishlagan."
+ },
+ "en-306": {
+  "sid": "20055",
+  "text": "The engineer climbed the telephone pole.",
+  "uz": "Muhandis telefon ustuniga chiqdi."
+ },
+ "en-307": {
+  "sid": "242025",
+  "text": "My salary was high this month.",
+  "uz": "Bu oy maoshim yuqori bo'ldi."
+ },
+ "en-308": {
+  "sid": "1761",
+  "text": "I'd like to study in Paris.",
+  "uz": "Men Parijda o'qishni xohlayman."
+ },
+ "en-309": {
+  "sid": "18364",
+  "text": "Are you feeling under the weather?",
+  "skip": true
+ },
+ "en-310": {
+  "sid": "22266",
+  "text": "The sun rose from the sea.",
+  "uz": "Quyosh dengizdan ko'tarildi."
+ },
+ "en-311": {
+  "sid": "23752",
+  "text": "The flowers revived after the rain.",
+  "uz": "Gullar yomg'irdan keyin jonlandi."
+ },
+ "en-312": {
+  "sid": "19853",
+  "text": "The hill lay covered with snow.",
+  "uz": "Tepalik qor bilan qoplangan edi."
+ },
+ "en-313": {
+  "sid": "1519",
+  "text": "Someday I'll run like the wind.",
+  "skip": true
+ },
+ "en-314": {
+  "sid": "51951",
+  "text": "Look at the cloud over there.",
+  "uz": "U yerdagi bulutga qarang."
+ },
+ "en-315": {
+  "sid": "18277",
+  "text": "The sky was bright and clear.",
+  "uz": "Osmon yorqin va tiniq edi."
+ },
+ "en-316": {
+  "sid": "32461",
+  "text": "Before long, the moon came out.",
+  "uz": "Ko'p o'tmay oy chiqdi."
+ },
+ "en-317": {
+  "sid": "49496",
+  "text": "That movie star has many fans.",
+  "skip": true
+ },
+ "en-318": {
+  "sid": "18079",
+  "text": "A bear can climb a tree.",
+  "uz": "Ayiq daraxtga chiqa oladi."
+ },
+ "en-319": {
+  "sid": "23770",
+  "text": "The flower will come out soon.",
+  "uz": "Gul tez orada ochiladi."
+ },
+ "en-320": {
+  "sid": "16682",
+  "text": "Can you swim across the river?",
+  "uz": "Daryodan suzib o'ta olasizmi?"
+ },
+ "en-321": {
+  "sid": "22904",
+  "text": "We headed for the mountain cottage.",
+  "uz": "Biz tog'dagi uyga yo'l oldik."
+ },
+ "en-322": {
+  "sid": "22227",
+  "text": "The sea looks calm and smooth.",
+  "uz": "Dengiz sokin va tekis ko'rinadi."
+ },
+ "en-323": {
+  "sid": "18770",
+  "text": "Spring will be here before long.",
+  "uz": "Bahor tez orada keladi."
+ },
+ "en-324": {
+  "sid": "19435",
+  "text": "Last summer I traveled to Italy.",
+  "uz": "O'tgan yozda men Italiyaga sayohat qildim."
+ },
+ "en-325": {
+  "sid": "19294",
+  "text": "Kyoto is most beautiful in autumn.",
+  "uz": "Kioto kuzda eng go'zal bo'ladi."
+ },
+ "en-326": {
+  "sid": "32435",
+  "text": "It will be winter before long.",
+  "uz": "Ko'p o'tmay qish keladi."
+ },
+ "en-327": {
+  "sid": "19488",
+  "text": "A cow is a useful animal.",
+  "uz": "Sigir foydali hayvondir."
+ },
+ "en-328": {
+  "sid": "34954",
+  "text": "The hunter shot at the bird.",
+  "skip": true
+ }
+}

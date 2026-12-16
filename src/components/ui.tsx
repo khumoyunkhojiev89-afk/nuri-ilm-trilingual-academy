@@ -2,6 +2,7 @@ import { ReactNode } from 'react';
 import { Volume2, Turtle, Bookmark, BookmarkCheck } from 'lucide-react';
 import { useApp, toggleIn } from '../lib/store';
 import { toCyr } from '../lib/cyrillic';
+import { hasAudio, play } from '../lib/audio';
 
 /** Returns a function that renders Uzbek (Lotin) text in Lotin or Kirill depending on the setting. */
 export function useT() {
@@ -9,12 +10,15 @@ export function useT() {
   return (s: string) => (cyr ? toCyr(s) : s);
 }
 
-export function SpeakBtn({ onPlay, slow = true, small = false }: { onPlay: (slow: boolean) => void; slow?: boolean; small?: boolean }) {
+/** Plays the human recording `k` (normal and slow). Renders nothing when no verified recording exists. */
+export function SpeakBtn({ k, onPlay, slow = true, small = false }: { k?: string; onPlay?: (slow: boolean) => void; slow?: boolean; small?: boolean }) {
+  if (k && !hasAudio(k)) return null;
+  const go = (s: boolean) => (onPlay ? onPlay(s) : void play(k!, s ? 0.75 : 1));
   const sz = small ? 'px-2 py-1' : 'px-3 py-2';
   return (
     <span className="inline-flex gap-1">
-      <button aria-label="Tinglash" className={`btn-ghost ${sz}`} onClick={() => onPlay(false)}><Volume2 size={18} /></button>
-      {slow && <button aria-label="Sekin tinglash" className={`btn-ghost ${sz}`} onClick={() => onPlay(true)}><Turtle size={18} /></button>}
+      <button aria-label="Tinglash" className={`btn-ghost ${sz}`} onClick={() => go(false)}><Volume2 size={18} /></button>
+      {slow && <button aria-label="Sekin tinglash" className={`btn-ghost ${sz}`} onClick={() => go(true)}><Turtle size={18} /></button>}
     </span>
   );
 }

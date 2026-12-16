@@ -1,5 +1,5 @@
 import { ruAlphabet, ruSoundDrills } from '../data/russianData';
-import { speak } from '../lib/audio';
+import { play, hasAudio } from '../lib/audio';
 import { useT, SpeakBtn } from './ui';
 
 export default function RussianAlphabet() {
@@ -10,11 +10,12 @@ export default function RussianAlphabet() {
         <h2 className="font-bold mb-2">{t('Kirill alifbosi (33 harf)')}</h2>
         <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
           {ruAlphabet.map((l) => (
-            <button key={l.upper} className="rounded-xl border bg-cream p-2 text-left" onClick={() => speak(l.example, 'ru-RU', 0.7)}>
+            <div key={l.upper} className="rounded-xl border bg-cream p-2 text-left">
               <div className="text-2xl font-bold text-emerald-dark">{l.upper}{l.lower}</div>
               <div className="text-xs">{t(l.name)} · {t(l.sound)}</div>
               <div className="text-sm mt-1">{l.example} <span className="text-ink/60">— {t(l.exampleUz)}</span></div>
-            </button>
+              <div className="flex gap-1 mt-1">{hasAudio('ru-letter:' + l.upper) && <button className="chip" onClick={() => void play('ru-letter:' + l.upper)}>🔊 {l.upper}</button>}<SpeakBtn small slow={false} k={'ru-letter:' + l.upper + ':ex'} /></div>
+            </div>
           ))}
         </div>
       </div>
@@ -24,10 +25,10 @@ export default function RussianAlphabet() {
           <h3 className="font-bold text-lg"><span className="text-emerald text-2xl mr-2">{d.letter}</span>{t(d.title)}</h3>
           <p className="text-sm">{t(d.tip)}</p>
           <ul className="divide-y">
-            {d.words.map((w) => (
+            {d.words.map((w, i) => (
               <li key={w.ru} className="flex items-center justify-between py-1">
                 <span><b className="text-lg">{w.ru}</b> <span className="text-ink/60">{t(w.phon)} — {t(w.uz)}</span></span>
-                <SpeakBtn small onPlay={(s) => speak(w.ru, 'ru-RU', s ? 0.7 : 1)} />
+                <SpeakBtn small k={`drill:${d.letter}:${i}`} />
               </li>
             ))}
           </ul>
