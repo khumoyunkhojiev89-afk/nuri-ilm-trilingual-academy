@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { min-height: 100%; }
+body { background: #FAF8F5; color: #23302D; font-family: Inter, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+.ar { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; direction: rtl; line-height: 2.4; }
+.ar-lg { font-size: 2rem; }
+.ar-xl { font-size: 3.5rem; line-height: 2; }
+@layer components {
+  .card { @apply rounded-2xl bg-white border border-emerald/10 shadow-sm p-4; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-semibold bg-emerald text-white active:scale-95 transition disabled:opacity-40; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 font-medium border border-emerald/30 text-emerald bg-white active:scale-95 transition; }
+  .chip { @apply rounded-full px-3 py-1 text-sm border border-emerald/30 bg-white text-emerald; }
+  .chip-on { @apply bg-emerald text-white border-emerald; }
+  .h1 { @apply text-2xl font-bold text-emerald-dark; }
+}
