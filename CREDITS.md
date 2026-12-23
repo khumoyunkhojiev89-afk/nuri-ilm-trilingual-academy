@@ -9,3 +9,5 @@
 - **Stress marks** in the Russian story: silero-stress, checked by hand.
 - **Fonts**: Amiri Quran, Noto Naskh Arabic (OFL).
 - **Example sentences**: some English and Russian sentences come from Tatoeba (CC BY 2.0 FR).
+- **Tajweed practice**: the places of the rules are found by this app's own code (`src/lib/tajweed.ts`) and checked against the signs of the Uthmani text in all 6,236 ayahs. The explanations still need a teacher's check.
+- **Letters**: a real teacher's recordings, made on the teacher's own phone and kept only on the family's devices.

@@ -2,13 +2,24 @@ import { useState } from 'react';
 import { CheckCircle2, Circle } from 'lucide-react';
 import { tajweedRules } from '../data/arabicData';
 import { playAyah } from '../lib/audio';
+import type { RuleId } from '../types';
 import { useApp, toggleIn, addXp } from '../lib/store';
-import { useT, SpeakBtn } from './ui';
+import TajweedPractice, { type Mode } from './TajweedPractice';
+import { useT, SpeakBtn, SubTabs } from './ui';
 
 export default function TajweedLab() {
+  const [v, setV] = useState<Mode | 'learn'>('learn');
+  const [id, setId] = useState(tajweedRules[0].id);
+  return (
+    <div>
+      <SubTabs items={[['learn', 'Qoidalar'], ['which', 'Qoidani toping'], ['find', 'Joyini toping'], ['say', "Ovoz chiqarib o'qing"]]} value={v} onChange={setV} />
+      {v === 'learn' ? <Rules id={id} setId={setId} /> : <TajweedPractice key={v} mode={v} onRule={(r) => { setId(r); setV('learn'); }} />}
+    </div>
+  );
+}
+function Rules({ id, setId }: { id: RuleId; setId: (id: RuleId) => void }) {
   const t = useT();
   const { tajweed, recitationSpeed } = useApp();
-  const [id, setId] = useState(tajweedRules[0].id);
   const r = tajweedRules.find((x) => x.id === id) ?? tajweedRules[0];
   const done = tajweed.includes(r.id);
   return (

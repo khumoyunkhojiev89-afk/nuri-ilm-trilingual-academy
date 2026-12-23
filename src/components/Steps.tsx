@@ -7,6 +7,7 @@ import { stepTask } from '../lib/speedTasks';
 import SpeedCoach from './SpeedCoach';
 import { play, playWord } from '../lib/audio';
 import { addXp, getState, mark, toggleIn, useApp } from '../lib/store';
+import { hasSound, nameId, playTeacher, useTeacher, vowelId } from '../lib/teacher';
 import { shuffle } from './Practice';
 import { useT } from './ui';
 
@@ -21,11 +22,11 @@ function arQuiz(s: ArStep): Q[] {
   for (const c of s.letters ?? '') {
     const l = L(c);
     q.push({ show: l.char, ar: true, ask: 'Bu qaysi harf?', options: shuffle([l.name, ...others(names.map((x) => x.name), l.name)]), uz: true, answer: l.name });
-    q.push({ show: l.name, uz: true, ask: 'Harfni toping', options: shuffle([l.char, ...others(names.map((x) => x.char), l.char)]), optAr: true, answer: l.char });
+    q.push({ ...(hasSound(nameId(c)) ? { hear: () => void playTeacher(nameId(c)), ask: 'Tinglang va harfni toping' } : { show: l.name, uz: true, ask: 'Harfni toping' }), options: shuffle([l.char, ...others(names.map((x) => x.char), l.char)]), optAr: true, answer: l.char });
   }
   for (const id of s.marks ?? []) for (const l of shuffle(letters.slice(1)).slice(0, s.marks!.length > 1 ? 4 : 8)) {
     const a = consonant(l) + VOWEL[id], more = s.marks!.length > 1 ? ['a', 'i', 'u'].map((v) => consonant(l) + v) : others(letters.slice(1).map((x) => consonant(x) + 'a'), a);
-    q.push({ show: l.char + harakat.find((h) => h.id === id)!.mark, ar: true, ask: "Qanday o'qiladi?", options: shuffle([...new Set([a, ...more])]), answer: a });
+    q.push({ show: l.char + harakat.find((h) => h.id === id)!.mark, ar: true, ask: "Qanday o'qiladi?", options: shuffle([...new Set([a, ...more])]), answer: a, after: hasSound(vowelId(l.char, id)) ? () => void playTeacher(vowelId(l.char, id)) : undefined });
   }
   for (const c of s.forms ?? '') { const l = L(c), form = shuffle([l.initial, l.medial, l.final])[0]; q.push({ show: form, ar: true, ask: "So'z ichida shunday yoziladi. Bu qaysi harf?", options: shuffle([l.char, ...others([...s.forms!], l.char)]), optAr: true, answer: l.char }); }
   const ws = (s.words ?? []).map(word);
@@ -67,6 +68,7 @@ export const nextRu = () => ruSteps.find((s) => !getState().read.includes('ru0:'
 export default function Steps({ lang }: { lang: 'ar' | 'ru' }) {
   const t = useT();
   const { read } = useApp();
+  const teacher = useTeacher();
   const all = lang === 'ar' ? arSteps : ruSteps, key = (id: string) => `${lang}0:${id}`;
   const [id, setId] = useState(() => (lang === 'ar' ? nextAr() : nextRu())?.id ?? '1');
   const [drill, setDrill] = useState(false);
@@ -83,8 +85,8 @@ export default function Steps({ lang }: { lang: 'ar' | 'ru' }) {
           : <>
             <div className="card space-y-2"><h2 className="font-bold text-lg">{id}. {t(all[i].title)}</h2>{(a ? a.body : [r!.body]).map((b) => <p key={b}>{t(b)}</p>)}</div>
             {a?.letters && [...a.letters].map((c) => { const l = L(c), w = letterWords[letters.indexOf(l)]; return (
-              <div key={c} className="card flex items-center gap-4"><span className="ar text-6xl leading-[1.7] w-20 text-center">{c}</span><div className="flex-1"><b>{t(l.name)}</b> <span className="text-ink/70">({t(l.sound)})</span><div className="ar text-2xl">{l.initial} {l.medial} {l.final}</div></div><button className="btn-ghost ar text-2xl" aria-label={`${l.name}: ${t('Qori ovozida tinglash')}`} onClick={() => void playWord(w.s, w.a, w.w)}>🔊 {w.ar}</button></div>); })}
-            {a?.marks && <div className="card grid grid-cols-3 gap-3 text-center">{letters.slice(1, 7).flatMap((l) => a.marks!.map((m) => <span key={l.char + m}><span className="ar text-4xl">{l.char + harakat.find((h) => h.id === m)!.mark}</span><br /><b className="text-emerald">{consonant(l) + VOWEL[m]}</b></span>))}</div>}
+              <div key={c} className="card flex items-center gap-4"><span className="ar text-6xl leading-[1.7] w-20 text-center">{c}</span><div className="flex-1"><b>{t(l.name)}</b> {teacher.has(nameId(c)) && <button className="btn-ghost !px-2 !py-1" aria-label={`${l.name}: ${t('Ustoz ovozida')}`} onClick={() => void playTeacher(nameId(c))}>🔊</button>} <span className="text-ink/70">({t(l.sound)})</span><div className="ar text-2xl">{l.initial} {l.medial} {l.final}</div></div><button className="btn-ghost ar text-2xl" aria-label={`${l.name}: ${t('Qori ovozida tinglash')}`} onClick={() => void playWord(w.s, w.a, w.w)}>🔊 {w.ar}</button></div>); })}
+            {a?.marks && <div className="card grid grid-cols-3 gap-3 text-center">{letters.slice(1, 7).flatMap((l) => a.marks!.map((m) => <span key={l.char + m}><span className="ar text-4xl">{l.char + harakat.find((h) => h.id === m)!.mark}</span><br /><b className="text-emerald">{consonant(l) + VOWEL[m]}</b>{teacher.has(vowelId(l.char, m)) && <button className="btn-ghost !px-2 !py-1 ml-1" aria-label={`${consonant(l) + VOWEL[m]}: ${t('Ustoz ovozida')}`} onClick={() => void playTeacher(vowelId(l.char, m))}>🔊</button>}</span>))}</div>}
             {a?.forms && <div className="card"><table className="w-full text-center"><thead className="text-xs"><tr>{['Alohida', 'Boshida', "O'rtasida", 'Oxirida'].map((x) => <th key={x}>{t(x)}</th>)}</tr></thead><tbody>{[...a.forms].map((c) => { const l = L(c); return <tr key={c} className="ar text-3xl border-t">{[l.isolated, l.initial, l.medial, l.final].map((x, k) => <td key={k}>{x}</td>)}</tr>; })}</tbody></table></div>}
             {ws.map((w) => <div key={`${w.s}:${w.a}:${w.w}`} className="card flex items-center justify-between"><span><span className="ar text-4xl">{w.ar}</span><br /><b className="text-emerald">{w.translit}</b> · {t(w.uz)}</span><button className="btn-ghost" aria-label={`${w.translit}: ${t('Qori ovozida tinglash')}`} onClick={() => void playWord(w.s, w.a, w.w)}>🔊</button></div>)}
             {r && [...r.letters].map((c) => <div key={c} className="card flex items-center gap-4"><span className="text-5xl font-bold text-emerald-dark w-24">{ru(c).upper}{ru(c).lower}</span><div className="flex-1"><b>{t(ru(c).sound)}</b><br />{ru(c).example} <span className="text-ink/60">{t(ru(c).exampleUz)}</span></div><span className="flex gap-1"><button className="btn-ghost" aria-label={`${c}: ${t('Tinglash')}`} onClick={() => void play('ru-letter:' + c)}>🔊</button><button className="btn-ghost" aria-label={`${ru(c).example}: ${t('Tinglash')}`} onClick={() => void play(`ru-letter:${c}:ex`)}>🗣️</button></span></div>)}

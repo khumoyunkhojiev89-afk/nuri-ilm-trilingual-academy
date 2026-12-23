@@ -3,12 +3,14 @@ import { letters, harakat } from '../data/arabicData';
 import { addXp } from '../lib/store';
 import { consonant, letterWords } from '../lib/letters';
 import { playWord } from '../lib/audio';
+import { nameId, playTeacher, useTeacher, vowelId } from '../lib/teacher';
 import { useT } from './ui';
 
 const VOWEL: Record<string, string> = { fatha: 'a', kasra: 'i', damma: 'u', sukun: '' };
 
 export default function ArabicAlphabet() {
   const t = useT();
+  const teacher = useTeacher();
   const [sel, setSel] = useState(0);
   const [hk, setHk] = useState('fatha');
   const L = letters[sel];
@@ -39,7 +41,7 @@ export default function ArabicAlphabet() {
 
       <div className="card space-y-3">
         <div className="flex items-center justify-between">
-          <h3 className="font-bold text-lg">{L.name} <span className="text-ink/60 font-normal">({L.sound})</span></h3>
+          <h3 className="font-bold text-lg">{L.name} <span className="text-ink/60 font-normal">({L.sound})</span></h3>{teacher.has(nameId(L.char)) && <button className="btn-ghost" onClick={() => void playTeacher(nameId(L.char))}>🔊 {t('Ustoz ovozida')}</button>}
         </div>
         <div className="grid grid-cols-4 gap-2 text-center">
           {([['Alohida', L.isolated], ['Boshida', L.initial], ["O'rtasida", L.medial], ['Oxirida', L.final]] as const).map(([k, v]) => (
@@ -60,7 +62,7 @@ export default function ArabicAlphabet() {
         </div>
         <div className="text-center py-2">
           <div className="ar ar-xl">{shown}</div>
-          <div className="text-xl font-semibold text-emerald-dark">{sound()}</div>
+          <div className="text-xl font-semibold text-emerald-dark">{sound()}</div>{teacher.has(vowelId(L.char, H.id)) && <button className="btn-ghost mt-2" onClick={() => void playTeacher(vowelId(L.char, H.id))}>🔊 {t('Ustoz ovozida')}</button>}
         </div>
         <p className="text-sm">{t(H.sound)} {t(H.explain)}</p>
       </div>

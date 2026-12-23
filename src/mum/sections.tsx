@@ -12,6 +12,8 @@ import { NAMES } from '../lib/quran';
 import { arUnits } from '../data/quran/units';
 import { nextArUnit } from './QuranPath';
 import { mainLang } from './Path';
+import { hifzSurah, nextAyah } from './Hifz';
+import { recitals } from '../lib/hifz';
 import { nextUnit, STEPS } from '../lib/path';
 import { dueCount } from '../lib/sm2';
 import { addCard, addXp, doneToday, getState, isDone, mark, noteAnswer, patch, toggleIn, useApp } from '../lib/store';
@@ -68,6 +70,10 @@ export function Today({ go }: { go: Go }) {
         : { id: 'quran', a: `Qur'on o'qish: ${NAMES[nextSurah(s.read)][0]} surasi`, b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go('quran') },
     ...(lv || speed ? [{ id: 'speed', a: `O'qish tezligi: ${lv ? `${lv}-daraja. ${READ_LEVELS[lv - 1].name}` : speed!.title}`, b: lv ? `Maqsad: ${READ_LEVELS[lv - 1].target} so'z/daqiqa, 7 daqiqa` : fast.length ? `Oxirgi natija ${fast[fast.length - 1].r} ${UNIT[speed!.k]}, 3 daqiqa` : "Arabcha ravon o'qish mashqi, 3 daqiqa", ok: isDone('speed'), f: () => go('speed') }] : []),
   ];
+  if (Object.keys(s.hifz).length) { // only after she has begun to memorize
+    const again = recitals(s.hifz).flat().length, x = hifzSurah(), a = nextAyah(x);
+    plan.push({ id: 'hifz', a: again ? `Yod olish: ${again} oyatni takrorlash` : `Yod olish: ${NAMES[x][0]}${a ? `, ${a}-oyat` : ''}`, b: again ? "Unutilmasidan yoddan o'qing, 3 daqiqa" : 'Yangi oyat, 5 daqiqa', ok: isDone('hifz') && !again, f: () => go('hifz') });
+  }
   const left = plan.filter((p) => !p.ok).length;
   return (
     <div className="space-y-4">

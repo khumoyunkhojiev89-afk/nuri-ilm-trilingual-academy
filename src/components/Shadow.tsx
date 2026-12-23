@@ -16,7 +16,7 @@ export default function Shadow({ src, uz, k, recite }: { src: string; uz: string
   };
   return (
     <div className="text-center space-y-4">
-      <p className={recite ? 'ar ar-lg' : 'text-2xl font-bold'}>{src}</p><p>{t(uz)}</p>
+      {src && <p className={recite ? 'ar ar-lg' : 'text-2xl font-bold'}>{src}</p>}<p>{t(uz)}</p>
       <div className="flex justify-center gap-2 flex-wrap"><SpeakBtn k={k} onPlay={recite && ((slow) => void recite(slow ? 0.75 : 1))} /><button className={`btn ${rec ? '!bg-red-700' : ''}`} onClick={() => void mic()}>{rec ? `⏹ ${t("To'xtatish")}` : `🎤 ${t('Yozish')}`}</button>{mine && <button className="btn-ghost" onClick={async () => { if (await (recite ? recite() : play(k!))) await playUrl(mine); }}>⚖️ {t('Solishtirish')}</button>}</div>
       {err && <p role="alert" className="text-sm text-red-700">{t("Mikrofonga ruxsat berilmadi. Brauzer sozlamasida yoqing yoki ovoz chiqarib qaytaring.")}</p>}
     </div>
