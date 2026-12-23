@@ -1,0 +1,8 @@
+name = "nuri-ilm-sync"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nuri-ilm-sync"
+database_id = "ac3bdc2d-e8a4-4576-88b2-b1fdf981e185"
