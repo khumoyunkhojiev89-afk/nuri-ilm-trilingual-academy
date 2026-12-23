@@ -9,7 +9,7 @@ A family app in Uzbek for Qur'anic Arabic, English and Russian: a child's world 
 - `npm run test:app`: clicks through the built app (run `npm run build` first; needs `npx playwright install chromium` once). GitHub runs both before every publish.
 
 ## The path to C1
-`src/data/path/en.ts` and `ru.ts` hold one serial story each: 40 episodes from A0 to C1, in plain text (the format is in `parse.ts`). `enPhrases.ts` and `ruPhrases.ts` hold ready phrases for B1 to C1. The Qur'an words and the reader in `src/data/quran` are built by `tools/quran/build.py` from open data; the Uzbek word meanings are in `tools/quran/gloss.txt`.
+`src/data/path/en.ts` and `ru.ts` hold one serial story each: 40 episodes from A0 to C1, in plain text (the format is in `parse.ts`). `enPhrases.ts` and `ruPhrases.ts` hold ready phrases for B1 to C1. The Qur'an words and the reader in `src/data/quran` are built by `tools/quran/build.py` from open data; the Uzbek word meanings are in `tools/quran/gloss.txt`. The 75 lessons of the Qur'an path are in `src/data/quran/units.ts`; surahs outside the path are fetched from `public/quran`.
 
 ## Voices
 English and Russian are made with [Supertonic 3](https://github.com/supertone-inc/supertonic) through [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), both free. Each clip is listened to by a speech recognizer and remade if it was not understood.

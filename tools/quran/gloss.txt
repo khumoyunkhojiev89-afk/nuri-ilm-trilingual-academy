@@ -195,4 +195,284 @@
 1940: asr, zamon|orqadan ayblovchi|yuziga ayblovchi, masxarachi|qayta-qayta sanadi|yoqilgan|uzun cho'zilgan|fil|bekorga ketkazish|to'da-to'da|yeb tashlangan
 1950: Quraysh|safar|qish|yoz|ro'zg'or buyumi; kichik yordam|Kavsar, mo'l yaxshilik|qurbonlik so'y|yomon ko'ruvchi|nasli, yaxshiligi kesilgan|tashuvchi ayol
 1960: bo'yin|pishiq o'rilgan arqon, xurmo tolasi|Somad, hamma muhtoj, O'zi behojat|teng, tenglashuvchi|tong|qorong'i tun|(zulmat) qopladi|dam soluvchi ayollar (sehrgar)|hasadchi|vasvasa qiluvchi
-1970: chekinib yashirinuvchi (shayton)
+1970: chekinib yashirinuvchi (shayton)|ovoz|avrat (iffat a'zosi)|aqlsiz, nodon|gangib, adashib yurdi|to'rt|haqni botildan ajratuvchi|ikki (o'n ikkida)|xorlik|yil
+1980: e'tikofda o'tiruvchi; muqim turuvchi|majbur qildi, noiloj qoldirdi|hozir bo'ldi, keldi|ixtilof, dushmanlik|qibla|hujjat, dalil|ixtilof; almashinish|qurbonlik (Haramga atalgan)|(to'p bo'lib) qaytdi; to'kdi|isloh, tuzatish
+1990: er; Ba'l (but nomi)|to'lov berib qutuldi|yukladi, taklif qildi|voris, merosxo'r|yarim|savdo, sotish|sudxo'rlik, foiz|Zakariyo alayhissalom|davom etdi, turdi|tavba
+2000: xursand bo'ldi, xushxabar oldi|ulush, nasiba|kitoblar, sahifalar|bajarilgan, amalga oshadigan|o'tiruvchi|hijrat qiluvchi|yomg'ir|qarshi chiqdi|avrat; jasad|ko'r bo'ldi
+2010: (gunoh) yukini ko'tardi|qanot|ko'rsatdi, yo'l-yo'riq berdi|parda, to'siq|olti|haydab yuborildi|qolib ketuvchi (halok bo'luvchilar bilan)|yog'dirdi|yoqtirmovchi|homila; yuk
+2020: oqshom payti|kamaytirdi|torlik qildi, siqildi|umr|o'zgartirish|uzoqlik; yo'qolsin!|shubhaga soluvchi|(Allohga) qaytuvchi|yo'l ko'rsatuvchi|sanadi, hisobladi
+2030: mutakabbir, kibrli|ertalab|soqov|tenglar, sheriklar|bir-biriga o'xshash|(ahdni) buzdi|sinov, balo|"manna" (osmondan tushgan taom); minnat|(g'azab bilan) qaytdi|shanba
+2040: o'qish-yozishni bilmaydigan, ummiy|orzu, xomxayol|chiqarish|orzu qildi, tiladi|nasiba, ulush|kechirdi, ayblamadi|sajda qiluvchilar; sajda|halol|duo, chaqiriq|haddan oshuvchi
+2050: topdi, tutdi|soyabon, soya|salom berdi; topshirdi|farz qilingan; mahr|qarz berdi|qarz|kenglik, boylik|sokinlik, xotirjamlik|sig'dirdi, qamradi|keksalik
+2060: va'da vaqti, va'da joyi|kumush|joylashtirdi|g'am|xursand, shod|nurli, yorituvchi|ikki urg'ochi; ikki ayol|uchdan bir|ochiq-oydin|bo'hton
+2070: qattiq yomon ko'rish, g'azab|foydalandi, bahra oldi|salom, salomlashish|g'azablandi|o'tkinchi narsa, dunyo matohi|olish, tutish|adovat, dushmanlik|qarama-qarshi; ortidan|yetkazdi|yetuvchi
+2080: intiqom oldi|rizq beruvchi|isrof qildi, haddan oshdi|kutuvchi|muhlat berilgan|orqaga surildi, kechikdi|yolg'iz O'zi|ahdni buzdi|yomon, nopok|voqe' bo'luvchi, tushuvchi
+2090: adashgan, yo'ldan ozgan|qo'rquv|yordamlashdi; "onamdeksan" dedi|bay'at qildi|og'di, burildi|to'lqin|abadiylik|mahkamladi, kuchaytirdi|vahiy|tunda yo'lga chiqdi, sayr qildirdi
+2100: qaytarish, qaytish joyi|ogohlantirish, tahdid|kibr qiluvchi|jazoladi|baland bo'ldi, ustun keldi|ko'p tavba qilib qaytuvchi|yordamchi, qo'llovchi|tushdi, nozil bo'ldi|ro'baro' qildi, berdi|Homon
+2110: eslovchi, ibrat oluvchi|isloh qiluvchi|chaqmoq|ruku' qildi|ajratdi, yordi|buzg'unchilik qildi|so'ydi|qarovchi, kutuvchi|xolis, faqat (birovga xos)|omonlik, tinchlik
+2120: Ya'qub avlodlari, qabilalar|aylanish, borib-kelish|tomon, taraf|yoydi, tarqatdi|voz kechdi, oqlandi|uzildi, bo'linib ketdi|qadam|cho'chqa|rozilik|hammasi, butunlay
+2130: mushrika ayol|poklandi|kuch yetadigan narsa, toqat|nikoh|yedi, tatib ko'rdi|bir hovuch; yuqori xona|chiqdi, ko'rindi|shafoat qildi|eshak|don, bir dona urug'
+2140: o'tib ketdi|o'ta kofir|qarz|kamaytirdi, haqqini yedi|ado etdi, topshirdi|kasb qildi, orttirdi|yukladi|otlar|Allohim!|(Allohim so'zining oxiri)
+2150: Yahyo alayhissalom|beshik|havoriy (Iso a.s. yordamchisi)|payg'ambarlik|o'qidi, o'rgandi|majburan, yoqtirmay|mahkam ushladi|(qalblarni) birlashtirdi|nafrat, adovat|chet, taraf, qism
+2160: zaiflashdi, sustlashdi|xiyonat qildi (o'ljada)|to'sdi, qaytardi; topshirdi|zulm qiluvchi|qat'iy azm|kuzatib turuvchi|ko'rdi, sezdi|vasiyat qildi, buyurdi|emizdi|tashlab ket, tark et
+2170: ko'p afv etuvchi|zaif sanalgan, ezilgan|tinchlik, taslim|ozod qilish|qochib qutuladigan joy|baxillik, ziqnalik|halok bo'ldi|ov, sayd|yaqinlashtirdi; qurbonlik qildi|pushaymon bo'luvchi
+2180: bor kuch, jon-jahd|shubhalandi|butlar|aniq ishonuvchi|johillik qildi, bilmadi|o'lik|halok qiluvchi|xalifa qildi, o'rniga qo'ydi|yuk ko'taruvchi (jon)|og'ir
+2190: nasihat qildi|kibr bilan bosh tortdi|tiz cho'kib, qotib qolgan|yetkazdi|javob|o'rnini bosdi, orqasidan keldi|shoshildi|botil ish qiluvchi|shiddat bilan tutdi|ertalab paytlari
+2200: chiqish|uzr aytdi|munofiqa ayol|ogohlantirilgan|majburladi|shubha|shubhasiz (لا جرم da)|mehmon|joylashtirdi, yashatdi|ko'tarildi
+2210: chiqariluvchi|tongga kiruvchi|yomonlik qildi|malomat qilingan|so'raladigan, mas'ul|(ko'z) quvondi; joylashdi|g'aflat|yo'l, tariqa|ko'p mag'firat qiluvchi|shoir
+2220: laxta qon|shahar, yurt|shirk|o'ta yolg'onchi|xabar berdi|qabul qilib oldi|ro'baro' bo'luvchi|qaytuvchi|(azobni) ravo ko'rdi, tottirdi|va'dalashdi
+2230: bulut|o'xshash bo'ldi|kalom, so'z|o'zgartirib, buzib talqin qildi|iqror bo'ldi|asir|harom qilingan|ortidan yubordi, davom ettirdi|poklik; "Ruhul-qudus" (Jabroil)|keltiring!
+2240: tavof qiluvchi; guruh|ibodat (haj) joyi, usuli|shubha qiluvchi|(Allohning) belgilari|(so'yishda) nomi aytildi|taraf; qarshi turish kuchi|qashshoqlik, qiyinchilik|qasos|ulug'ladi, takbir aytdi|gunoh, fisq
+2250: qasd qildi, azm etdi|pokroq|saqlab, davomli bajardi|o'zaro urushdi|adashish|bekorga ketkazdi|nazr qildi, atadi|oshkora|urush|to'g'riroq
+2260: intiqom|suratladi, shakl berdi|odat, doimiy hol|mehrob, ibodatxona|ixtiyoriy, bo'ysunib|taqvodor|o'rin, o'tiradigan joy|sustkashlik qildi, ruhi tushdi|zaif, xor (ko'plik)|Muhammad sollallohu alayhi vasallam
+2270: johiliyat|shu yerda|to'sdi, daf qildi|qo'rqitdi|yoqimli, osh bo'lsin|hisob qiluvchi|bilmaslik, nodonlik|olovga kirgizdi|junub (g'usl vojib bo'lgan)|maqtanchoq
+2280: tegdi, ushladi|so'zlar|omonat|tunda reja qildi|tadabbur qildi, chuqur o'yladi|ulush|salom berdi|o'ljalar|jihod qiluvchi|keng
+2290: qurollar|o'zgartirdi|yaqin do'st|Ayyub alayhissalom|Yunus alayhissalom|yo'l|qayg'urdi|yashirildi, ko'mildi|o'ldirildi|xochga mixlandi
+2300: ko'p quloq soluvchi|yahudiy olimlari|kafforat, gunoh yuvish|yomon oqibat|hammasini biluvchi|g'ayblar, yashirin narsalar|umidsiz, noumid|oxiri, ildizi|yuz o'girdi|qattiq g'am
+2310: xorlik|xurmo to'pguli|zeb-ziynat, oltin|qildi, orttirdi|to'liq bo'ldi, tugal bo'ldi|taxmin qildi, yolg'on gapirdi|sakkiz|duo, chaqiriq|oldinga o'tdi, tezlatdi|ha
+2320: umid, tama'|qasr|yo'ndi, o'yib yasadi|zilzila, larza|jasad|tanladi|azoblovchi|panoh so'ra|ko'rib turuvchi|haqni yuzaga chiqardi
+2330: uyqu, tush|ojiz qoldirdi, qochib qutuldi|zaiflik|obod qildi; yashadi|yutuqqa erishuvchi|afzal ko'rdi|jihod|orqada qoldirilgan|yomon|ishlarni boshqardi, tadbir qildi
+2340: o'rilgan (ekin)|kecha|shifo|eng tuban|g'arq qilinuvchi|qaysar, o'jar|kampir|baland; ustini (ostiga)|kutib tur, kuzat|zolim (qishloq ahli)
+2350: baxtsiz|baxtsiz bo'ldi|taqinchoq, bezak|qoldi, turdi|o'ta sabrli|sehrlangan|uchqun, uchar yulduz|umidsizlandi|daraxtzor; "Ayka" ahli|shift, tom
+2360: xor bo'lib bo'ysunuvchi|uzr so'radi, rozilik tiladi|balandlik, kibr|bo'laklar|chaqiruvchi|qayta tirilish|go'dak|qimirladi, jonlandi|ko'pchidi, o'sdi|yolg'on, soxta
+2370: farzand ko'rmaydigan; xayrsiz (kun)|(ko'zni) quyi soldi, (ovozni) pasaytirdi|avrat, yopilishi lozim narsa|barakali|bozor|azoblangan|qasr, baland bino|boldir|yuboruvchi|Qorun
+2380: xor, arzimas|(amalni) bekor qildi|yaqinlik, daraja|sovliq|bahslashdi, shubhalandi|Saqar (do'zax nomi)|o'zaro shivirlashdi|yoritdi|tortib oldi, yulqib ketdi|mo'l-ko'l, farovon
+2390: qo'rqdi|so'ydi|yaratuvchi|ochiq-oydin, oshkora|bedana ("salvo")|o'n (o'n ikkida)|almashtirdi|sobiiylar|maymunlar|sigirlar
+2400: sog'lom, nuqsonsiz|chiqaruvchi|(qalb) qotdi|yorildi|g'alaba so'radi|Jabroil alayhissalom|almashtirib oldi|qo'rquvchi|poydevorlar; yoshi o'tgan ayollar|musulmon, bo'ysunuvchi
+2410: ergashuvchi|chiquvchi|haddan oshuvchi, istovchi|fidya, to'lov|chaqiruvchi, duo qiluvchi|(qurbonlik) yetadigan joy|kechikdi|yoqimsiz, og'ir|qimor|nikohlab berdi
+2420: hayz|qaytdi|haddan oshdi|qo'yib yubordi|ona|farzand; "mavludun lah" — ota|zarar yetkazdi|sutdan ajratish|yashirdi, ichida saqladi|qoldiq
+2430: Jolut|buzildi, fasod bo'ldi|Qayyum (hammasini tutib turuvchi)|saqlash, asrash|mahkam ushladi|kiydirdi|bo'lak, qism|riyo, xo'jako'rsin|jala, kuchli yomg'ir|ko'zladi, qasd qildi
+2440: oluvchi|nafaqa, sarf|yurish; urish|aytib yozdirdi|malollandi, zerikdi|kichik|gunohkor|og'ir yuk; ahd|ko'p beruvchi (Vahhob)|jamlovchi
+2450: shahvat, xohish|katta boylik, qintor|belgi qo'yilgan, tamg'ali|sahar payti|Imron|tug'mas ayol|kafil bo'ldi, qaramog'iga oldi|sezdi|(tilini) burdi; qaradi|Robboniy (olim va obid)
+2460: soatlar, vaqtlar|qiynalishni istadi|ertalab yo'lga chiqdi|xor qilindi|yara, jarohat|mukofot berdi|qo'ldan ketdi, o'tib ketdi|yotoqlar, yotar joylar|tarqalib ketdi|qurbonlik, yaqinlik
+2470: tatib ko'ruvchi|yutdi, najot topdi|adolat qildi|yoqdi, ko'ngli to'ldi|ikki-ikkitadan|iffatli bo'ldi, o'zini tiydi|taqsimlash|oltidan bir|amma|xola
+2480: boylik, imkoniyat|og'di, qiyshaydi|kirish joyi|merosxo'rlar, yaqinlar|rahbar, qo'llab turuvchi|itoatli ayol|hakam, hukm qiluvchi|qo'shni; himoyachi|kibrli, o'ziga bino qo'ygan|mast (ko'plik)
+2490: mash tortdi, artdi|o'z joylari|xurmo danagi ipi, zarracha|taslim bo'lish, bo'ysunish|ehtiyotkorlik|itoat|og'ridi, qiynaldi|yashirindi|(gunohni) yelkasiga oldi|ziyon, zarar
+2500: Zabur|or qildi, kibr bilan bosh tortdi|chorva|(gunohga) olib bordi|(butlar uchun) tikilgan toshlar|fisq, itoatsizlik|qo'llab-quvvatladi, ulug'ladi|qattiq (qalb)|harom mol, pora|adolatli
+2510: falokat, aylanma balo|o'chirdi|asradi, himoya qildi|rohiblar|ketma-ket yog'uvchi (yomg'ir)|ketkazuvchi, aritadigan|g'olib, qahr egasi|uzoqlashdi, yuz o'girdi|to'xtatildi, turg'izildi|yolvordi, tazarru' qildi
+2520: quvdi, haydadi|kalitlar; xazinalar|tushdi, to'kildi|yolvorish, tazarru'|(yulduz) botdi|Ilyos alayhissalom|ato etdi, berdi|orom, sokinlik|yaqin, egilib turgan|yashirin, ichki
+2530: ko'paytirdi; ko'p yo'ldan urdi|halok qildi|qo'ylar|yetuk, yakuniy|o'lim|tunda (hujum)|quvilgan, haydalgan|(biror ishga) kirishdi|birin-ketin yetib bordi|kirdi
+2540: taraf, tomon|bo'ysundirilgan|xushxabar|baraka|kechiktirdi, qo'yib turdi|shaharlar|to'plovchi, yig'uvchi|tashlovchi|sehrladi|yutib yubordi
+2550: qaytuvchi|uzr|haqdan og'di|mustahkam|yo'l ko'rsatuvchi|vaqt|(qalb) titradi, qo'rqdi|qopladi, o'radi|orasiga to'siq bo'ldi|tortib oldi, o'g'irlab ketdi
+2560: rioya qildi, hurmat qildi|rozi qildi|ulug'roq|qarindosh-urug'|(boylik) to'pladi|oliy, eng yuqori|kutuvchi|(jon) chiqdi; yo'qoldi|panoh joyi|aybladi, ta'na qildi
+2570: rag'bat qiluvchi, umidvor|ag'darilgan qishloqlar (Lut qavmi)|nifoq, munofiqlik|issiq, jazirama|qayg'u, xafalik|jarima, zarar|asos soldi, qurdi|(oyoq) bosdi|g'azabini keltirdi|ziyo, yorug'lik
+2580: asrovchi, himoyachi|qaytaruvchi|umidsiz|tark etuvchi|majburladi, lozim qildi|gapirdi, murojaat qildi|ichida (qo'rquv) his qildi|kuch, sabr (bag'ri siqildi)|aqlli, to'g'ri yo'ldagi|urug', qavm
+2590: oh tortish, bo'kirish|farovonlikka berildi|miqdor, o'lchov|ko'pik|saqlovchi|inkor qildi|o'chirdi|asl, ildiz|shoshib yuruvchi|ketdi, yo'q bo'ldi
+2600: kishanlangan|ko'ylaklar; sovutlar|qora balchiq|shakl berilgan; hidlangan|(qanotini) tushir, kamtar bo'l|chayqaldi, tebrandi|yolvorib faryod qildi|yengil topdi; yo'ldan urdi|berish|ajam, arab bo'lmagan
+2610: yorug', ko'rsatuvchi|tez o'tuvchi (dunyo)|qoralangan|"uf"|xorlik; kamtarlik|o'zgartirish|yozib qo'yilgan|qo'zg'atdi, bezovta qildi|ziyon|noshukurlik, inkor
+2620: tushirib yubordi|oson|xurmo tanasi|o'ng taraf|sabr qildi, bardoshli bo'ldi|yolg'iz, yakka|Somiriy|uzoq bo'ldi, cho'zildi|ko'rdi, payqadi|yoqib yubordi
+2630: sochib, kukun qilib yuborildi|yo'ldan ozdi|tirikchilik|qochdi; (yer) tepdi|o'ynovchi|rozi bo'ldi, tanladi|keng yo'l, dara|bir parcha go'sht|bahslashuvchi, da'vogar|ipak
+2640: butlar|(oyatlarni) ojiz qoldirmoqchi bo'luvchi|orzu qildi; tilovat qildi|mevalar|g'aflat, jaholat; (o'lim) talvasasi|nasab, qarindoshlik|zino qiluvchi ayol|zinokor|yoqa, ko'krak|chuchuk, shirin (suv)
+2650: turar joy, maqom|quvonch (ko'z quvonchi)|suv ulushi|saf-saf qilib boshqarildi|barqaror, o'rnashgan|shisha (idishlar)|dahshatga tushdi|yoyildi, tarqaldi|sarg'aygan|aldovchi
+2660: yomg'ir|intiqom oluvchi|namuna, o'rnak|o'lja qilib berdi, qaytardi|o'lim (bir marta)|sekin burilib bordi|o'yladi, hisobladi|zanjir|sovuq bo'ron|duch keldi, ro'baro' bo'ldi
+2670: Haqqa: muqarrar haq (qiyomat)|parda|aldashga urindi|aldadi|masxara qiluvchi|momaqaldiroq|barmoqlar|qo'rqish, ehtiyot|bino; tom|(qon) to'kdi
+2680: soya qildi|"gunohimizni kechir" (hitta)|suv so'radi|tosh|miskinlik, faqirlik|bir-biriga yordam berdi|g'ilofli, yopiq|o'rgandi|zarar yetkazuvchi|savob, mukofot
+2690: "ro'ina": bizga e'tibor ber|xosladi, ajratib berdi|(oyat hukmini) bekor qildi|yo'qdan bor qiluvchi|bo'yoq; din (Allohning bo'yog'i)|kamchilik, kamayish|aylandi, tavof qildi|ixtiyoriy yaxshilik qildi|yo'naltirish, aylantirish|nido, chaqiriq
+2700: ozod kishi, hur|ergashish|ro'za tutdi|to'ldirdi, tugal qildi|er-xotinlik yaqinligi; behayo gap|xiyonat qildi|(xotini bilan) qovushdi|ip|hurmat qilinishi lozim narsalar|umra
+2710: to'sib qo'yildi|muyassar bo'ldi, oson bo'ldi|qurbonlik; ibodat|o'n|to'liq, komil|ma'lum|janjal, tortishuv|nasl, zurriyot|toydi, qoqildi|to'sish, qaytarish
+2720: ortiqchasi; afv|cho'ri|yaxshilik qildi|taloq|taloq qilingan ayol|qaytarish|zarar yetkazish|to'sqinlik qildi|o'zaro rozi bo'ldi|emizish
+2730: kiyim-kechak|o'zaro rozilik|boy, imkoni keng|Tolut|kenglik, ortiqlik|jism, gavda|sandiq, tobut|sinovchi|toqat, kuch|yengdi, mag'lub qildi
+2740: qaytarish, to'sish|Kursi|majburlash|halqa, tutqich|eng mustahkam|lol qoldi, dovdiradi|mustahkamlash|tepalik, baland joy|nazr|tegish; jinnilik
+2750: barakasini ketkazdi, kamaytirdi|ko'paytirdi|qiyinchilik, tanglik|guvoh qilib oldi|adolatliroq|hozir, naqd|omonat|xato qildi|aniq hukmli|(ilmda) mustahkam
+2760: og'dirdi|ko'rish; fikr|ogohlantirdi, ehtiyot qildi|erta tong|itoat bilan ibodat qildi|obro'li|yetuk yoshli kishi|shakl, ko'rinish|sog'aytirdi, poklatdi|tug'ma ko'r
+2770: moxov, pes|hiyla qiluvchi, tadbir qiluvchi|chet, yoqa|qoraydi|buzg'unchilik, ziyon|tishladi|tushirilgan|kenglik, farovonlik|(g'azabini) yutuvchi|ustun, g'olib
+2780: poklab ajratdi|zaiflashdi|bo'yin egdi, taslim bo'ldi|isrof, haddan oshish|omonlik, xotirjamlik|mudroq|yumshoq muomala qildi|munofiqlik qildi|yetib oldi, qo'shildi|ajratdi
+2790: meros|sinadi, ne'mat berdi|najot topadigan joy|uch-uchtadan|to'rt-to'rttadan|ko'p bo'ldi|belgilab qo'yilgan, farz|to'g'ri (so'z)|to'rtdan bir|kalola: ota-onasiz va farzandsiz o'lgan kishi
+2800: iffatini saqlovchi|zinokor|yosh qiz; cho'ri|yashirin o'ynashlar|og'ish|saqlovchi ayol|bosh ko'tarish, itoatsizlik|baxillik|hojatxona, pastqam joy|xurmo danagi chuqurchasi, zarracha
+2810: quyuq, soyali|kelishtirish, yarashtirish|itoat qilindi|hakam qildi|undadi, qiziqtirdi|rostgo'yroq|ortga qaytardi, ag'dardi|(ko'krak) siqildi|ustidan hokim qildi|xato, bilmay qilingan
+2820: xunbaho|ketma-ket (ikki oy)|qasddan qiluvchi|(o'ziga) zulm qiluvchi|xoin|bosh tortgan, sarkash|havas uyg'otdi, umid berdi|yuz o'girish|sulh, yarashuv|ustun keldi, egallab oldi
+2830: dangasa, yalqov (ko'plik)|xolis qildi|(ahdni) buzish|(dinda) haddan oshdi|(qurbonlikka taqilgan) bo'yinbog'lar|adovat, yomon ko'rish|yordamlashdi|fol o'qlari|qattiq ochlik|xiyonat
+2840: qo'zg'atdi, soldi|kiruvchi|qarg'a|urush qildi|yaqinlik vositasi|burun|tish|nazorat qiluvchi, hammasini kuzatuvchi|bog'langan (qo'l)|kar bo'ldi
+2850: g'azab qildi|(yosh) oqdi|ko'z yoshi|o'rtacha|Ka'ba|ko'plik|ushlab turdi|haqli bo'ldi; loyiq bo'ldi|dasturxon|qog'oz
+2860: narvon|eng tez|hisob qiluvchi|yashirincha|halokatga topshirildi|(yuzini) qaratdi|Alyasa' alayhissalom|topshirildi, vakil qilindi|behuda gapga sho'ng'ish|yakka-yakka
+2870: yoruvchi, undiruvchi|omonat joy|meva berdi|so'kdi, haqorat qildi|dushmanlik bilan, haddan oshib|moyil bo'ldi, og'di|tor|muddat belgiladi|da'vo, gumon|uydirma to'qish
+2880: so'rilarga ko'tarilgan (bog')|o'z ichiga oldi|suyak|keltiring, keling!|kambag'allik|yashirin bo'ldi|hayot, yashash|tirikchilik vositalari|kibr qildi|chap taraflar
+2890: yopishtirib, bekitdi|barglar|qabila, to'da|A'rof: baland joylar|ko'r (qalbi ko'r)|aqlsizlik|shahvat, xohish|uxlovchi|katta ilon, ajdarho|to'fon
+2900: chigirtka|qurdi, ko'tardi|bo'kirish (buzoq ovozi)|g'azablangan|afsus-nadomatli|uydirma to'quvchi|mag'firat qiluvchi|e'lon qildi|chiqib ketdi, sug'urildi|(it) tilini osiltirib harsilladi
+2910: asta-sekin (azobga) yaqinlashtirdi|yaxshi xabardor; mehribon|yengil|yaxshi ish, ma'ruf|vasvasa|jim turib quloq soldi|o'ljalar|barmoq uchlari|hibs qildi; sobit qildi|o'lja oldi
+2920: vodiy cheti|bir-birini ko'rdi|ortiga chekindi|xiyonat|moyil bo'ldi|tinchlik, sulh|sabr qiluvchi (guruh)|qattiq zarba berdi, mustahkam o'rnashdi|yordam so'radi|aloqani uzish; oqlov
+2930: qarindoshlik|ahd, burch|shifo berdi|keng bo'ldi|ortiqcha, ziyoda|ikkinchi|uzoq bo'ldi|qamrab oluvchi|qarshi chiqdi, dushmanlik qildi|qattiqqo'l bo'l
+2940: orqada qoluvchi ayollar|ahdiga vafoliroq|ko'p oh chekuvchi, duogo'y|kuchli shamol|bo'laklar|oldindan qilib qo'ydi|bir-birini tanidi|pushaymonlik|yashirin qoldi|kichikroq
+2950: ulug'lik, kibriyo|mustahkam qilindi|burkandi|xokisor bo'lib taslim bo'ldi|quvuvchi, haydovchi|tandir|(suv) shimildi, qurildi|ijobat qiluvchi|ajablanarli|shoshib yugurdi
+2960: ustun; tayanch|bir qism (tun)|o'girilib qaradi|kayl (hajm o'lchovi)|qarshi bordi, zid ish qildi|oldinga o'tdi, boshlab bordi|suvloq; suvsoq guruh|suyandi, moyil bo'ldi|zikr qiluvchi|bir ildizdan chiqqan (xurmolar)
+2970: vodiylar|sel|solih bo'ldi|tavba, qaytish|doimiy|ergashuvchilar|foyda beruvchi, daf qiluvchi|yordamga yetuvchi|sobit, mustahkam|o'ta zolim
+2980: kishanlar|qutqaruvchi|mastlik, talvasa|quyosh chiqqanda bo'luvchi|chiroyli kechirish|takrorlanuvchi (oyatlar)|yangi, yumshoq|(suvni) yorib yuruvchi kemalar|doimiy, uzluksiz|qoraygan
+2990: yashirindi|sut|sof, toza|tomoqdan oson o'tuvchi|ko'z ochib-yumish|uy jihozlari|aldov, makr|xotirjam, orom topgan|tanglik, siqilish|vayron qildi
+3000: vayron qilish|ochiq, yoyilgan|yo'q qilish|taqdirlangan, qabul qilingan|afzal qilish, ustunlik|tarbiya qildi|yordam berilgan|tarozi|kibr, haddan oshgan quvonch|tanlab berdi
+3010: tasbeh aytish|chirigan, maydalangan|hurmatli qildi, aziz qildi|surdi, haydab yurgizdi|safar, marta|qo'shimcha, nafl|to'plandi|yordi, oqizdi|buloq|yorib oqizish
+3020: yashirin, sekin|adash, tengdosh|haddan oshish; juda keksalik|yosh bola|itoatsiz|chetga chiqdi, uzoqlashdi|buzuq, fohisha|hal bo'lgan, hukm qilingan|xurmo daraxti|Idris alayhissalom
+3030: tiz cho'kkan holda|cho'zish, uzaytirish|zaifroq|sanoq, hisob|cho'g', olov bo'lagi|qo'sh, yaqinlashtir|vazir, yordamchi|boqdi, rioya qildi|aql|hassalar
+3040: bir hovuch|sochib yuborish|sekin shivirlashdi|pasaydi, itoat qildi|lozim, muqarrar|chiqish (quyosh)|botish (quyosh)|yangi (kelgan)|xantal urug'i|haykallar, butlar
+3050: ado etish (namozni)|kuchli shamol|yetib keldi, kirdi|dahshat, qo'rquv|e'lon qildi, bildirdi|shakli tugal|ko'rkam, chiroyli|qadimiy (Ka'ba)|ulug'ladi, hurmat qildi|pashsha
+3060: rioya qiluvchi, cho'pon|sof mag'iz, asl|yiroq, juda yiroq!|kibrli, baland|masxara|darra ur|darra (bir urish)|rahm, achinish|beshinchi|katta qismi, asosi
+3070: shisha|yomg'ir|cho'loq, oqsoq|amaki|tog'a|do'st|halok bo'luvchi (qavm)|man qilingan, to'silgan|sochilgan, to'zg'igan|qiyin, og'ir
+3080: tartil bilan o'qidi, bo'lib-bo'lib tushirdi|tartil, dona-dona o'qish|Rass (quduq)|pok va poklovchi|chuchuk, shirin|tuzli, sho'r|shukr|zino qildi|abadiy qoldi|eshitib turuvchi
+3090: ta'qib qilinadigan|sog'lom, sof|shafoat qiluvchi|qoluvchi, boqiy|xulq, odat|sehrlangan|o'ta yolg'onchi, bo'htonchi|xabar|isindi|ortiga qayrildi
+3100: aniq ishondi, yaqin bildi|chumolilar|ilhom ber, muvaffaq qil|Saba'|hadya|kutib qarovchi|to'qqiz|to'siq|alanglab kuzatdi|maslahatlashdi
+3110: ishga yolladi|qiz (farzand)|uydirilgan|ixtiyor, tanlash|abadiy, doimiy|"voy!", ajabo|ellik|o'rgimchak|bog', gulzor|shodlantirildi
+3120: tiriltiruvchi|Luqmon|zaiflik|zohiriy, ko'rinadigan|o'rtacha yo'l tutuvchi|tomoqlar, hiqildoqlar|qo'yib yuborish|ehtiyoj, hojat|yaqinlashtirdi, tushirdi|qo'rqdi, xavotir oldi
+3130: parcha-parcha qilindi|parchalash|yurish, safar|safarlar; kitoblar|kasod bo'ldi, zoye ketdi|charchoq|kibr|tatib ko'ruvchilar|sherik bo'luvchi|lazzat
+3140: kasal, betob|malomatga loyiq|tasbeh aytuvchi|yalang yer|kuch-quvvat|"xush kelibsiz", kenglik|qurib, sarg'aydi|eng yomoni|ketkazuvchi, aritadigan|kalitlar
+3150: hushidan ketdi, o'ldi|to'da-to'da, guruhlar|yaqin (qiyomat)|to'g'ri yo'l|sudraldi|tutun|ko'rlik|gapirtirdi|ro'para qilib qo'ydi|(din) belgiladi, shariat qildi
+3160: taqsimladi|narvonlar, zinalar|qattiq tutish|ne'mat, farovonlik|Tubba' (Yaman podshohi)|zamon, dahr|bulut; o'tkinchi|charchadi, ojiz bo'ldi|tanitdi|yashirish, sir tutish
+3170: kek, gina-adovat|oldin o'tdi|johillik hamiyyati, kibr|sinadi|tayyor, hozir|yaxshilikni ko'p to'suvchi|ziyoda, qo'shimcha|tez, shoshib|to'plash (mahshar)|ulush, nasiba
+3180: qaytaruvchi, daf qiluvchi|kohin, folbin|o'zidan to'qib chiqardi|yuk ostida qolgan|sidr daraxti|davomli, doimiy|(xurmo) tanalari|jinnilik; olov|kibrli, manman|bir-biriga tegdi
+3190: qarshi chiqdi|itoatsizlik|keng qildi, joy berdi|turib keting, ko'tariling|qalqon, parda|eng xor|Quddus (mutlaq pok)|yon berdi, murosa qildi|(terishga yaqin) mevalar|zulm; gunoh, xorlik
+3200: poyloqchi, kuzatuvchi|zolim, haqdan og'uvchi|uzun, uzoq|oson bo'ldi|foyda keltirdi|(olov) yoqdi|kuchli yomg'ir|qorong'i bo'ldi|chivin|pok deb ulug'ladi
+3210: toydirdi|qilib olish, tutish|otilib chiqdi|ko'kat, sabzavot|bodring|sarimsoq; bug'doy|yasmiq|piyoz|qari (sigir)|o'rta yoshli
+3220: sariq|tiniq, yorqin (sariq)|quvontirdi|dog', xol|tortishdi, bir-biriga to'nkadi|qattiqlik|yorilib oqdi|to'lov berib ozod qildi|(qalbiga) singdirildi|eng o'ch, eng haris
+3230: uzoqlashtiruvchi|Mikoil alayhissalom|Bobil|Horut|Morut|hasad|vayron bo'lish|tilovat, o'qish|qayta-qayta keladigan joy|namoz o'qiladigan joy
+3240: (o'zini) nodon qildi|o'rta, adolatli|yo'nalish, qibla|yuzlanuvchi|Safo (tepalik)|Marva (tepalik)|haj qildi|umra qildi|la'nat aytuvchi|bo'ysundirilgan
+3250: (cho'pon) qichqirdi|vafo qiluvchi|o'ldirilganlar|ado etish, to'lash|yengillatish|vasiyat qiluvchi|og'ish, haqsizlik|kuchi yetdi (qiynalib)|Ramazon|to'g'ri yo'l topdi
+3260: qora|hokimlar|yangi oylar, hilollar|halokat|(soch) oldirdi|yashovchi, hozir bo'luvchi|ozuqa g'amladi|yo'l ozuqasi|Arafot|Mash'ar (Muzdalifadagi joy)
+3270: shoshildi|ashaddiy (xusumatchi)|islom, tinchlik|aralashib yashadi|qiyinchilikka soldi|(hayzdan) poklandi|poklanuvchi|to'siq, bahona|(xotiniga yaqinlashmaslikka) qasam ichdi|kutish
+3280: hayz yoki poklik davrlari|ushlab qolish|qo'yib yuborish|bir-biriga qaytdi|emizdi|to'liq ikki (yil)|maslahatlashish|(enaga) emiztirdi|ishora bilan bildirdi|(ayolga) sovchilik
+3290: kambag'al, imkoni tor|o'rta (namoz)|ulovda (minib)|hovuchlab oldi|oz|yaqin do'stlik|mudroq|og'irlik qildi, charchatdi|uzilish|(yillar o'tib) aynidi, buzildi
+3300: ko'tarib joyiga qo'ydi, tiriltirdi|(o'zingga) yaqinlashtir, o'rgat|silliq tosh|yalang'och, toshday|shabnam, mayda yomg'ir|quyun, olovli bo'ron|kuyib ketdi|ko'z yumib oldi|kambag'allik|iffat, tiyilish
+3310: xiralik bilan so'rash|(shayton) urib, telba qildi|muhlat berish|qo'li bo'shashi, yengillik|qarz muomalasi qildi|aylantirdi, qo'ldan-qo'lga o'tkazdi|oldi-sotdi qildi|garov|qo'lga olingan (garov)|omonat topshirildi
+3320: mag'firat|og'ish|kofir (guruh)|to'plab qo'yilgan (boylik)|infoq qiluvchi|istig'for aytuvchi|aziz qildi|xor qildi|ehtiyot bo'lish, saqlanish|(Allohga) atalgan, ozod
+3330: panoh so'radi|qabul qilish|kafil qildi, topshirdi|o'zini tiygan, iffatli|imo-ishora|g'amlab, saqlab qo'ydi|vafot ettiruvchi, oluvchi|ko'taruvchi|poklovchi|la'natlashib duo qildi
+3340: dinor|to'la|Bakka (Makka)|haj|chuqurlik|qattiq sovuq|(ziyon yetkazishda) tinmadi|barmoq uchlari|Badr|shu zahoti, darhol
+3350: belgili|noumid, quruq qolgan|bir necha barobar|afv etuvchi|(kunlarni) aylantirib turdi|muddati belgilangan|Robbga bog'langan (olimlar, taqvodorlar)|qirdi, yo'q qildi|(qochib) uzoqlashdi|g'amga soldi
+3360: toydirdi|g'oziylar, jangchilar|qo'pol|maslahat qil|yordamsiz qoldirdi|g'azab|xabardor qildi|bo'yniga osildi|uzoqlashtirildi|maqtaldi
+3370: nido qiluvchi, chaqiruvchi|sabrda ustun bo'ling|chegarada tayyor turing|gunoh|adolatsizlik qildi|mahr|ko'ngildan chiqarib berish|xushta'm, foydali|shoshilib|oz bo'ldi
+3380: zaif (ko'plik)|vasiyat qildi|sakkizdan bir|zarar yetkazuvchi|birga yashadi|almashtirish|qovushdi, yaqin bo'ldi|o'gay qizlar|tarbiya, qaramoq|(o'g'illarning) xotinlari
+3390: zinokor ayol|mashaqqat; gunoh xavfi|(ahd) bog'ladi|muvofiqlashtirdi, kelishtirdi|(yer bilan) tekislandi|(yo'ldan) o'tib ketuvchi|g'usl qildi|eshittirilgan|(tilni) burish|ta'na qilish
+3400: Jibt (but, sehr)|pishdi, kuydi|hukm so'rab bordi|yuz o'girish|ta'sirli, yetuk|(nizo) chiqdi|hamroh, do'st|bo'lak guruh|sustkashlik qildi, ortga tortdi|mustahkam, baland qurilgan
+3410: yoydi, tarqatdi|(hukm) chiqarib oldi, xulosa qildi|jazolash|qodir, kuzatuvchi|zarar, nogironlik|chora, yo'l topish|panoh topadigan joy|(namozni) qisqartirdi|g'ofil bo'ldi|bir yo'la hujum
+3420: vaqti belgilangan|(quloqlarini) kesdi|muallaq (na bor, na yo'q)|aldovchi (jazosini beruvchi)|ikkilanib turgan|eng tubi|o'xshatib qo'yildi|beruvchi|so'zlash|kishi, odam
+3430: ahdlar, bitimlar|halol sanovchi|qasd qilib boruvchi|ov qildi|bo'g'ilib o'lgan|urib o'ldirilgan|(balanddan) yiqilib o'lgan|suzilib o'lgan|yirtqich|(shar'iy) so'ydi
+3440: qur'a (fol) bilan ulush so'radi|og'uvchi, moyil|ovchi hayvonlar|(ov itini) o'rgatuvchi|yuv, yuving|tirsaklar|ikki to'piq|ahdlashdi|sardor, vakil|sevimlilar
+3450: (payg'ambarlar orasidagi) tanaffus|muqaddas|harom qilingan|adashib, sarson yurdi|(nafsi) yo'l qo'yib berdi|(yerni) kavladi, qidirdi|ojiz qoldi|sabab|surgun qilindi|o'g'ri ayol
+3460: ko'p yeyuvchi|saqlash topshirildi|yaralar, jarohatlar|shariat, qonun|yo'l, dastur|malomat|malomat qiluvchi|ochiq, keng (ikki qo'l)|o'rtacha yo'l tutuvchi (guruh)|o'ta rostgo'y ayol
+3470: bir-birini qaytardi|ruhoniy (nasroniy)|(qasamni) mustahkam bog'ladi|soldi, tushirdi|tiyiluvchi, to'xtovchi|nayzalar|bahira (butga atalgan tuya)|soiba (qo'yib yuborilgan tuya)|vasila (butga atalgan qo'y)|hom (minilmaydigan erkak tuya)
+3480: zimmangizda; o'zingizni o'ylang|bilinib qoldi|(guvohlikka) haqliroq ikki kishi|bayram|nozil qiluvchi|hasrat, nadomat|yer osti yo'li|uchdi|yolvordi|aniq bo'ldi
+3490: hukm qiluvchi, ajratuvchi|bitta barg|ho'l|quruq|qildi, kasb etdi|(shayton) adashtirib ketdi|hayron, sarosima|Ozar|(tun) qorong'isi bosdi|botuvchi
+3500: chiqib kelayotgan (oy)|chiqib kelayotgan (quyosh)|ergash, namuna ol|(o'lim) talvasalari|danak|tong|yashil|ustma-ust joylashgan|xurmo shingillari|o'xshash
+3510: (meva) pishishi|qiluvchi, orttiruvchi|mufassal, batafsil|nozil qilingan|xorlik|(osmonga) qiynalib ko'tarildi|vasf, ta'rif|nodonlik|o'rim-yig'im|yuk tashuvchi (chorva)
+3520: so'yiladigan (mayda chorva)|qo'y|echki|yeyuvchi|to'kilgan, oqqan (qon)|tirnoq|yog'lar|ichaklar|to'liq, mukammal|o'qish, o'rganish
+3530: to'g'ri, mustahkam|qoralangan|qasam ichib berdi|patlar; bezak kiyim|ochildi|tuya|igna teshigi|igna|ortidan quvdi|tez
+3540: (bulut) ko'tardi|yomon bo'ldi|oz, xasis (hosil)|tekisliklar|tahdid qildi|ko'paytirdi|(haq bilan) hukm qiluvchi, ochuvchi|haqli, loyiq|qo'rqitdi, vahimaga soldi|botil bo'ldi, bekor ketdi
+3550: qanday bo'lmasin|bit, mayda hasharot|qurbaqalar|alohida-alohida, mufassal|(butga) sig'inib o'tirdi|vayron bo'luvchi|o'rnida turdi|hushidan ketgan|hushiga keldi|taqinchoqlar
+3560: tortdi, sudradi|(dushmanni) sevintirdi|tindi, bosildi|nusxa, yozuv|yozilgan|(buloq) otilib chiqdi|(baliqlar) suv yuzida ko'rinib|shanbani nishonladi|qattiq (azob)|mahkam ushladi
+3570: (tog'ni) ko'tardi|hidoyat topgan|qopladi|og'irlashdi|jim turuvchi|(yo'ldan urishni) to'xtatmadi|quvvat, qurol|madad beruvchi|ketma-ket keluvchi|(jangga) yurish, to'qnashuv
+3580: (hiyla uchun) chetga burilgan|(boshqa guruhga) qo'shiluvchi|zaiflashtiruvchi|guruh, qo'shin|xoslab, faqat|hushtak chalish|chapak chalish|ustma-ust to'pladi|beshdan bir|eng uzoq
+3590: ulovli karvon|bir-biri bilan va'dalashdi|oz qilib ko'rsatdi|sobit turing|kibr, manmanlik|o'zgartiruvchi|tarqatib yubor|(jangga) bog'langan (otlar)|qo'rqitdi|yigirma
+3600: qo'lga tushirib berdi|(yer yuzida) kezing|xor qiluvchi|e'lon, bildirish|muddat|poyloq joyi|(yo'lini) bo'shating, qo'ying|panoh so'radi|omon joyi|ta'na qildi
+3610: yaqin sirdosh|hojilar|obod qilish|kasod, o'tmay qolish|joylar, jang maydonlari|Hunayn|najosat, nopok|kambag'allik|din tutdi|jizya (soliq)
+3620: Uzayr|o'xshatib aytdi, taqlid qildi|qizdirildi|(tamg'a bosib) kuydirildi|peshonalar|(harom oyni) kechiktirish|(soniga) moslashtirdi|og'irlashib, yerga yopishdi|g'or|eng past
+3630: o'rtacha, oson (safar)|(masofa) mashaqqati|ikkilandi|tayyorgarlik, jihoz|qo'zg'alish, otlanish|to'xtatdi, sustlashtirdi|orada yugurdi, tezladi|ikki yaxshilik (g'alaba yo shahidlik)|g'orlar|kiradigan joy
+3640: tiyiqsiz yugurdi|(qalblari) ulfat qilinadiganlar|qarzdor|oqibatida qoldirdi|ixtiyoriy sadaqa qiluvchi|qo'ldan kelgani, mashaqqat|orqada qoluvchi|uzr aytuvchi|loyiqroq|balo-ofatlar
+3650: (Allohga) yaqinlik vositalari|yaqinlik|(nifoqda) mahkam turib oldi|aralashtirdi|(ishi) kechiktirilgan|ajratish, bo'lib yuborish|poylab turish, pistirma|poklanuvchi|jar yoqasi|qulay deb turgan
+3660: qulab tushdi|shubha|tavba qiluvchi|hamd aytuvchi|ro'zador; (yo'lda) kezuvchi|buyuruvchi|qaytaruvchi|istig'for so'rash|va'da|ortda qoldirildi
+3670: ortda qoldi|chanqoq|qadam bosiladigan joy|(dushmandan) yetgan narsa|vodiy|guruh|(dinni) chuqur o'rgandi|yaqin bo'ldi|qattiqlik|burilib ketdi
+3680: (sizga yaxshilikka) tashna, haris|tezlatishni istash|bezandi|qora chang, qorong'ilik|ajratib qo'ydi|xabar so'radi|ha, shunday|eslatish|noaniq, yashirin|burdi, qaytardi
+3690: kibrli, baland|g'arq bo'lish|badan|yaxshi joy|(ko'ksini) bukdi, berkitdi|qaytariladigan|ne'mat, farovonlik|tor bo'lib siqiluvchi|uydirilgan (suralar)|yuzaki, birinchi ko'rishda
+3700: yashirin qoldirildi, ko'rinmadi|past ko'rdi|nasihat|jinoyat, gunoh|(kemaning) yurishi|chetroq joy|yut|to'xta|Judiy (tog')|(balo) yetkazdi, tegdi
+3710: obod qildirdi|umid qilingan|ziyon qildirish|yolg'onlangan|qovurilgan|begonasiradi|qo'rquv|og'ir, qattiq (kun)|yetuvchi (balo)|orqaga tashlangan
+3720: olib bordi, kirgizdi|boriladigan (joy)|tuhfa, yordam|berilgan (tuhfa)|halokat, ziyon|sanoqli, belgilangan|baxtli|baxtli qilindi|uzilgan|to'liq beruvchi
+3730: kamaytirilgan|yonma-yon|ibratli jazolar|oliy, yuksak|yashirinuvchi|(kunduzi) yuruvchi|ketma-ket (farishtalar)|himoyachi, valiy|kuch, tadbir|og'iz
+3740: oqdi|(yuzaga) ko'tarilgan|bekorga ketuvchi (ko'pik)|baxt, yaxshilik|to'sildi|og'irroq, qiyinroq|(hukmni) qaytaruvchi|yiring|qultumladi|(oson) yutdi
+3750: kul|kuchaydi|sabrsizlik qildi|shox, butoq|sug'urib tashlandi|halokat|doimiy yuruvchi (quyosh va oy)|uzoqlashtir, saqla|(ko'z) qotib qoldi|(boshini) ko'targan
+3760: yo'q bo'lish, zavol|va'dasini buzuvchi|qatron (mum)|ba'zan, qanchadan-qancha|(ko'zlar) bog'lab qo'yildi|yashirincha o'g'irladi|o'lchovli|changlatuvchi (shamollar)|xazinabon, saqlovchi|oldin o'tganlar
+3770: keyin qolganlar|bo'lingan, taqsimlangan|qo'rquvchi|umidsizlanuvchi|kesilgan|sharmanda qildi|umr (hayoting haqqi)|farosatli kishi|bo'lib oluvchilar|bo'lak-bo'lak
+3780: oshkora ayt|issiq kiyim, isinish|go'zallik|(chorvani) kechqurun qaytardi|(chorvani) ertalab haydadi|mashaqqat|xachirlar|to'g'ri (yo'l)|qiyshiq, og'gan|(chorva) o'tlatdi
+3790: belgi, alomat|inkor qiluvchi (qalb)|asta-sekin; qo'rqinchda|(soya) og'di|(tuproqqa) ko'mdi|(olovga) tashlab qo'yilgan|(oshqozondagi) qiy|mast qiluvchi; shirin ichimlik|asalari|bo'ysungan, oson
+3800: qaytaruvchi, beruvchi|nabiralar|birovning quli|og'irlik, yuk|havo, bo'shliq|safar kuni, ko'chish|turish, to'xtash|junlar (qo'y)|junlar (tuya)|panohlar (g'orlar)
+3810: bayon, ochiqlash|mustahkamlash|kafil|yigirilgan ip|chuvalgan iplar|sobit turish|boqiy, qoluvchi|uydiruvchi|omon, tinch (shahar)|kezib chiqdi, qidirdi
+3820: odamlari ko'p (jangchilar)|qamoqxona|shoshqaloq|man qilingan, to'silgan|yordamsiz, tashlab qo'yilgan|ikkalasi ham|isrof qildi, sovurdi|isrofgarchilik|isrofgar|yumshoq, yengil (so'z)
+3830: yoyish, ochish|pushaymon, qashshoq qolgan|xato, gunoh|zino|mazlum|ergashma (bilmagan narsangga)|uzunlik, baland bo'y|yomon ko'rilgan|ko'rinmas (parda)|(boshini) chayqadi
+3840: ketkazish, aritish|ehtiyot bo'linadigan|qo'rqitish|la'natlangan|jilovlab oldi, izmiga soldi|to'liq (jazo)|(otliqlaring bilan) baqirib yig'|piyodalar|sherik bo'l|(hammasini) sindiruvchi shamol
+3850: qasos so'rovchi|(quyosh) og'ishi|(tun) qorong'isi|tahajjud o'qi|maqtovli (maqom)|yo'q bo'luvchi|o'z yo'li, tabiati|ko'tarildi|ko'tarilish|(olov) pasaydi
+3860: sarflash, infoq|xasis|halok bo'luvchi|aralash, hamma birga|shoshmasdan, asta|xushu', kamtarlik|(ovozni) juda pasaytirdi|takbir, ulug'lash|(soch oqdan) alanga oldi, oqardi|oq soch, keksalik
+3870: rozi bo'lingan|mehr, shafqat|sharqiy|(odam) suratida ko'rindi|pok|uzoq|to'lg'oq|arzimas, tashlangan narsa|unutilgan|ariq, irmoq
+3880: silkit|to'kib berdi|yangi pishgan xurmo|terilgan, pishgan|ro'za (sukut)|inson|ajabtovur, yomon ish|kishi|ishora qildi|hozir bo'lish, guvohlik joyi
+3890: uzoq vaqt|rozi bo'lingan|yig'lovchilar|(va'dasi) albatta keluvchi|unutuvchi|(olovga) kirish|qat'iy, muqarrar|majlis, yig'in|ko'rinish|izzat, kuch
+3900: qarshi, dushman|qo'zg'atdi, undadi|qo'zg'atish|(hurmatli) mehmonlar guruhi|og'ir, dahshatli (gap)|parchalanib qulash|muhabbat|qaysar xusumatchilar|sekin ovoz, sharpa|nam tuproq
+3910: yanada maxfiyroq|yech|ikki kovush, oyoq kiyim|halok bo'ldi|suyandi|(barg) qoqdi|ehtiyojlar|ilon|holati, ko'rinishi|quvvat, yelka
+3920: so'ralgan narsa|sohil, qirg'oq|muhabbat|sinovlar|tanlab tayyorladi|sustlik qildi|yumshoq|shoshilib tajovuz qildi|teng, o'rta (joy)|(azob bilan) qirdi
+3930: eng yaxshi, ibratli|ustun chiqdi|(nazarida) tuyuldi|hukm qiluvchi|quruq (yo'l)|quvib yetish|shoshiltirdi|ixtiyor, erk|soqol|tegish
+3940: ko'karib ketgan (ko'zlar)|eng to'g'risi, afzalrog'i|tekis yer|tep-tekis, yalang|baland-pastlik|shivir, past ovoz|(yuzlar) xor bo'lib egildi|haqni kamaytirish|och qoldi|yalang'och qoldi
+3950: chanqadi|(quyosh) issig'ida qoldi|tor, siqiq (hayot)|gul, ziynat|xor bo'ldi|sharmanda bo'ldi|chalg'igan, g'ofil|(qishloqni) yanchib tashladi|(botilni) ezib tashladi|yo'q bo'luvchi
+3960: charchadi|sustlashdi|yopishiq, tutash|ajratdi, yordi|shoshqaloqlik|asradi, saqladi|himoya qilindi, yordam berildi|ozgina shabada (azobdan)|parcha-parcha|yigit
+3970: (boshi) quyi egildi|ish, qilish|(tunda) o'tlab ketdi|tushuntirib berdi|hunar, yasash|sovut, kiyim|sho'ng'idi|baliq|g'azablangan holda|umid, rag'bat
+3980: qo'rquv|inkor, noshukurlik|balandlik, tepa|(ko'zi) qotib qolgan|(do'zax) yoqilg'isi|uzoqlashtirilgan|(olovning) shovullashi|o'radi, yig'di|o'rash, yig'ish|(yozilgan) sahifa
+3990: zilzila|unutib, parvosiz bo'ldi|emizuvchi|qurib yotgan (yer)|yoni (kibr bilan burilib)|chekka (bir chekkada)|hamroh, ulfat|majusiylar|aziz qiluvchi|eritildi
+4000: (temir) gurzilar|sahrolik; chetdan kelgan|haqdan og'ish|oriq (tuya)|chuqur, uzoq|qashshoq, bechora|kir (tozalanish)|nazrlar|uzoq, chuqur|xokisor, itoatli
+4010: (qurbonlik) tuyalar|saf tortib turgan (tuyalar)|(yonboshiga) quladi|qanoatli, so'ramaydigan|so'rovchi muhtoj|himoya qildi|vayron qilindi|(rohiblar) ibodatxonalari|cherkovlar|quduq
+4020: tashlandiq|baland, mustahkam (qasr)|yashil, ko'kargan|(ibodat yo'lini) tutuvchilar|tortishdi, nizolashdi|hamla qildi|tortib oldi|qutqarib oldi|talab qiluvchi|talab qilingan
+4030: ketkazish|Sayno (Sino)|o'sdi|yog'|ziravor, non botiriladigan narsa|ustun bo'lishni istadi|ketma-ket|halok qilingan|qo'rquvchi (qalb)|tunda suhbat quruvchi
+4040: to'lov, mukofot|(yo'ldan) og'uvchi|(shaytonlar) vasvasalari|(olov) kuydirdi, yaladi|(yuzi) burishgan|baxtsizlik|xor bo'lib yo'qoling|sanovchi|behuda, bekorga|sakson
+4050: yoyildi, tarqaldi|poklandi|qasam ichdi|g'ofil, bexabar (pok ayollar)|oqlangan, pok|izn so'radi, salom bilan kirdi|yashaladigan (uy)|ro'mollar|(ayollarga) xohish, ehtiyoj|turmushsizlar, bo'ydoqlar
+4060: (ozodlik uchun) shartnoma tuzdi|zino, fahsh|iffatni saqlash|tokcha, chiroqdon|dur kabi yarqirovchi|zaytun daraxti|sharqiy|g'arbiy|zaytun yog'i|(qalblar) aylandi, iztirobga tushdi
+4070: tekis sahro|chanqagan|chuqur (dengiz)|ustma-ust to'plangan (bulut)|do'l|yaltirash, yarqirash|bo'ysunib keluvchi|adolatsizlik qildi|ma'lum, yaxshi (itoat)|tush payti
+4080: atrofda aylanib yuruvchi|ziynatini ko'rsatuvchi ayol|sekin chiqib ketdi|(birovni) pana qilib|yozib oldirdi|g'azab bilan qaynash ovozi|qaytarish, daf qilish|tushki dam olish joyi|falonchi|yordamsiz tashlab ketuvchi
+4090: tark etilgan|bir yo'la, birdan|tafsir, izohlash|harakatsiz, tinch|dalil, ko'rsatuvchi|tortish, yig'ish|qudachilik qarindoshligi|birin-ketin almashuvchi|yumshoqlik, kamtarlik|tunab chiqdi
+4100: ajralmas, doimiy (azob)|xasislik qildi|o'rtacha, mo'tadil|gunoh jazosi|xorlangan|e'tibor berdi|bo'yin egib turuvchi|qilgan ish|qul qilib oldi|qamalgan
+4110: usta sehrgar|to'plangan|zarar|ozgina guruh|g'azablantiruvchi|ehtiyotkor, hushyor|yetib olingan|yorildi, ajraldi|bo'lak, qism|tog'
+4120: qadimgi (ota-bobolar)|kasal bo'ldi|(do'zaxga) yuztuban tashlandi|toshbo'ron qilingan|baland joy, tepalik|behuda o'ynadi|qal'alar, imoratlar|va'z qiluvchi|yumshoq, pishgan (xurmo)|mohir; mag'rur
+4130: yomon ko'ruvchi|kamaytirib beruvchi|arab bo'lmaganlar|chetlatilgan|daydib yurdi|so'zlash, til|chumoli|yanchib tashladi|tabassum qildi|kuluvchi
+4140: ko'zdan kechirdi, izladi|hudhud (popishak)|yashirin narsa|mening xatim|qat'iy qaror qiluvchi|yuboruvchi|kuchli, ayyor jin|(taxtni) o'zgartiring, tanib bo'lmas qiling|chuqur suv, hovuz|silliqlangan
+4150: qasamlashdilar|ko'rkamlik, chiroy|qiynalgan, nochor|orqasidan yetib keldi|yashirin narsa|qotib turgan|o'tish, yurish|puxta, mukammal qildi|yuztuban tashlandi|bo'sh
+4160: emizuvchilar; ko'kraklar|musht urdi|yordamga chaqirdi|yo'ldan ozgan|yuzlandi, yo'l oldi|(qo'ylarini) qaytarib turdi|(suvdan) olib qaytdi|cho'ponlar|hayo, uyalish|ishlab berdi
+4170: sakkiz|yillar|olovli cho'g'|(vodiy) yoqasi|yer bo'lagi, joy|qo'rquv|so'zga chechanroq|yordamchi|qabohatli, rahmatdan quvilgan|g'arbiy
+4180: (vaqt) uzoq cho'zildi|yashovchi, muqim|ketma-ket yetkazdi|olib kelinadi, to'planadi|noshukur bo'ldi, hovliqdi|halok qiluvchi|yetishuvchi|og'irlik qildi|qaytish joyi|ko'taruvchi
+4190: qaytarildi|ko'ra biladigan, aqlli|eng zaif, nozik|(qo'l bilan) yozdi|haqiqiy hayot|Rum|yengilish, g'alaba|eng yomon (oqibat)|umidsizlikka tushdi|oqshomga kirdi
+4200: osonroq|fitrat, asl yaratilish|sudxo'rlik|ko'paytirib oluvchi|ajralib, bo'lindi|(o'ziga joy) hozirladi|xushxabar beruvchi|oqargan soch, keksalik|(yuzini kibr bilan) burdi|yuz, yonoq
+4210: o'rtacha, mo'tadil bo'l|yurish|eng yoqimsiz|to'kis, to'la qilib berdi|yashirin, ichki|o'ta xiyonatkor|o'rnini bosuvchi|(boshini) eguvchilar|(yonbosh to'shakdan) uzoqlashdi|ich, bag'ir
+4220: qasddan qildi|Yasrib (Madina)|to'sqinlik qiluvchi|(ko'z) aylandi|(til bilan) ozor berdi|o'tkir (tillar)|sahroda yashovchi|ahd; ajal|qal'alar, qo'rg'onlar|asir oldi
+4230: yaxshilik qiluvchi ayol|(gapda) nozlandi|ziynatini ko'z-ko'z qildi|ziynatni ko'z-ko'z qilish|poklash|rostgo'y ayol|sadaqa qiluvchi ayol|ro'zador|ro'zador ayol|zikr qiluvchi ayol
+4240: oshkor qiluvchi|Zayd|taqdir qilingan|(payg'ambarlarning) muhri, oxirgisi|tashla, e'tibor berma|(iddani) sanadi|nikohlab olishni istadi|chetga qo'ydi|pishishi, vaqti|suhbatga berilib o'tiruvchi
+4250: jilboblar, ustki kiyimlar|yolg'on mish-mish tarqatuvchi|yonma-yon yashadi|la'natlangan|o'ldirish, qirish|kattalar, boshliqlar|la'nat|o'ta nodon|(tasbehni) birga qaytaring|yumshatdi
+4260: keng, uzun sovut|(sovut) halqalarini to'qish|kechki yurish|(misni) eritib oqizdi|ibodat joylari|kosalar, tog'oralar|qozonlar|shukr|hassa|kuchli (sel); to'g'on
+4270: achchiq (meva)|yulg'un|jazoladi|(oralig'ini) uzoqlashtir|(qalbidan) qo'rquv ketkazildi|hukm qiluvchi, ochuvchi (Fattoh)|turg'izib qo'yilgan|baland xonalar|o'ndan bir|qutulish, qochish
+4280: (iymonni) qo'lga kiritish|ushlab qoluvchi|ko'tarildi|umri uzun qilingan|danak pardasi, zarracha|(gunohi) og'ir jon|jazirama|eshittiruvchi|(tog'dagi) yo'llar|qizil (ko'plik)
+4290: to'q (qop-qora)|qora (ko'plik)|(doimiy) turar joy|(yordam so'rab) faryod qildi|haydovchi, qaytaruvchi|haydash|tilovat qiluvchi|sarkash, itoatsiz|quloq solishga urindi|quvish, haydash
+4300: birdan ilib ketish|yopishqoq|masxara qilishga urindi|bir-biriga yordam berdi|taslim bo'luvchi|zarar, bosh og'rig'i|tuxumlar|mo'ralab qarovchi|aralashma|(bir) qarash
+4310: shoshib keldi|ketuvchi, boruvchi|(yuztuban) yotqizdi|peshona yoni|o'rniga fidya berdi|so'yiladigan qurbonlik|ravshan, aniq|qochib ketdi|qur'a tashladi|yutqazgan, mag'lub
+4320: (baliq) yutib yubordi|qovoq|yo'ldan ozdiruvchi|(olovga) kiruvchi|saf tortuvchi|hovli, maydon|tong|(vaqti) emas edi|qochish, qutulish|juda ajablanarli
+4330: uydirma|(sabablarda) yuqoriga chiqdi|yengilgan|qaytish, to'xtash|ulush, nasiba|quyosh chiqishi|to'plangan|(devordan) oshib o'tdi|jabr qildi, haddan oshdi|menga ber, qaramog'imga topshir
+4340: yengdi, ustun keldi|so'rash|sheriklar|(uch oyoqda) turuvchi zotli otlar|chopqir otlar|silash, artish|mayin (shamol)|quruvchi, binokor|g'avvos|charchoq, azob
+4350: yuviniladigan joy|qasamini buzdi|tanlanganlar|ochib qo'yilgan|tugash|o'xshash, shu kabi|birga kiruvchi|o'zaro tortishish|o'zidan to'quvchi, soxta|bino qilingan
+4360: (teri) titradi|o'zaro janjallashuvchi|yetarli, kifoya qiluvchi|ushlab qoluvchi|(qalb) siqildi, nafratlandi|"ey hasratim!"|masxara qiluvchi|qoraygan|o'ralgan|yoritildi
+4370: o'rab turuvchi|qabul qiluvchi|tavba|oliy, yuksak|uchrashish|ko'rinib turuvchi|chaqirishish|shubhalanuvchi|ziyon, halokat|najot
+4380: topshirdi|o'zaro tortishdi|yomonlik qiluvchi|(olovda) yoqildi|kibr bilan quvondi|rizqlar, oziq|itoat qiluvchi|shum, noxush (kunlar)|yanada sharmandaliroq|yashirindi
+4390: (uzri) qabul qilingan|shovqin soling, behuda gapiring|xushxabar olib shodlaning|umidsiz|keng, ko'p (duo)|botil, puch|qimirlamay turuvchi|halok qildi|maslahat, sho'ro|qaytdi, bordi
+4400: kuchi yetuvchi|o'stirildi, tarbiyalandi|mahkam ushlovchi|ergashuvchi|bezor, aloqasiz|xizmatkor, bo'ysundirilgan|suyandi, yonboshladi|yuz o'girdi, ko'rmaslikka oldi|aniq bayon qildi|birga yuruvchi
+4410: g'azablantirdi|o'tmishdagi (ibrat)|ashaddiy tortishuvchi|laganlar, idishlar|lazzatlandi|yengillatildi|(ishni) qat'iy qaror qildi|qat'iy qaror qiluvchi|o'rgatilgan|qaytuvchi
+4420: tinch, ochiq (dengiz)|qayta tiriltirilgan|qaynadi|qaynash|sudrab olib boring|kutuvchi|shariat, yo'l|(gunoh) qildi|tiz cho'kkan|yozib oldirdi
+4430: aniq ishonuvchi|(ilmdan) qolgan iz|yangi, birinchi|kechirib yubordi|Ahqof (qum tepalar)|(vodiylariga) yuzlanib kelgan|yomg'ir yog'diruvchi|fidya, to'lov|halokat bo'lsin|aynigan (suv)
+4440: o'zgardi|ta'm|asal|tozalangan, sof|ichaklar|hozirgina|alomatlar|yuradigan, aylanadigan joy|qarash|(o'lim) hushidan ketkazgan
+4450: kar qildi|qulflar|g'azabini keltirdi|gap ohangi|(amalni) kamaytirdi|qattiq so'rab qiynadi|gumon qiluvchi|ulug'ladi, hurmat qildi|mashg'ul qildi|Makka
+4460: g'olib qildi|ushlab qolingan|zarar, aybdorlik|ajralib chiqdi|(soch) oldiruvchi|(soch) qisqartiruvchi|(ekin) nihol, maysa|quvvatladi|yo'g'onlashdi|dehqonlar
+4470: hujralar|sevimli qildi|yomon ko'rsatdi|itoatsizlik|to'g'ri yo'ldagi|laqab qo'yishdi|laqablar|ayb qidirdi, josuslik qildi|g'iybat qildi|xalqlar
+4480: qabilalar|kamaytirdi|chalkash, notinch|ko'zni ochuvchi (dalil)|baland o'sgan|zich, terilgan|shubha, chalkashlik|bo'yin tomiri (shoh tomir)|ikki qabul qiluvchi (farishta)|yonida o'tiruvchi
+4490: (so'z) aytdi|qochdi, chetlandi|haydab keluvchi|haddan oshirdi|to'ldi|abadiylik|(yurtlarni) kezib chiqdi|chaqiruvchi|to'zg'ituvchi (shamollar)|to'zg'itish
+4500: ko'taruvchi (bulutlar)|og'ir yuk|taqsimlovchi (farishtalar)|(osmondagi) yo'llar, chiroy|taxminchi, yolg'onchi|(tunda) uxladi|qichqiriq|(yuziga) urdi|to'shadi|tekislab yoyuvchi
+4510: ko'p rizq beruvchi (Razzoq)|yozuv sahifasi, teri|obod (Baytul-ma'mur)|ko'tarilgan (shift)|to'ldirilgan, yondirilgan (dengiz)|chayqalish|qattiq itarish|kamaytirdi|garovda, bog'liq|o'lim, zamon (balosi)
+4520: makrga uchraganlar|bo'lak|tushuvchi|ustma-ust to'plangan|botish, orqaga ketish|kuch; go'zal ko'rinish|pastladi, yaqinlashdi|miqdor (masofa)|ikki yoy|(bir) tushish
+4530: Lot (but)|Uzzo (but)|Manot (but)|uchinchi|adolatsiz (taqsim)|nomlash|(ilm) yetgan chegara|kichik gunohlar|homilalar|(berishni) to'xtatdi, xasislik qildi
+4540: kuldirdi|yig'latdi|mol berdi, rozi qildi|She'ro (Sirius yulduzi)|tug'yoni ortiqroq|yaqinlashdi (qiyomat)|g'ofil, beparvo|qaytaruvchi (ibrat)|dahshatli, noma'qul|sochilgan (chigirtka)
+4550: qiyin (kun)|haydaldi, do'q qilindi|mag'lub|kuchli quyiluvchi (suv)|mixlar|shumlik|ildizi bilan qo'porilgan|(navbat bilan) kelinadigan|(qo'lini) cho'zdi, qildi|qo'ra yasovchi
+4560: ertalab yetdi|dahshatliroq|achchiqroq|yozib qo'yilgan|qudratli Podshoh|(molga) o'rinbosar qilingan|(nuringizdan) olaylik|izlang|devor|vaqti keldi
+4570: sadaqa qiluvchi|sadaqa qiluvchi ayol|o'zaro maqtanish|musobaqalashing, shoshiling|yaratdi|rohiblik|o'zi o'ylab topdi|rioya qilish|shikoyat qildi|o'zaro suhbat
+4580: oltmish|joy bering, kengaying|majlislar|yashirincha gaplashdi|himoya qiluvchi, to'suvchi|qal'alar|vayron qildi|ibrat oling|surgun, ko'chish|xurmo daraxti
+4590: (ot) choptirdi|tuyalar (ulov)|qo'ldan-qo'lga o'tuvchi (mol)|qattiq ehtiyoj|qo'rquv|mustahkamlangan (qishloqlar)|devorlar|yorilgan, parchalangan|shakl beruvchi (Musavvir)|dushman tutdi
+4600: hijrat qiluvchi ayol|nikoh rishtalari|kofir ayollar|to'qib chiqardi|zich, mustahkam (bino)|Ahmad (Payg'ambarimiz nomi)|tugal qiluvchi|juma|yog'ochlar|suyab qo'yilgan
+4610: (boshini) burdi|o'zaro aldanish, yutqazish (kuni)|ajrashdi|chiqish yo'li|hayz ko'rdi|homilalar|ulug' qildi, ko'paytirdi|imkoniyat, boylik|tor qildi, qiynadi|kelisha olmadi
+4620: (qasamdan) chiqish yo'li|tavba qiluvchi ayol|ibodat qiluvchi ayol|ro'zador ayol|turmush ko'rgan ayol|chin, xolis (tavba)|yozdi|aqldan ozgan|ko'p qasam ichuvchi|g'iybatchi, ayblovchi
+4630: (chaqimchilik bilan) yuruvchi|chaqimchilik|qo'pol, toshbag'ir|begona, nasabi noaniq|tamg'a bosdi|(xartum) burun|(meva) terdi|istisno qildi, "inshoalloh" dedi|qop-qora, kuygan|bir-birini chaqirdi
+4640: teruvchi|(bermaslikka) qat'iy qasd|bir-birini malomat qildi|sog'-salomat|g'amga to'lgan|(ko'z bilan) toydirdi|haddan oshgan (ovoz)|kuchli, haddan oshgan (shamol)|ketma-ket, uzluksiz|yiqilib yotganlar
+4650: kuchli, ortiqcha|uqib oldi, yodda tutdi|uqib oluvchi (quloq)|(bir) puflash|(bir) urish, maydalash|zaif, bo'shashgan|chetlari|yashirin narsa|mana, oling|uchrashuvchi
+4660: o'tgan (kunlar)|(hayotni) tugatuvchi|kuydiring, kirgizing|yiring|to'qilgan so'zlar|yurak tomiri|ko'rsatildi|qabila, yaqin qarindosh|Lazo (do'zax nomi)|sug'urib oluvchi
+4670: bosh terisi|o'ta betoqat|sabrsiz, faryod chekuvchi|xasis, bermaydigan|xotirjam bo'ladigan|to'da-to'da|shoshib yugurdi|oshkora|ulug'vorlik|bosqichlar
+4680: gilam, to'shalgan yer|juda katta (makr)|Vadd (but)|Suvo' (but)|Yag'us (but)|Ya'uq (but)|Nasr (but)|bironta yashovchi|gunohkor, fojir|halokat
+4690: ulug'lik, shon|qo'riqchilar|uchar yulduzlar|turli (yo'llar)|qochish|intildi, tanladi|mo'l (suv)|og'ir, mashaqqatli|ustma-ust yopirilgan|o'ranib olgan
+4700: (tunda) turish|ta'siri, og'irligi|(ibodatga) to'liq beril|butunlay berilish|chetlashish|og'ir kishanlar|tomoqqa tiqiladigan|qum tepa|sochiluvchi (qum)|og'ir, qattiq
+4710: oq sochlilar|yorilib ketuvchi|burkanib olgan|azob; butlar|puflandi (surga)|sur, karnay|yakka, yolg'iz|(yo'lini) keng qildi|keng qilish|mashaqqatli dovon
+4720: o'yladi, fikr qildi|(yuzini) burishtirdi|(avvalgilardan) naql qilinadi|qoldirdi|(terini) qoraytiruvchi|(tong) yorishdi|garovdagi, bog'liq|(botilga) sho'ng'uvchi|hurkkan (eshaklar)|arslon
+4730: ochilgan (sahifalar)|o'zini malomat qiluvchi (nafs)|oldi, oldinda|(ko'z) qotib qoldi|qochish joyi|boshpana|uzrlar, bahonalar|(tilingni) qimirlatma|yashnagan, nurli|(yuzi) burishgan
+4740: belni sindiruvchi (balo)|o'mrov suyaklari|dam soluvchi (davolovchi)|(boldir) o'raldi|haydab borish joyi|kerilib yurdi|bekor, tashlab qo'yilgan|maniy, urug'|eslanadigan|aralash (nutfa)
+4750: kofur|keng yoyilgan|qovoq soladigan (kun)|o'ta og'ir, qahrli|xursandlik|qattiq sovuq|egish, oson qilish|zanjabil|Salsabil (jannat bulog'i)|bo'g'inlar, tuzilish
+4760: yuborilganlar (shamol yoki farishtalar)|yoyuvchilar|yoyish|ajratuvchilar|ajratish|tushiruvchi (farishtalar)|ogohlantirish|(osmon) yorildi|(payg'ambarlarga) vaqt belgilandi|yig'uvchi (yer)
+4770: baland, yuksak|tarmoqlar|uchqunlar|tuyalar|sariq (ko'plik)

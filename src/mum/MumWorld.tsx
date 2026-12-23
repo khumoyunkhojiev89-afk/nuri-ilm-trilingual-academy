@@ -1,13 +1,16 @@
 import { useEffect, type ComponentType } from 'react';
+import Nahv from './Nahv';
 import Path from './Path';
+import QuranPath from './QuranPath';
 import TajweedLab from '../components/TajweedLab';
 import { useT } from '../components/ui';
 import { stopAll } from '../lib/audio';
-import { Dialogs, Exams, Grammar, LevelTest, Listening, Nahv, Quran, Reading, Roles, Roots, Sounds, Speaking, ArLetters, RuLetters, Today, Week, Words, Writing, type Go } from './sections';
+import { Dialogs, Exams, Grammar, LevelTest, Listening, Quran, Reading, Roles, Roots, Sounds, Speaking, ArLetters, RuLetters, Today, Week, Words, Writing, type Go } from './sections';
 
 const S: { id: string; pic: string; title: string; sub: string; g: string; C: ComponentType<{ go: Go }> }[] = [
   { id: 'today', pic: '☀️', title: 'Bugun', sub: 'Kunlik reja', g: 'Boshlash', C: Today },
-  { id: 'path', pic: '🧶', title: "C1 yo'li", sub: '80 qismli hikoya', g: 'Boshlash', C: Path },
+  { id: 'path', pic: '🧶', title: "C1 yo'li", sub: 'Uch tilda, noldan', g: 'Boshlash', C: Path },
+  { id: 'arpath', pic: '🕋', title: "Qur'on yo'li", sub: "89 dars, noldan C1 gacha", g: 'Boshlash', C: QuranPath },
   { id: 'level', pic: '📏', title: 'Darajam', sub: 'Qisqa test', g: 'Boshlash', C: LevelTest },
   { id: 'week', pic: '📅', title: 'Haftalik sharh', sub: 'Har juma', g: 'Boshlash', C: Week },
   { id: 'letters', pic: '🌱', title: 'Arabcha noldan', sub: "14 dars, harfdan Fotihagacha", g: 'Boshlash', C: ArLetters },
@@ -21,7 +24,7 @@ const S: { id: string; pic: string; title: string; sub: string; g: string; C: Co
   { id: 'write', pic: '✍️', title: 'Yozish', sub: 'Diktant va insho', g: 'Ingliz va rus tili', C: Writing },
   { id: 'speak', pic: '🎤', title: 'Gapirish', sub: 'Yozing va solishtiring', g: 'Ingliz va rus tili', C: Speaking },
   { id: 'roles', pic: '🎭', title: 'Suhbat', sub: "Rolga kirib gaplashish", g: 'Ingliz va rus tili', C: Roles },
-  { id: 'quran', pic: '🕌', title: "Qur'on o'qish", sub: "44 sura, so'zma-so'z", g: "Qur'on arab tili", C: Quran },
+  { id: 'quran', pic: '🕌', title: "Qur'on o'qish", sub: "114 sura, so'zma-so'z", g: "Qur'on arab tili", C: Quran },
   { id: 'tajweed', pic: '🎨', title: 'Tajvid', sub: 'Rangli qoidalar', g: "Qur'on arab tili", C: TajweedLab },
   { id: 'roots', pic: '🌳', title: 'Ildizlar', sub: "So'z oilalari", g: "Qur'on arab tili", C: Roots },
   { id: 'nahv', pic: '🧭', title: 'Nahv', sub: '40 dars, C1 gacha', g: "Qur'on arab tili", C: Nahv },

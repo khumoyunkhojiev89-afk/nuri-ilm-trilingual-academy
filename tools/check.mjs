@@ -58,8 +58,26 @@ for (const n of nahv) {
   for (const r of n.refs) assert.ok(at(...r) || surahs.find((x) => x.id === r[0])?.ayahs.find((x) => x.n === r[1])?.words[r[2] - 1], `${n.id} ${r}`);
   if (n.find) assert.ok(n.ask && n.refs.filter((r) => n.find.test(seen(at(...r)))).length >= 1 && book.flatMap(([, ay]) => ay.flatMap(([, ws]) => ws)).filter((x) => n.find.test(seen(x))).length >= 10, `${n.id}: no such words`);
 }
-for (const [f, g, , , s, a, w] of lemmas) if (f) { assert.ok(g && (extra[`${s}:${a}`] ? extra[`${s}:${a}`][0].split(' ')[w - 1] : at(s, a, w)?.[0]) === f, `${s}:${a}:${w} ${f}`); }
+const far = new Map(fs.readdirSync('public/quran').map((f) => [Number(f.slice(0, -5)), JSON.parse(fs.readFileSync(`public/quran/${f}`, 'utf8'))]));
+for (const [f, g, , , s, a, w] of lemmas) if (f && far.has(s) && !extra[`${s}:${a}`]) assert.ok(g && far.get(s).ayahs[a - 1][1][w - 1][0] === f, `${s}:${a}:${w} ${f}`); else if (f) { assert.ok(g && (extra[`${s}:${a}`] ? extra[`${s}:${a}`][0].split(' ')[w - 1] : at(s, a, w)?.[0]) === f, `${s}:${a}:${w} ${f}`); }
 for (const [, ay] of book) for (const [uz, ws] of ay) { assert.ok(uz.length > 2 && !/[()\u0400-\u04ff]/.test(uz), uz); for (const x of ws) assert.ok(notes[x[1]] !== undefined && x.slice(2).every((i) => lemmas[i][0])); }
+// The whole Qur'an can be read word by word: 114 surahs, 6236 ayahs, 77429 words, each with a meaning or a grammar note.
+assert.equal(book.length + far.size, 114);
+const words = [...book.flatMap(([, ay]) => ay.map(([uz, ws]) => [uz, ws, notes])), ...[...far.values()].flatMap((x) => x.ayahs.map(([uz, ws]) => [uz, ws, x.notes]))];
+assert.equal(words.length, 6236); assert.equal(words.reduce((n, x) => n + x[1].length, 0), 77429);
+for (const [uz, ws, ns] of words) { assert.ok(uz.length > 1 && !/[()\u0400-\u04ff]/.test(uz), uz); for (const [w, n, ...ids] of ws) assert.ok(w && ns[n] && ids.every((i) => lemmas[i][1] && lemmas[i][1] !== '-'), w); }
+// The Qur'an path teaches the surahs of the reader once, from first ayah to last, and every grammar lesson before it is drilled again.
+const { arUnits, wordsByUnit } = await load('quran/units'), seenIn = new Map(), taught = new Set();
+for (const u of arUnits) {
+  for (const [s, a, b] of u.parts) { assert.equal(a, (seenIn.get(s) ?? 0) + 1, `${u.id} ${s}:${a}`); assert.ok(b <= book.find((x) => x[0] === s)[1].length, u.id); seenIn.set(s, b); }
+  assert.ok(u.nahv.length === 1 ? !taught.has(u.nahv[0]) : u.nahv.length === 2 && u.nahv.every((x) => taught.has(x)), `${u.id} ${u.nahv}`);
+  for (const x of u.nahv) { const r = nahv.find((y) => y.id === x); assert.ok(r && (r.level ?? 'A1') <= u.level, `${u.id} ${x}`); taught.add(x); }
+  assert.equal(u.qs.length, 2); for (const q of u.qs) assert.equal(new Set(q).size, 4, u.id); assert.ok(u.can && u.intro && u.think && u.pic, u.id);
+}
+for (const [s, ay] of book) assert.equal(seenIn.get(s), ay.length, `surah ${s} is not finished`);
+assert.equal(taught.size, nahv.length, 'every grammar lesson is on the path'); assert.equal(new Set(arUnits.map((u) => u.title)).size, arUnits.length);
+const fresh = wordsByUnit(new Map(book)); for (const u of arUnits) assert.ok(fresh[u.id].length >= 3, `${u.id}: ${fresh[u.id].length} new words`);
+console.log(`Qur'an path: ${arUnits.length} lessons, ${Object.values(fresh).flat().length} words`);
 for (const id of Object.keys(same)) assert.ok(quranWords.some((w) => w.id === id), id);
 console.log(`Qur'an words cover ${Math.round(lemmas.reduce((n, x) => n + (x[0] ? x[3] : 0), 0) / total * 100)}% of the text`);
 console.log(`OK: ${clips.length} voiced items, ${kidWords.length} child words, ${nahv.length} nahv lessons`);

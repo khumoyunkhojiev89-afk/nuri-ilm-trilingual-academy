@@ -1,4 +1,4 @@
-const SHELL = 'nuri-ilm-shell-v5';
+const SHELL = 'nuri-ilm-shell-v6';
 const AUDIO = 'nuri-ilm-audio-v2'; // raise the number after remaking an existing clip: phones keep the old take otherwise
 const QURAN = 'nuri-ilm-quran-v1'; // filled only when the user presses "save"
 const QURAN_HOSTS = ['cdn.islamic.network', 'audio.qurancdn.com'];

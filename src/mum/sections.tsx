@@ -1,16 +1,16 @@
 import { useMemo, useRef, useState } from 'react';
 import { buddy, type Lang } from '../data/kids';
-import { nahv } from '../data/nahv';
 import { quranWords } from '../data/quranVocab';
 import { placement, texts, writingPrompts, type Text } from '../data/reading';
 import { enWords } from '../data/englishVocab';
 import { cardOf, cards, hasSound, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
-import { playAyah, playWord, say, stopAll } from '../lib/audio';
+import { playAyah, say, stopAll } from '../lib/audio';
 import Shadow from '../components/Shadow';
-import Choice from '../components/Choice';
 import Reader, { Meter, nextSurah } from './Reader';
 import SurahLab from '../components/SurahLab';
-import { ayah, drill, NAMES, qword } from '../lib/quran';
+import { NAMES } from '../lib/quran';
+import { arUnits } from '../data/quran/units';
+import { nextArUnit } from './QuranPath';
 import { mainLang } from './Path';
 import { nextUnit, STEPS } from '../lib/path';
 import { dueCount } from '../lib/sm2';
@@ -38,7 +38,7 @@ export function Today({ go }: { go: Go }) {
   const t = useT();
   const s = useApp();
   const due = dueCount(s.srs), lang = mainLang(), enough = (doneToday().n ?? 0) >= ENOUGH;
-  const ar = nextAr(), nextNahv = nahv.find((n) => !s.read.includes('nahv:' + n.id));
+  const ar = nextAr(), aru = nextArUnit(s.read);
   const letters = lang === 'ru' ? nextRu() : undefined, u = nextUnit(lang, s.read, s.level[lang]), at = u ? s.step[u.id] ?? 0 : 0;
   // Away for more than three days: no pile of debts, a short way back in.
   const [away] = useState(() => { const x = getState().lastActive; return !!x && x < new Date(Date.now() - 4 * 864e5).toLocaleDateString('sv-SE'); });
@@ -54,13 +54,13 @@ export function Today({ go }: { go: Go }) {
     }
     go('words');
   };
-  const surah = new Date().getDate() % 2 === 0 || !nextNahv; // grammar and reading take turns
   const plan: { id: string; a: string; b: string; ok: boolean; f: () => void }[] = [
     { id: 'words', a: `So'zlar: ${trackName[lang]}`, b: started && (enough || isDone('words')) ? 'Bugunga yetarli takrorladingiz' : due ? `${due} ta karta kutmoqda${due > ENOUGH ? `, bugunga ${ENOUGH} tasi yetarli` : ''}, 6 daqiqa` : started ? "Bugungi so'zlar tugadi" : away ? 'Faqat takrorlash, 5 daqiqa' : "6 ta yangi so'z va takrorlash, 6 daqiqa", ok: started && (!due || enough || isDone('words')), f: start },
     letters ? { id: 'path', a: `Rus harflari: ${letters.title}`, b: "Avval harflar, keyin hikoya. 6 daqiqa", ok: isDone('path'), f: () => go('ruletters') }
       : { id: 'path', a: u ? `Hikoya, ${u.n}-qism: ${u.title}` : "Hikoya tugagan: kitob yoki film", b: u ? `${trackName[lang]}, ${u.level}. ${at ? `${at}/${STEPS.length} bosqich tayyor` : 'Tinglash, so\'z, o\'qish'}, 10 daqiqa` : trackName[lang], ok: isDone('path'), f: () => go('path') },
     ar ? { id: 'quran', a: `Qur'on: ${ar.id}-dars. ${ar.title}`, b: "Arab harflari noldan, 7 daqiqa", ok: isDone('quran'), f: () => go('letters') }
-      : { id: 'quran', a: surah ? `Qur'on o'qish: ${NAMES[nextSurah(s.read)][0]} surasi` : `Nahv: ${nextNahv!.title}`, b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go(surah ? 'quran' : 'nahv') },
+      : aru ? { id: 'quran', a: `Qur'on yo'li, ${aru.n}-dars: ${aru.title}`, b: `${aru.level}. ${s.step[aru.id] ? `${s.step[aru.id]}/${STEPS.length} bosqich tayyor` : `${arUnits.length} darsdan ${aru.n}-si`}, 8 daqiqa`, ok: isDone('quran'), f: () => go('arpath') }
+        : { id: 'quran', a: `Qur'on o'qish: ${NAMES[nextSurah(s.read)][0]} surasi`, b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go('quran') },
   ];
   const left = plan.filter((p) => !p.ok).length;
   return (
@@ -274,37 +274,13 @@ export function Speaking() {
 export function Quran() {
   const { read } = useApp();
   const [v, setV] = useState<'read' | 'short'>(canReadAr(read) ? 'read' : 'short');
-  return <div><SubTabs items={[['read', "O'qish: 44 sura"], ['short', 'Qisqa suralar, talaffuz bilan']]} value={v} onChange={setV} />{v === 'read' ? <Reader /> : <SurahLab />}</div>;
+  return <div><SubTabs items={[['read', "O'qish: 114 sura"], ['short', 'Qisqa suralar, talaffuz bilan']]} value={v} onChange={setV} />{v === 'read' ? <Reader /> : <SurahLab />}</div>;
 }
 export function Roots() {
   const t = useT();
   const groups = useMemo(() => { const m = new Map<string, typeof quranWords>(); for (const w of quranWords) if (w.root.length > 2) m.set(w.root, [...(m.get(w.root) ?? []), w]); return [...m].filter(([, v]) => v.length > 1); }, []);
   return <div className="space-y-3"><p className="text-sm text-ink/70">{t("Arab so'zlari odatda uch harfli ildizdan yasaladi. Bitta ildizni bilsangiz, bir oila so'zni taniysiz.")}</p>{groups.map(([r, ws]) => <div key={r} className="card"><h2 className="ar text-3xl text-emerald">{r}</h2>{ws.map((w) => <div key={w.id} className="flex items-center justify-between border-t py-1"><span><span className="ar text-2xl">{w.ar}</span> — {t(w.uz)} <span className="text-xs text-ink/60">{w.verse.surah}:{w.verse.ayah}</span></span><SpeakBtn small slow={false} onPlay={() => void playAyah(w.verse.surah, w.verse.ayah)} /></div>)}</div>)}</div>;
 }
-/** Finds the rule among real words of the Qur'an, five times. */
-function Drill({ n, onDone }: { n: (typeof nahv)[number]; onDone: () => void }) {
-  const t = useT();
-  const items = useMemo(() => Array.from({ length: 5 }, () => drill(n)).map(({ right, words }) => ({ q: <>{t("Toping")}: {t(n.ask!)}</>, ar: true, o: [right.ar, ...words.filter((w) => w !== right).map((w) => w.ar)], why: `${right.uz} · ${right.note} (${right.s}:${right.a})` })), []); // eslint-disable-line react-hooks/exhaustive-deps
-  const [score, setScore] = useState<number>();
-  return score === undefined ? <Choice items={items} onDone={(r) => { addXp(r * 2); setScore(r); }} /> : <div role="status" className="card flex justify-between items-center"><b>{t('Mashq')}: {score} / 5</b><button className="btn-ghost" onClick={onDone}>{t('Yana mashq')}</button></div>;
-}
-export function Nahv() {
-  const t = useT();
-  const { read } = useApp();
-  const [i, setI] = useState(() => Math.max(0, nahv.findIndex((n) => !read.includes('nahv:' + n.id))));
-  const [round, setRound] = useState(0);
-  const n = nahv[i], done = read.includes('nahv:' + n.id);
-  return (
-    <div className="space-y-3">
-      <div className="flex flex-wrap gap-2">{nahv.map((x, k) => <button key={x.id} className={`chip ${k === i ? 'chip-on' : ''}`} onClick={() => setI(k)}>{x.level && x.level !== nahv[k - 1]?.level && <b>{x.level} · </b>}{k + 1}{read.includes('nahv:' + x.id) && ' ✓'}</button>)}</div>
-      <div className="card space-y-2"><h2 className="font-bold text-lg">{t(n.title)}</h2>{n.body.map((b) => <p key={b}>{t(b)}</p>)}</div>
-      {n.refs.map(([s, a, w]) => { const W = qword(s, a, w)!, ay = ayah(s, a)!.ar; return <div key={`${s}:${a}:${w}`} className="card flex items-center justify-between gap-3"><div><span className="ar text-3xl">{W.ar}</span> — <b>{t(W.uz)}</b><p className="text-xs text-ink/60">{t(W.note)}</p><p className="ar text-lg text-ink/70">{ay.split(' ').length > 14 ? `${s}:${a}` : ay}</p></div><span className="flex gap-1"><button aria-label={t("So'zni tinglash")} className="btn-ghost" onClick={() => void playWord(s, a, w)}>🔊</button><button aria-label={t('Oyatni tinglash')} className="btn-ghost" onClick={() => void playAyah(s, a)}>📖</button></span></div>; })}
-      {n.find && <Drill key={n.id + round} n={n} onDone={() => setRound(round + 1)} />}
-      <button className={done ? 'btn-ghost' : 'btn'} onClick={() => { if (!done) { toggleIn('read', 'nahv:' + n.id); addXp(15); mark('quran'); } setI(Math.min(nahv.length - 1, i + 1)); }}>{done ? t('Keyingi') : t('Tushundim, keyingisi')}</button>
-    </div>
-  );
-}
-
 const EXAM_N = 15;
 /** Runs a word test, notes the mistakes and saves the score. */
 function Exam({ qs, track, onDone }: { qs: ReturnType<typeof quizOf>; track: string; onDone: () => void }) {

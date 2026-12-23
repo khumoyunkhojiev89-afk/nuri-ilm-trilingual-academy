@@ -1,4 +1,4 @@
-"""Builds src/data/quran/{words,read}.ts from open Qur'an data. The Uzbek word meanings are ours: gloss.txt, in the order of select().
+"""Builds src/data/quran/{words,read}.ts and public/quran/*.json from open Qur'an data. The Uzbek word meanings are ours: gloss.txt, in the order of SEL.
 Usage: python build.py DATA_DIR     DATA_DIR holds
   morph.txt   github.com/mustafa0x/quran-morphology  quran-morphology.txt (from the Quranic Arabic Corpus, corpus.quran.com)
   uzb-muhammadsodikmu.json, ara-quranuthmanienc.json   github.com/fawazahmed0/quran-api  editions/
@@ -15,7 +15,7 @@ def lemma(x):
     return None if 'PREF' in t or ('SUFF' in t and 'PRON' in t) or not val(t, 'LEM') else p + ' ' + val(t, 'LEM')
 fr = collections.Counter(q for s in W.values() for x in s if (q := lemma(x))); order = [k for k, _ in fr.most_common()]
 need = {lemma(x) for k, s in W.items() if k[0] in READ for x in s}; top = set(order[:1000])
-SEL = [k for k in order if k in top or k in need]
+SEL = [k for k in order if k in top or k in need]; CORE = len(SEL); SEL += [k for k in order if k not in {*SEL}]  # the rarer words go last, so that the numbers of the others never change
 gloss = [g for l in open(f'{HERE}/gloss.txt') for g in l.rstrip('\n').split(': ', 1)[1].split('|')]
 assert len(gloss) == len(SEL), (len(gloss), len(SEL)); G = dict(zip(SEL, gloss))
 
@@ -32,6 +32,10 @@ def clean(s):
     return re.sub(r'\s+([.,!?;:])', r'\1', re.sub(r'\s+', ' ', latin(s))).strip()
 ed = lambda f: {(v['chapter'], v['verse']): v['text'] for v in json.load(open(f'{D}/{f}.json'))['quran']}
 UZ = {k: clean(v) for k, v in ed('uzb-muhammadsodikmu').items()}
+# Six ayahs carry a piece of the commentary after the translation; it starts at these words.
+for k, w in {(10, 27): 'Oldingi manzaraning', (27, 66): 'Kofirlar oxirat ilmidan', (29, 60): 'Darhaqiqat', (45, 33): 'Ularga kufr va', (45, 35): 'Jahanam azobida', (105, 5): 'Muhammad alayhissalom'}.items():
+    assert w in UZ[k], k
+    UZ[k] = UZ[k].split(w)[0].replace('?.', '?').strip()
 ayah = collections.OrderedDict()
 for (s, a, w), x in W.items(): ayah.setdefault((s, a), []).append(''.join(f for f, _, _ in x))
 # The words joined from the corpus must be the same letters as the Uthmani text of another source.
@@ -87,7 +91,7 @@ root = {lemma(x): val(x[2], 'ROOT') for s in W.values() for x in s if val(x[2], 
 rows = [] 
 for i, q in enumerate(SEL):
     k = where[q][1]; v = next(x for x in W[k] if lemma(x) == q); rows.append([''.join(f for f, _, _ in W[k]) if G[q] != '-' else '', G[q], ' '.join(root.get(q, '')), fr[q], *k, '' if v[1] != 'V' else note([v])])
-used = sorted({tuple(r[4:6]) for r in rows if r[0] and r[4] not in READ})
+used = sorted({tuple(r[4:6]) for r in rows[:CORE] if r[0] and r[4] not in READ})
 notes, idx = [], {}
 def nid(n):
     if n not in idx: idx[n] = len(notes); notes.append(n)
@@ -104,12 +108,9 @@ for o in old:
     c = [i for i, q in enumerate(SEL) if strip(q[2:]) == strip(o['ar']) and (not root.get(q) or not o['root'] or strip(root[q]) == strip(o['root'].replace(' ', '')))]
     if c: same[o['id']] = c[0]
     elif __name__ == '__main__' and '-v' in sys.argv: print('no lemma:', o['id'], o['ar'], o['uz'], o['root'])
-read = []
-for s in READ:
-    ay = []
-    for (c, a), ws in ayah.items():
-        if c == s: ay.append([UZ[c, a], [[w, nid(note(W[c, a, i + 1])), *[at[q] for x in W[c, a, i + 1] if (q := lemma(x)) and G[q] != '-']] for i, w in enumerate(ws)]])
-    read.append([s, ay])
+def surah(s, nid):
+    return [[UZ[c, a], [[w, nid(note(W[c, a, i + 1])), *[at[q] for x in W[c, a, i + 1] if (q := lemma(x)) and G[q] != '-']] for i, w in enumerate(ws)]] for (c, a), ws in ayah.items() if c == s]
+read = [[s, surah(s, nid)] for s in READ]
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     ex = {f'{s}:{a}': [' '.join(ayah[s, a]), UZ[s, a]] for s, a in used}
@@ -117,3 +118,9 @@ if __name__ == '__main__':
     open(f'{OUT}/words.ts', 'w').write(f"{head}/** Lemmas by frequency: [word as recited there, meaning, root, times in the Qur'an, surah, ayah, position, form of a verb]. An empty word is only a suffix. */\nexport type Lemma = [string, string, string, number, number, number, number, string];\n/** Older card -> the same word here. */\nexport const same: Record<string, number> = {J(same)};\nexport const total = {sum(fr.values())};\nexport const lemmas = {J(rows)} as Lemma[];\n/** Example ayahs outside the reader: surah:ayah -> [text, meaning]. */\nexport const ayahs: Record<string, [string, string]> = {J(ex)};\n")
     open(f'{OUT}/read.ts', 'w').write(f"{head}/** [word, note number, ...lemma numbers] */\nexport type RWord = [string, number, ...number[]];\nexport const notes: string[] = {J(notes)};\n/** Surahs in the order she reads them: [number, [meaning, words][]] */\nexport const read = {J(read)} as [number, [string, RWord[]][]][];\n")
     print(len(rows), 'lemmas,', len(notes), 'notes,', len(used), 'extra ayahs; letters differ from the second source in', len(bad), 'ayahs, beyond hamza/alif in', len(worse), worse[:10], [k for k in worse if k[0] in READ])
+    # The other surahs are fetched one by one when she opens them: {ayahs, notes}, note numbers are local to the file.
+    far = os.path.join(HERE, '../../public/quran'); os.makedirs(far, exist_ok=True)
+    for s in range(1, 115):
+        if s in READ: continue
+        mine = {}; a = surah(s, lambda n: mine.setdefault(n, len(mine)))
+        open(f'{far}/{s}.json', 'w').write(J({'ayahs': a, 'notes': list(mine)}))
