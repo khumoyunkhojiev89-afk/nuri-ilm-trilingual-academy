@@ -4,6 +4,7 @@ import { letters } from '../data/arabicData';
 import { ruAlphabet } from '../data/russianData';
 import { surahs } from '../data/quranSurahs';
 import { letterWords } from '../lib/letters';
+import { nameId, playTeacher } from '../lib/teacher';
 import { playAyah, playUrl, playWord, say } from '../lib/audio';
 import { cancelled, cancelRecord, record } from '../lib/recorder';
 import { dueWords, gameWords, gradeWord, kid, newPace, newWords, saw, setKid, useKid, wordOfDay } from '../lib/kidStore';
@@ -129,7 +130,7 @@ export function LetterLesson({ index, onDone }: { index?: number; onDone: () => 
   const [bad, setBad] = useState<string[]>([]);
   const { win, busy } = useWin();
   const opts = useMemo(() => shuffle([L, ...shuffle(letters.filter((x) => x.char !== L.char)).slice(0, 3)]), [L]);
-  const hear = () => playWord(W.s, W.a, W.w);
+  const hear = async () => { if ((await playTeacher(nameId(L.char))) !== false) await playWord(W.s, W.a, W.w); }; // the teacher's name of the letter, if recorded, then the reciter's word
   useScene(async (alive) => { if (step === 0) { await playPrompt('letters'); if (alive()) await hear(); } }, [step]);
   if (step === 3) return <Finish stars={2} onDone={() => { if (!kid().letters.includes(L.char)) setKid({ letters: [...kid().letters, L.char] }); onDone(); }} />;
   if (step === 0) return (
@@ -143,7 +144,7 @@ export function LetterLesson({ index, onDone }: { index?: number; onDone: () => 
   if (step === 1) return <Trace glyph={L.char} arabic onDone={() => setStep(2)} />;
   return (
     <Center>
-      <div className="kid-buddy ar !text-6xl leading-[1.6]">{L.char}</div>
+      <button className="kid-buddy ar !text-6xl leading-[1.6]" aria-label={`Tinglash: ${L.name}`} onClick={() => { if (!busy.current) void hear(); }}>{L.char}</button>
       <div className="grid grid-cols-2 gap-4 w-full max-w-md">{opts.map((o) => (
         <button key={o.char} aria-label={o.name} className={`kid-card ar text-7xl leading-[1.7] ${bad.includes(o.char) ? 'opacity-30' : ''} ${bad.length > 1 && o.char === L.char ? 'kid-glow' : ''}`}
           onClick={() => { if (busy.current) return; if (o.char === L.char) void win('en', () => setStep(3)); else { setBad([...bad, o.char]); void playPrompt('again'); } }}>{o.char}</button>
