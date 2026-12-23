@@ -51,8 +51,8 @@ const ar: Card[] = quranWords.map((w) => ({ id: w.id, track: 'ar', front: w.ar, 
 { // Then the most frequent words of the whole Qur'an; levels by how much of the text they open.
   const had = new Set(Object.values(same)); let sum = 0;
   lemmas.forEach(([front, back, root, n, s, a, w, form], i) => {
-    sum += n; const share = sum / total, y = ayah(s, a)!;
-    if (front && !had.has(i)) ar.push({ id: lemmaId(i), track: 'ar', front, back, phon: '', note: [root, form.replace("fe'l: ", '')].filter(Boolean).join(' · '), example: y.ar, exampleUz: y.uz, key: '', ayah: [s, a], word: [s, a, w], level: share < .55 ? 'A1' : share < .7 ? 'A2' : share < .8 ? 'B1' : share < .88 ? 'B2' : 'C1' });
+    sum += n; const share = sum / total, y = ayah(s, a); // the rarest words have no example here, only their sound
+    if (front && !had.has(i)) ar.push({ id: lemmaId(i), track: 'ar', front, back, phon: '', note: [root, form.replace("fe'l: ", '')].filter(Boolean).join(' · '), example: y?.ar ?? '', exampleUz: y?.uz ?? '', key: '', ayah: [s, a], word: [s, a, w], level: share < .55 ? 'A1' : share < .7 ? 'A2' : share < .8 ? 'B1' : share < .88 ? 'B2' : 'C1' });
   });
 }
 
