@@ -12,10 +12,11 @@ import Shadow from '../components/Shadow';
 import TileBuilder from '../components/TileBuilder';
 import { shuffle } from '../components/Practice';
 import { nextAr } from '../components/Steps';
+import { unitTask } from '../lib/speedTasks';
 import { useT } from '../components/ui';
 import { Lesson, LevelExam, LevelList } from './Lesson';
 import { RuleView, ruleItems } from './Nahv';
-import { AyahCard, markSurah, Meter, Source } from './Reader';
+import { AyahCard, markSurah, Meter, Source, Timed } from './Reader';
 
 const AR_STEPS = ['Tinglang', "Yangi so'zlar", 'Qoida', "So'zma-so'z o'qing", "Ma'nosini toping", 'Oyatni tuzing', "Qori ortidan o'qing", "O'z so'zingiz bilan"];
 export const nextArUnit = (read: string[]) => arUnits.find((u) => !read.includes(u.id));
@@ -67,6 +68,7 @@ function ArLesson({ u, onExit, onNext }: { u: ArUnit; onExit: () => void; onNext
       {i === 5 && (build.length ? <><div className="card space-y-3"><p className="text-sm text-ink/60">{n + 1} / {build.length}</p><button className="btn-ghost" onClick={() => void playAyah(build[n].s, build[n].a)}>🔊 {t('Tinglash')}</button><TileBuilder key={n} ar task={{ uz: build[n].uz, answer: build[n].ar.split(' ') }} onResult={(x) => { if (x) setOk(true); }} /></div>
         {ok ? (n + 1 < build.length ? <button className="btn w-full" onClick={() => { setN(n + 1); setOk(false); }}>{t('Keyingi')}</button> : next()) : <button className="btn-ghost w-full" onClick={() => (n + 1 < build.length ? setN(n + 1) : done())}>{t("O'tkazib yuborish")}</button>}</> : <><p className="card">{t("Bu darsdagi oyatlar uzun. Ularni yana bir marta tinglab, ko'zingiz bilan kuzating.")}</p>{list.slice(0, 3).map((x) => <AyahCard key={x.a} s={x.s} a={x.a} />)}{next()}</>)}
 
+      {i === 6 && <Timed make={() => unitTask(u)} />}
       {i === 6 && (aloud.length ? <><p className="text-sm text-ink/70">{t("Qorini eshiting, ortidan o'qing, keyin yozib solishtiring. Yozuv hech qayerga yuborilmaydi.")}</p><div className="card"><Shadow key={n} src={aloud[n].ar} uz={aloud[n].uz} recite={(rate) => playAyah(aloud[n].s, aloud[n].a, rate)} /></div>{n + 1 < aloud.length ? <button className="btn w-full" onClick={() => setN(n + 1)}>{t('Keyingi')} ({n + 1} / {aloud.length})</button> : next()}</> : <><p className="card">{t("Qori bilan birga, past ovozda butun parchani o'qing.")}</p>{player}{next()}</>)}
 
       {i === 7 && <><div className="card space-y-2"><h3 className="font-bold">✍️ {t("Bu oyatlar nima haqida? 2-3 gap yozing")}</h3><p>💭 {t(u.think)}</p><textarea aria-label={t('Javobingiz')} rows={5} className="w-full border rounded-xl p-3" value={s.notes[u.id] ?? ''} onChange={(e) => patch({ notes: { ...getState().notes, [u.id]: e.target.value } })} />

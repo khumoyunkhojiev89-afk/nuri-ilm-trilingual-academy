@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { cardFor, coverage, loadSurah, NAMES, ORDER, qword, surahOf, type QWord } from '../lib/quran';
 import { playAyah, playWord } from '../lib/audio';
 import { addCard, addXp, getState, mark, patch, toggleIn, useApp } from '../lib/store';
+import SpeedCoach from '../components/SpeedCoach';
+import { ayahTask, type SpeedTask } from '../lib/speedTasks';
 import { SpeakBtn, useT } from '../components/ui';
 
 const PAGE = 7;
@@ -33,6 +35,12 @@ export function AyahCard({ s, a }: { s: number; a: number }) {
     </div>
   );
 }
+/** Opens the reading speed coach for the text on this screen. */
+export function Timed({ make }: { make: () => SpeedTask }) {
+  const t = useT();
+  const [task, setTask] = useState<SpeedTask>();
+  return task ? <SpeedCoach task={task} /> : <button className="btn-ghost w-full" onClick={() => setTask(make())}>⏱️ {t("O'qish tezligimni o'lchash")}</button>;
+}
 export function Source() {
   const t = useT();
   return <p className="text-xs text-ink/60">{t("Oyat ma'nolari: Shayx Muhammad Sodiq Muhammad Yusuf. So'zma-so'z ma'no va grammatika izohlari o'rganish uchun qisqartirilgan, ularni ustoz bilan tekshirib boring.")}</p>;
@@ -59,6 +67,7 @@ export default function Reader() {
       <div ref={top} className="card text-center"><h2 className="ar text-3xl">{NAMES[s][1]}</h2><p className="text-sm text-ink/70">{t("Avval o'zingiz o'qing, so'zni bosib ma'nosini bilib oling, keyin tarjimani oching.")}</p></div>
       {ayahs ? <>
         {ayahs.slice(page * PAGE, page * PAGE + PAGE).map((_, k) => <AyahCard key={`${s}:${page * PAGE + k + 1}`} s={s} a={page * PAGE + k + 1} />)}
+        <Timed key={`${s}:${page}`} make={() => ayahTask(`${s}:${page}`, ayahs.slice(page * PAGE, page * PAGE + PAGE).map((_, k) => ({ s, a: page * PAGE + k + 1 })))} />
         <div className="flex gap-2"><button className="btn-ghost" disabled={page === 0} onClick={() => turn(page - 1)}>← {t('Oldingi')}</button><span className="flex-1 text-center self-center text-sm">{page + 1} / {pages}</span>{last ? <button className="btn" onClick={() => { mark('quran'); markSurah(s); turn(0); show(nextSurah(getState().read)); }}>{t("Surani o'qib chiqdim")}</button> : <button className="btn" onClick={() => { mark('quran'); turn(page + 1); }}>{t('Keyingi')} →</button>}</div>
       </> : lost ? <div role="alert" className="card text-center space-y-2"><p>{t("Bu sura hali yuklanmagan. Internetni yoqib, qayta urinib ko'ring.")}</p><button className="btn" onClick={fetchIt}>{t('Qayta urinish')}</button></div> : <p role="status" className="card text-center">{t('Yuklanmoqda...')}</p>}
       <Source />

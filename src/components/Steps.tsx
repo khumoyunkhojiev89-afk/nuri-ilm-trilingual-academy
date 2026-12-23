@@ -2,8 +2,9 @@ import { useMemo, useState } from 'react';
 import { arSteps, ruSteps, type ArStep } from '../data/letterSteps';
 import { letters, harakat } from '../data/arabicData';
 import { ruAlphabet } from '../data/russianData';
-import { surahs } from '../data/quranSurahs';
-import { consonant, letterWords } from '../lib/letters';
+import { consonant, letterWords, stepWord as word, VOWEL } from '../lib/letters';
+import { stepTask } from '../lib/speedTasks';
+import SpeedCoach from './SpeedCoach';
 import { play, playWord } from '../lib/audio';
 import { addXp, getState, mark, toggleIn, useApp } from '../lib/store';
 import { shuffle } from './Practice';
@@ -11,9 +12,7 @@ import { useT } from './ui';
 
 interface Q { show?: string; ar?: boolean; ask: string; options: string[]; optAr?: boolean; uz?: boolean; answer: string; hear?: () => void; after?: () => void }
 const others = (pool: string[], a: string, n = 3) => shuffle([...new Set(pool)].filter((x) => x !== a)).slice(0, n);
-const word = ([s, a, w]: [number, number, number]) => ({ s, a, w, ...surahs.find((x) => x.id === s)!.ayahs.find((x) => x.n === a)!.words[w - 1] });
 const L = (c: string) => letters.find((l) => l.char === c)!;
-const VOWEL: Record<string, string> = { fatha: 'a', kasra: 'i', damma: 'u' };
 
 function arQuiz(s: ArStep): Q[] {
   const q: Q[] = [];
@@ -79,7 +78,7 @@ export default function Steps({ lang }: { lang: 'ar' | 'ru' }) {
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap gap-2">{all.map((s) => <button key={s.id} aria-label={t(s.title)} aria-pressed={s.id === id} className={`chip ${s.id === id ? 'chip-on' : ''}`} onClick={() => go(s.id)}>{s.id}{read.includes(key(s.id)) && ' ✓'}</button>)}</div>
-      {end ? <div className="card text-center space-y-3"><p className="text-xl font-bold">{t('Barakalla! Dars tugadi.')} ✓</p>{i + 1 < all.length ? <button className="btn" onClick={() => go(all[i + 1].id)}>{t('Keyingi dars')}: {t(all[i + 1].title)}</button> : <p>{t(lang === 'ar' ? "Endi Qur'onni so'zma-so'z o'qiy olasiz. Keyingisi: Nahv." : "Endi ruscha so'zlarni o'qiy olasiz.")}</p>}</div>
+      {end ? <><div className="card text-center space-y-3"><p className="text-xl font-bold">{t('Barakalla! Dars tugadi.')} ✓</p>{i + 1 < all.length ? <button className="btn" onClick={() => go(all[i + 1].id)}>{t('Keyingi dars')}: {t(all[i + 1].title)}</button> : <p>{t(lang === 'ar' ? "Endi Qur'onni so'zma-so'z o'qiy olasiz. Keyingisi: Nahv." : "Endi ruscha so'zlarni o'qiy olasiz.")}</p>}</div>{a && <SpeedCoach key={id} task={stepTask(i)} />}</>
         : drill ? <Drill key={id} make={() => (a ? arQuiz(a) : ruQuiz(r!))} onDone={() => { finish(key(id)); mark(lang === 'ar' ? 'quran' : 'path'); setEnd(true); }} />
           : <>
             <div className="card space-y-2"><h2 className="font-bold text-lg">{id}. {t(all[i].title)}</h2>{(a ? a.body : [r!.body]).map((b) => <p key={b}>{t(b)}</p>)}</div>

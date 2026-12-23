@@ -14,3 +14,6 @@ export const letterWords = letters.map((l) => {
 });
 /** The consonant alone, e.g. "s" from "s (qalin, og'ir)". Alif carries only the vowel. */
 export const consonant = (l: { char: string; sound: string }) => (l.char === 'ا' ? '' : l.sound.split(' ')[0]);
+/** One word of a letter lesson, given as [surah, ayah, word]. */
+export const stepWord = ([s, a, w]: [number, number, number]) => ({ s, a, w, ...surahs.find((x) => x.id === s)!.ayahs.find((x) => x.n === a)!.words[w - 1] });
+export const VOWEL: Record<string, string> = { fatha: 'a', kasra: 'i', damma: 'u' };
