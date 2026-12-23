@@ -4,8 +4,8 @@ const load = (f) => import(new URL(`../../src/data/${f}.ts`, import.meta.url));
 const [E, R, e, r, K, T, M] = await Promise.all(['englishVocab', 'russianVocab', 'englishData', 'russianData', 'kids', 'reading', 'maths'].map(load));
 const main = { en: 'emma', ru: 'anna' };
 const out = new Map();
-// Anna is not understood on these; another voice is.
-const CLEARER = { 'нос': 'olga', 'э': 'olga', 'ю': 'dmitriy' };
+// Anna (Emma for English) is not understood on these; another voice is.
+const CLEARER = { 'нос': 'olga', 'э': 'olga', 'ю': 'dmitriy', 'е': 'dmitriy', 'ё': 'dmitriy', 'ы': 'olga', 'ща': 'olga', 'въезд': 'olga', 'измене́ние': 'olga', 'полива́ть': 'olga', 'свёкор': 'olga', 'peas': 'sara' };
 const add = (key, lang, voice, text) => out.set(key, { key, lang, voice: (!key.includes('|') && CLEARER[text]) || voice, text });
 const say = (lang, voice, text) => add(`${voice}|${text}`, lang, voice, text);
 

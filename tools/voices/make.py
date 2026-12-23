@@ -47,6 +47,8 @@ def hear(x, sr, voice, lang):  # a lone short word is often taken for another la
     if (voice, lang) not in intro: intro[voice, lang] = speak(INTRO[lang], voice, lang, 14)[0]
     h = recognize(np.concatenate([intro[voice, lang], np.zeros(int(sr * .3), np.float32), x]), sr); m = re.match(r'.*?(рус+ки|english)\W*', h, re.I | re.S)
     return h[m.end():] if m else h
+# spoken as written here, because the voice slurs the real spelling
+SPELL = {'въезд': 'вье́зд', 'подъе́зд': 'подье́зд', 'и́щет': 'и́щщет', 'свёкор': 'свё́кор', 'ё': 'йо', 'е': 'йэ', 'ы': 'ы-ы', 'ща': 'щя', 'измене́ние': 'изменение', 'comb': 'kohm', 'pear': 'pair'}
 def speak(text, voice, lang, steps):
     g = so.GenerationConfig(); g.sid, g.speed = VOICES[voice]; g.num_steps = steps; g.extra['lang'] = lang
     r = tts.generate(text, g); x = np.array(r.samples, np.float32); on = np.where(np.abs(x) > .01)[0]
@@ -58,7 +60,7 @@ def speak(text, voice, lang, steps):
 todo = list({name(c): c for c in clips}.items()); log = open(os.path.join(HERE, f'scores-{shard}.jsonl'), 'a')
 for n, c in todo[shard::shards]:
     if os.path.exists(f'{OUT}/{n}.mp3'): continue
-    text = c['text'] if re.search(r'[.!?»]$', c['text']) else c['text'] + '.'
+    text = SPELL.get(c['text'], c['text']); text = text if re.search(r'[.!?»]$', text) else text + '.'
     best = (-1, None, '', 0)
     for i in range(8):
         x, sr = speak(text if i < 6 else text.replace('\u0301', ''), c['voice'], c['lang'], 12 + 2 * (i % 5))
