@@ -8,7 +8,6 @@ const clips = JSON.parse(fs.readFileSync('tools/voices/clips.json')), map = JSON
 const silent = clips.filter((c) => !map[c.key] || !(fs.statSync(`public/audio/v/${map[c.key]}.mp3`, { throwIfNoEntry: false })?.size > 1000));
 if (!process.env.NO_VOICE) assert.equal(silent.length, 0, `no voice: ${silent.slice(0, 5).map((c) => c.key)}`);
 const { surahs } = await load('quranSurahs'), { nahv } = await load('nahv'), { kidTasks, kidThemes, kidWords, stories } = await load('kids'), { texts, placement } = await load('reading');
-for (const n of nahv) for (const [s, a, w] of n.refs) assert.ok(surahs.find((x) => x.id === s)?.ayahs.find((x) => x.n === a)?.words[w - 1], `${n.id} ${s}:${a}:${w}`);
 const ids = new Set(kidWords.map((w) => w.id)); assert.equal(ids.size, kidWords.length);
 for (const t of kidTasks) for (const x of [t.answer, ...t.others]) assert.ok(ids.has(x), x);
 for (const s of stories) for (const c of s.scenes) assert.ok(c.pic.includes(c.tap), `${s.id}: ${c.text}`);
@@ -36,4 +35,30 @@ const { enDecks, enWords } = await load('englishVocab'), { ruDecks, ruWords } = 
 for (const [words, decks] of [[enWords, enDecks], [ruWords, ruDecks]]) { const t = new Set(decks.map((x) => x.id)); for (const w of words) assert.ok(t.has(w.deck), w.id); assert.equal(new Set(words.map((w) => w.id)).size, words.length); assert.ok(decks.every((x) => x.level)); }
 for (const w of [...enWords, ...ruWords]) assert.ok(w.example && w.exampleUz && w.uz, w.id);
 for (const w of ruWords) for (const x of `${w.term} ${w.example}`.split(/[^а-яё\u0301]+/i)) assert.ok((x.match(/\u0301/g) ?? []).length < 2, `${w.id}: two stress marks in ${x}`);
+// The path to C1: 40 episodes a language, every task answerable, every word met in its own sentence.
+const { parsePath, parsePhrases, fits } = await load('path/parse');
+for (const l of ['en', 'ru']) {
+  const us = parsePath(l, (await load(`path/${l}`)).default), ps = parsePhrases(l, (await load(`path/${l}Phrases`)).default);
+  assert.deepEqual(us.map((u) => u.level), [...us].sort((a, b) => a.level.localeCompare(b.level)).map((u) => u.level)); assert.equal(us.length, 40);
+  for (const u of us) {
+    assert.ok(u.can && u.pic && u.speak && u.write.model && u.grammar.title && u.grammar.body.length > 1 && u.words.length >= 6, u.id);
+    assert.equal(u.grammar.tasks.length, 4, u.id); assert.equal(u.qs.length, 2, u.id);
+    for (const a of [...u.grammar.tasks, ...u.qs]) assert.equal(new Set(a.o).size, 3, `${u.id}: ${a.q}`);
+    for (const w of u.words) assert.ok(w.example && (w.at !== undefined || fits(w.term, w.example) >= .3), `${u.id}: ${w.term} is not in its sentence`);
+    assert.ok(u.lines.filter((x) => x.text.split(' ').length >= 3).length >= 4, `${u.id}: too few sentences to build and say`);
+    if (l === 'ru') for (const x of [...u.lines.map((x) => x.text), ...u.words.map((w) => w.term)]) for (const w of x.split(/[^а-яё\u0301]+/i)) assert.ok((w.match(/\u0301/g) ?? []).length < 2, `${u.id}: ${w}`);
+  }
+  const all = [...us, ...ps].flatMap((x) => x.words.map((w) => w.id)); assert.equal(new Set(all).size, all.length, `${l}: one card id twice`);
+}
+// The Qur'an path: every example word shows the rule its lesson teaches.
+const { read: book, notes } = await load('quran/read'), { lemmas, ayahs: extra, same, total } = await load('quran/words'), { quranWords } = await load('quranVocab');
+const at = (s, a, w) => book.find((x) => x[0] === s)?.[1][a - 1]?.[1][w - 1], seen = (x) => `${notes[x[1]]} | ${lemmas[x[2]]?.[2] ?? ''} | ${lemmas[x[2]]?.[1] ?? ''}`;
+for (const n of nahv) {
+  for (const r of n.refs) assert.ok(at(...r) || surahs.find((x) => x.id === r[0])?.ayahs.find((x) => x.n === r[1])?.words[r[2] - 1], `${n.id} ${r}`);
+  if (n.find) assert.ok(n.ask && n.refs.filter((r) => n.find.test(seen(at(...r)))).length >= 1 && book.flatMap(([, ay]) => ay.flatMap(([, ws]) => ws)).filter((x) => n.find.test(seen(x))).length >= 10, `${n.id}: no such words`);
+}
+for (const [f, g, , , s, a, w] of lemmas) if (f) { assert.ok(g && (extra[`${s}:${a}`] ? extra[`${s}:${a}`][0].split(' ')[w - 1] : at(s, a, w)?.[0]) === f, `${s}:${a}:${w} ${f}`); }
+for (const [, ay] of book) for (const [uz, ws] of ay) { assert.ok(uz.length > 2 && !/[()\u0400-\u04ff]/.test(uz), uz); for (const x of ws) assert.ok(notes[x[1]] !== undefined && x.slice(2).every((i) => lemmas[i][0])); }
+for (const id of Object.keys(same)) assert.ok(quranWords.some((w) => w.id === id), id);
+console.log(`Qur'an words cover ${Math.round(lemmas.reduce((n, x) => n + (x[0] ? x[3] : 0), 0) / total * 100)}% of the text`);
 console.log(`OK: ${clips.length} voiced items, ${kidWords.length} child words, ${nahv.length} nahv lessons`);

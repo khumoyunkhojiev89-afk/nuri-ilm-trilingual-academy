@@ -80,7 +80,7 @@ export default function Steps({ lang }: { lang: 'ar' | 'ru' }) {
     <div className="space-y-3">
       <div className="flex flex-wrap gap-2">{all.map((s) => <button key={s.id} aria-label={t(s.title)} aria-pressed={s.id === id} className={`chip ${s.id === id ? 'chip-on' : ''}`} onClick={() => go(s.id)}>{s.id}{read.includes(key(s.id)) && ' ✓'}</button>)}</div>
       {end ? <div className="card text-center space-y-3"><p className="text-xl font-bold">{t('Barakalla! Dars tugadi.')} ✓</p>{i + 1 < all.length ? <button className="btn" onClick={() => go(all[i + 1].id)}>{t('Keyingi dars')}: {t(all[i + 1].title)}</button> : <p>{t(lang === 'ar' ? "Endi Qur'onni so'zma-so'z o'qiy olasiz. Keyingisi: Nahv." : "Endi ruscha so'zlarni o'qiy olasiz.")}</p>}</div>
-        : drill ? <Drill key={id} make={() => (a ? arQuiz(a) : ruQuiz(r!))} onDone={() => { finish(key(id)); mark(lang === 'ar' ? 'quran' : 'speak'); setEnd(true); }} />
+        : drill ? <Drill key={id} make={() => (a ? arQuiz(a) : ruQuiz(r!))} onDone={() => { finish(key(id)); mark(lang === 'ar' ? 'quran' : 'path'); setEnd(true); }} />
           : <>
             <div className="card space-y-2"><h2 className="font-bold text-lg">{id}. {t(all[i].title)}</h2>{(a ? a.body : [r!.body]).map((b) => <p key={b}>{t(b)}</p>)}</div>
             {a?.letters && [...a.letters].map((c) => { const l = L(c), w = letterWords[letters.indexOf(l)]; return (

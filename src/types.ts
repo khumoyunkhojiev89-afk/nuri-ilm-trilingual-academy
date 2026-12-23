@@ -172,6 +172,11 @@ export interface AppState {
   miss: Record<string, number>; // card id -> wrong answers not yet corrected
   exams: { track: string; level: string; score: number; date: string }[];
   read: string[];        // finished texts and lessons
-  done: { d: string; ids: string[] }; // parts of today's plan that are finished
+  done: { d: string; ids: string[]; n?: number }; // parts of today's plan that are finished; n = cards reviewed today
   newDay: string; // last day the daily new words were added
+  focus: string;         // language that gets the daily story: 'en', 'ru' or '' = in turns
+  step: Record<string, number>;  // episode id -> steps finished
+  notes: Record<string, string>; // episode id -> what she wrote
+  mins: Record<string, number>;  // track -> minutes of films, books and talks outside the app
+  own: { id: string; track: 'en' | 'ru' | 'ar'; term: string; uz: string }[]; // words she met outside the app
 }

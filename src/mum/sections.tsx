@@ -1,15 +1,20 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { buddy, type Lang } from '../data/kids';
 import { nahv } from '../data/nahv';
 import { quranWords } from '../data/quranVocab';
-import { surahs } from '../data/quranSurahs';
 import { placement, texts, writingPrompts, type Text } from '../data/reading';
 import { enWords } from '../data/englishVocab';
-import { cardById, cards, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
-import { play, playAyah, playUrl, playWord, say } from '../lib/audio';
-import { cancelRecord, record } from '../lib/recorder';
+import { cardOf, cards, hasSound, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
+import { playAyah, playWord, say } from '../lib/audio';
+import Shadow from '../components/Shadow';
+import Choice from '../components/Choice';
+import Reader, { Meter, nextSurah } from './Reader';
+import SurahLab from '../components/SurahLab';
+import { ayah, drill, NAMES, qword } from '../lib/quran';
+import { mainLang } from './Path';
+import { nextUnit, STEPS } from '../lib/path';
 import { dueCount } from '../lib/sm2';
-import { addCard, addXp, getState, isDone, mark, noteAnswer, patch, toggleIn, useApp } from '../lib/store';
+import { addCard, addXp, doneToday, getState, isDone, mark, noteAnswer, patch, toggleIn, useApp } from '../lib/store';
 import { today } from '../lib/store';
 import { langOfDay, wordOfDay } from '../lib/kidStore';
 import Steps, { nextAr, nextRu } from '../components/Steps';
@@ -26,31 +31,36 @@ const LANGS: [Lang, string][] = [['en', 'Ingliz tili'], ['ru', 'Rus tili']];
 const main = { en: 'emma', ru: 'anna' };
 const PRAISE = "To'g'ri!";
 
+const ENOUGH = 30; // reviews that are enough for one day
 /** She reads Arabic words only after she knows the letters and vowels. */
 const canReadAr = (read: string[]) => read.includes('ar0:10');
 export function Today({ go }: { go: Go }) {
   const t = useT();
   const s = useApp();
-  const due = dueCount(s.srs), lang = langOfDay();
+  const due = dueCount(s.srs), lang = mainLang(), enough = (doneToday().n ?? 0) >= ENOUGH;
   const ar = nextAr(), nextNahv = nahv.find((n) => !s.read.includes('nahv:' + n.id));
-  const letters = lang === 'ru' ? nextRu() : undefined;
+  const letters = lang === 'ru' ? nextRu() : undefined, u = nextUnit(lang, s.read, s.level[lang]), at = u ? s.step[u.id] ?? 0 : 0;
+  // Away for more than three days: no pile of debts, a short way back in.
+  const [away] = useState(() => { const x = getState().lastActive; return !!x && x < new Date(Date.now() - 4 * 864e5).toLocaleDateString('sv-SE'); });
   const { w, lang: wl } = wordOfDay();
   const started = s.newDay === today();
   const start = () => {
     if (!started) {
-      for (const c of nextNew(lang, s.srs, 6, s.level[lang])) addCard({ id: c.id, track: lang });
-      if (canReadAr(s.read)) for (const c of nextNew('ar', s.srs, 3)) addCard({ id: c.id, track: 'ar' });
+      if (!away) {
+        for (const c of nextNew(lang, s.srs, 6, s.level[lang])) addCard({ id: c.id, track: lang });
+        if (canReadAr(s.read)) for (const c of nextNew('ar', s.srs, 4)) addCard({ id: c.id, track: 'ar' });
+      }
       patch({ newDay: today() });
     }
     go('words');
   };
+  const surah = new Date().getDate() % 2 === 0 || !nextNahv; // grammar and reading take turns
   const plan: { id: string; a: string; b: string; ok: boolean; f: () => void }[] = [
-    { id: 'words', a: `So'zlar: ${trackName[lang]}`, b: due ? `${due} ta karta kutmoqda, 6 daqiqa` : started ? "Bugungi so'zlar tugadi" : "6 ta yangi so'z va takrorlash, 6 daqiqa", ok: started && !due, f: start },
+    { id: 'words', a: `So'zlar: ${trackName[lang]}`, b: started && (enough || isDone('words')) ? 'Bugunga yetarli takrorladingiz' : due ? `${due} ta karta kutmoqda${due > ENOUGH ? `, bugunga ${ENOUGH} tasi yetarli` : ''}, 6 daqiqa` : started ? "Bugungi so'zlar tugadi" : away ? 'Faqat takrorlash, 5 daqiqa' : "6 ta yangi so'z va takrorlash, 6 daqiqa", ok: started && (!due || enough || isDone('words')), f: start },
+    letters ? { id: 'path', a: `Rus harflari: ${letters.title}`, b: "Avval harflar, keyin hikoya. 6 daqiqa", ok: isDone('path'), f: () => go('ruletters') }
+      : { id: 'path', a: u ? `Hikoya, ${u.n}-qism: ${u.title}` : "Hikoya tugagan: kitob yoki film", b: u ? `${trackName[lang]}, ${u.level}. ${at ? `${at}/${STEPS.length} bosqich tayyor` : 'Tinglash, so\'z, o\'qish'}, 10 daqiqa` : trackName[lang], ok: isDone('path'), f: () => go('path') },
     ar ? { id: 'quran', a: `Qur'on: ${ar.id}-dars. ${ar.title}`, b: "Arab harflari noldan, 7 daqiqa", ok: isDone('quran'), f: () => go('letters') }
-      : { id: 'quran', a: nextNahv ? `Nahv: ${nextNahv.title}` : "Qur'on o'qish", b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go(nextNahv ? 'nahv' : 'quran') },
-    { id: 'listen', a: "Tinglash: 8 ta so'z", b: `${trackName[lang]}, 3 daqiqa`, ok: isDone('listen'), f: () => go('listen') },
-    letters ? { id: 'speak', a: `Rus harflari: ${letters.title}`, b: "Eshiting, o'qing, ovoz chiqarib ayting, 4 daqiqa", ok: isDone('speak'), f: () => go('ruletters') }
-      : { id: 'speak', a: 'Gapirish: 5 ta gap', b: 'Eshiting, qaytaring, solishtiring, 4 daqiqa', ok: isDone('speak'), f: () => go('speak') },
+      : { id: 'quran', a: surah ? `Qur'on o'qish: ${NAMES[nextSurah(s.read)][0]} surasi` : `Nahv: ${nextNahv!.title}`, b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go(surah ? 'quran' : 'nahv') },
   ];
   const left = plan.filter((p) => !p.ok).length;
   return (
@@ -58,8 +68,10 @@ export function Today({ go }: { go: Go }) {
       <div className="card">
         <div className="flex justify-between font-semibold"><span>{left ? `${t('Bugungi reja')}: ${plan.length - left} / ${plan.length}` : t('Bugungi reja bajarildi. Barakalla! 🌙')}</span><span>{s.todayXp} XP · 🔥 {s.streak}</span></div>
         <div className="h-3 rounded-full bg-emerald-soft mt-2 overflow-hidden" role="progressbar" aria-valuenow={plan.length - left} aria-valuemin={0} aria-valuemax={plan.length} aria-label={t('Bugungi reja')}><div className="h-full bg-gold" style={{ width: `${((plan.length - left) / plan.length) * 100}%` }} /></div>
-        <p className="text-sm text-ink/70 mt-2">{t("Jami 20 daqiqa. Ketma-ket ikki kun dam olsangiz ham seriya uzilmaydi.")}</p>
+        <p className="text-sm text-ink/70 mt-2">{t("Jami 25 daqiqa. Ketma-ket ikki kun dam olsangiz ham seriya uzilmaydi.")}</p>
       </div>
+      {away && <div className="card border-gold bg-gold-soft"><b>🌷 {t('Qaytganingiz zo\'r!')}</b><p className="text-sm">{t("Tanaffus oddiy narsa, hech narsa yo'qolmadi. Bugun yangi so'z yo'q: bir necha kartani takrorlang va hikoyaning oxirgi qismini tinglang.")}</p></div>}
+      <Meter />
       {new Date().getDay() === 5 && <button className="card w-full text-left border-gold bg-gold-soft" onClick={() => go('week')}><b>📅 {t('Juma: haftalik sharh')}</b><br /><span className="text-sm">{t("Bu hafta nimani o'rgandingiz, eng qiyin 10 so'z va qisqa test.")}</span></button>}
       {plan.map((p, i) => <button key={p.id} onClick={p.f} className={`card w-full flex items-center gap-4 text-left active:scale-[.99] ${p.ok ? 'opacity-70' : ''}`}><span aria-label={p.ok ? t('Bajarildi') : `${i + 1}`} className={`w-10 h-10 shrink-0 rounded-full font-bold grid place-items-center ${p.ok ? 'bg-gold text-ink' : 'bg-emerald text-white'}`}>{p.ok ? '✓' : i + 1}</span><span><b>{t(p.a)}</b><br /><span className="text-sm text-ink/70">{t(p.b)}</span></span></button>)}
       <div className="card flex items-center gap-4"><span className="text-5xl">{w.pic}</span><span className="flex-1"><span className="text-sm text-ink/70">{t('Kun so\'zi: bugun bolangiz ham shu so\'zni eshitadi')}</span><br /><b className="text-xl">{w[wl]}</b> · {t(w.uz)}</span><button className="btn-ghost" aria-label={t('Tinglash')} onClick={() => void say(buddy[wl].voice, w[wl])}>🔊</button></div>
@@ -87,7 +99,7 @@ function ListenWords() {
         : <div className="card text-center space-y-4"><p className="text-sm text-ink/60">{i + 1} / {qs.length}</p>
           <div className="flex justify-center gap-2"><button className="btn text-xl" onClick={() => void playCard(q.c)}>🔊 {t('Tinglash')}</button><button className="btn-ghost" aria-label={t('Sekin tinglash')} onClick={() => void playCard(q.c, true)}>🐢</button></div>
           <div className="grid gap-2">{q.options.map((o) => <button key={o} disabled={!!got} className={`btn-ghost ${got && o === q.c.back ? '!bg-emerald-soft !border-emerald' : ''} ${got === o && o !== q.c.back ? '!bg-red-100 !border-red-500' : ''}`} onClick={() => pick(o)}>{t(o)}</button>)}</div>
-          {got && <div role="status" className="flex justify-between items-center"><b className="text-xl">{q.c.front} <span className="text-sm font-normal text-ink/60">[{t(q.c.phon)}]</span></b><button className="btn" onClick={() => { if (i + 1 === qs.length) mark('listen'); setGot(undefined); setI(i + 1); }}>{t('Keyingi')}</button></div>}</div>}
+          {got && <div role="status" className="flex justify-between items-center"><b className="text-xl">{q.c.front} {q.c.phon && <span className="text-sm font-normal text-ink/60">[{t(q.c.phon)}]</span>}</b><button className="btn" onClick={() => { if (i + 1 === qs.length) mark('listen'); setGot(undefined); setI(i + 1); }}>{t('Keyingi')}</button></div>}</div>}
     </div>
   );
 }
@@ -96,10 +108,10 @@ export function Week() {
   const t = useT();
   const s = useApp();
   const from = new Date(Date.now() - 6 * 864e5).toLocaleDateString('sv-SE');
-  const fresh = Object.values(s.srs).filter((c) => (c.at ?? '') >= from).map((c) => cardById.get(c.id)).filter((c): c is Card => !!c);
-  const weak = Object.values(s.srs).filter((c) => s.miss[c.id] || c.ease < 2.5).sort((a, b) => (s.miss[b.id] ?? 0) - (s.miss[a.id] ?? 0) || a.ease - b.ease).slice(0, 10).map((c) => cardById.get(c.id)).filter((c): c is Card => !!c);
+  const fresh = Object.values(s.srs).filter((c) => (c.at ?? '') >= from).map((c) => cardOf(c.id)).filter((c): c is Card => !!c);
+  const weak = Object.values(s.srs).filter((c) => s.miss[c.id] || c.ease < 2.5).sort((a, b) => (s.miss[b.id] ?? 0) - (s.miss[a.id] ?? 0) || a.ease - b.ease).slice(0, 10).map((c) => cardOf(c.id)).filter((c): c is Card => !!c);
   const [qs, setQs] = useState<ReturnType<typeof quizOf>>();
-  const list = (ws: Card[]) => ws.map((c) => <div key={c.id} className="flex justify-between items-center border-t py-1"><span><b className={c.track === 'ar' ? 'ar text-2xl' : ''}>{c.front}</b> — {t(c.back)}</span><SpeakBtn small slow={false} onPlay={() => void playCard(c)} /></div>);
+  const list = (ws: Card[]) => ws.map((c) => <div key={c.id} className="flex justify-between items-center border-t py-1"><span><b className={c.track === 'ar' ? 'ar text-2xl' : ''}>{c.front}</b> — {t(c.back)}</span>{hasSound(c) && <SpeakBtn small slow={false} onPlay={() => void playCard(c)} />}</div>);
   if (qs) return <Exam key={qs[0].c.id} qs={qs} track="week" onDone={() => setQs(undefined)} />;
   const pool = [...new Set([...weak, ...fresh])];
   return (
@@ -243,47 +255,51 @@ export function Speaking() {
   const t = useT();
   const [l, setL] = useState<Lang>(langOfDay);
   // Sentences with the words she is learning now; at zero, the first ones of the course.
-  const list = useMemo(() => { const s = getState(), mine = shuffle(cards[l].filter((c) => s.srs[c.id])).slice(0, 5); return [...mine, ...nextNew(l, s.srs, 5 - mine.length, s.level[l])].map((c) => ({ src: c.example, uz: c.exampleUz, k: c.exKey! })); }, [l]);
+  const list = useMemo(() => { const s = getState(), mine = shuffle(cards[l].filter((c) => s.srs[c.id] && c.exKey)).slice(0, 5); return [...mine, ...nextNew(l, s.srs, 200, s.level[l]).filter((c) => c.exKey).slice(0, 5 - mine.length)].map((c) => ({ src: c.example, uz: c.exampleUz, k: c.exKey! })); }, [l]);
   const [i, setI] = useState(0);
-  const [rec, setRec] = useState<null | (() => Promise<Blob>)>(null);
-  const [mine, setMine] = useState<string>();
-  const [err, setErr] = useState(false);
   const x = list[i];
-  useEffect(() => cancelRecord, []);
-  const mic = async () => {
-    if (rec) { const b = await rec(); setRec(null); if (mine) URL.revokeObjectURL(mine); setMine(URL.createObjectURL(b)); return; }
-    try { const s = await record(); setRec(() => s); setErr(false); } catch { setErr(true); }
-  };
   return (
     <div className="space-y-3">
-      <SubTabs items={LANGS} value={l} onChange={(v) => { cancelRecord(); setRec(null); setL(v); setI(0); setMine(undefined); }} />
+      <SubTabs items={LANGS} value={l} onChange={(v) => { setL(v); setI(0); }} />
       {!x ? <div className="card text-center space-y-2"><p className="font-bold">{t('Barakalla! 5 ta gap aytdingiz.')}</p><button className="btn" onClick={() => setI(0)}>{t('Yana')}</button></div> : (
         <div className="card text-center space-y-4">
-          <p className="text-sm text-ink/60">{i + 1} / 5</p><p className="text-2xl font-bold">{x.src}</p><p>{t(x.uz)}</p>
-          <div className="flex justify-center gap-2 flex-wrap"><SpeakBtn k={x.k} /><button className={`btn ${rec ? '!bg-red-700' : ''}`} onClick={() => void mic()}>{rec ? `⏹ ${t("To'xtatish")}` : `🎤 ${t('Yozish')}`}</button>{mine && <button className="btn-ghost" onClick={async () => { if (await play(x.k)) await playUrl(mine); }}>⚖️ {t('Solishtirish')}</button>}</div>
-          {err && <p role="alert" className="text-sm text-red-700">{t("Mikrofonga ruxsat berilmadi. Brauzer sozlamasida yoqing yoki ovoz chiqarib qaytaring.")}</p>}
-          <button className="btn-ghost" onClick={() => { cancelRecord(); setRec(null); setMine(undefined); addXp(3); if (i === 4) mark('speak'); setI(i + 1); }}>{t('Keyingi')} →</button>
+          <p className="text-sm text-ink/60">{i + 1} / 5</p><Shadow key={l + i} src={x.src} uz={x.uz} k={x.k} />
+          <button className="btn-ghost" onClick={() => { addXp(3); if (i === 4) mark('speak'); setI(i + 1); }}>{t('Keyingi')} →</button>
         </div>
       )}
     </div>
   );
 }
 
+export function Quran() {
+  const { read } = useApp();
+  const [v, setV] = useState<'read' | 'short'>(canReadAr(read) ? 'read' : 'short');
+  return <div><SubTabs items={[['read', "O'qish: 44 sura"], ['short', 'Qisqa suralar, talaffuz bilan']]} value={v} onChange={setV} />{v === 'read' ? <Reader /> : <SurahLab />}</div>;
+}
 export function Roots() {
   const t = useT();
   const groups = useMemo(() => { const m = new Map<string, typeof quranWords>(); for (const w of quranWords) if (w.root.length > 2) m.set(w.root, [...(m.get(w.root) ?? []), w]); return [...m].filter(([, v]) => v.length > 1); }, []);
   return <div className="space-y-3"><p className="text-sm text-ink/70">{t("Arab so'zlari odatda uch harfli ildizdan yasaladi. Bitta ildizni bilsangiz, bir oila so'zni taniysiz.")}</p>{groups.map(([r, ws]) => <div key={r} className="card"><h2 className="ar text-3xl text-emerald">{r}</h2>{ws.map((w) => <div key={w.id} className="flex items-center justify-between border-t py-1"><span><span className="ar text-2xl">{w.ar}</span> — {t(w.uz)} <span className="text-xs text-ink/60">{w.verse.surah}:{w.verse.ayah}</span></span><SpeakBtn small slow={false} onPlay={() => void playAyah(w.verse.surah, w.verse.ayah)} /></div>)}</div>)}</div>;
 }
+/** Finds the rule among real words of the Qur'an, five times. */
+function Drill({ n, onDone }: { n: (typeof nahv)[number]; onDone: () => void }) {
+  const t = useT();
+  const items = useMemo(() => Array.from({ length: 5 }, () => drill(n)).map(({ right, words }) => ({ q: <>{t("Toping")}: {t(n.ask!)}</>, ar: true, o: [right.ar, ...words.filter((w) => w !== right).map((w) => w.ar)], why: `${right.uz} · ${right.note} (${right.s}:${right.a})` })), []); // eslint-disable-line react-hooks/exhaustive-deps
+  const [score, setScore] = useState<number>();
+  return score === undefined ? <Choice items={items} onDone={(r) => { addXp(r * 2); setScore(r); }} /> : <div role="status" className="card flex justify-between items-center"><b>{t('Mashq')}: {score} / 5</b><button className="btn-ghost" onClick={onDone}>{t('Yana mashq')}</button></div>;
+}
 export function Nahv() {
   const t = useT();
   const { read } = useApp();
   const [i, setI] = useState(() => Math.max(0, nahv.findIndex((n) => !read.includes('nahv:' + n.id))));
+  const [round, setRound] = useState(0);
   const n = nahv[i], done = read.includes('nahv:' + n.id);
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap gap-2">{nahv.map((x, k) => <button key={x.id} className={`chip ${k === i ? 'chip-on' : ''}`} onClick={() => setI(k)}>{k + 1}{read.includes('nahv:' + x.id) && ' ✓'}</button>)}</div>
+      <div className="flex flex-wrap gap-2">{nahv.map((x, k) => <button key={x.id} className={`chip ${k === i ? 'chip-on' : ''}`} onClick={() => setI(k)}>{x.level && x.level !== nahv[k - 1]?.level && <b>{x.level} · </b>}{k + 1}{read.includes('nahv:' + x.id) && ' ✓'}</button>)}</div>
       <div className="card space-y-2"><h2 className="font-bold text-lg">{t(n.title)}</h2>{n.body.map((b) => <p key={b}>{t(b)}</p>)}</div>
-      {n.refs.map(([s, a, w]) => { const ay = surahs.find((x) => x.id === s)!.ayahs.find((x) => x.n === a)!; const W = ay.words[w - 1]; return <div key={`${s}:${a}:${w}`} className="card flex items-center justify-between gap-3"><div><span className="ar text-3xl">{W.ar}</span> — <b>{t(W.uz)}</b><p className="ar text-lg text-ink/70">{ay.words.length > 14 ? `${s}:${a}` : ay.words.map((x) => x.ar).join(' ')}</p></div><span className="flex gap-1"><button aria-label={t("So'zni tinglash")} className="btn-ghost" onClick={() => void playWord(s, a, w)}>🔊</button><button aria-label={t('Oyatni tinglash')} className="btn-ghost" onClick={() => void playAyah(s, a)}>📖</button></span></div>; })}
+      {n.refs.map(([s, a, w]) => { const W = qword(s, a, w)!, ay = ayah(s, a)!.ar; return <div key={`${s}:${a}:${w}`} className="card flex items-center justify-between gap-3"><div><span className="ar text-3xl">{W.ar}</span> — <b>{t(W.uz)}</b><p className="text-xs text-ink/60">{t(W.note)}</p><p className="ar text-lg text-ink/70">{ay.split(' ').length > 14 ? `${s}:${a}` : ay}</p></div><span className="flex gap-1"><button aria-label={t("So'zni tinglash")} className="btn-ghost" onClick={() => void playWord(s, a, w)}>🔊</button><button aria-label={t('Oyatni tinglash')} className="btn-ghost" onClick={() => void playAyah(s, a)}>📖</button></span></div>; })}
+      {n.find && <Drill key={n.id + round} n={n} onDone={() => setRound(round + 1)} />}
       <button className={done ? 'btn-ghost' : 'btn'} onClick={() => { if (!done) { toggleIn('read', 'nahv:' + n.id); addXp(15); mark('quran'); } setI(Math.min(nahv.length - 1, i + 1)); }}>{done ? t('Keyingi') : t('Tushundim, keyingisi')}</button>
     </div>
   );
@@ -307,13 +323,13 @@ export function Exams() {
   const t = useT();
   const s = useApp();
   const [qs, setQs] = useState<{ tr: Track; list: ReturnType<typeof quizOf> }>();
-  const wrong = Object.entries(s.miss).sort((a, b) => b[1] - a[1]).map(([id]) => cardById.get(id)).filter((c): c is Card => !!c);
+  const wrong = Object.entries(s.miss).sort((a, b) => b[1] - a[1]).map(([id]) => cardOf(id)).filter((c): c is Card => !!c);
   if (qs) return <Exam qs={qs.list} track={qs.tr} onDone={() => setQs(undefined)} />;
   const pool = (tr: Track) => { const mine = cards[tr].filter((c) => s.srs[c.id]); return mine.length >= EXAM_N ? mine : [...mine, ...nextNew(tr, s.srs, EXAM_N - mine.length, tr === 'ar' ? undefined : s.level[tr])]; }; // words she has met, not all 800
   return (
     <div className="space-y-4">
       <div className="card space-y-2"><h2 className="font-bold">{t("So'z imtihoni")}: {EXAM_N} {t('savol')}</h2><div className="flex flex-wrap gap-2">{(['en', 'ru', 'ar'] as Track[]).map((tr) => <button key={tr} className="btn" onClick={() => setQs({ tr, list: quizOf(pool(tr), EXAM_N) })}>{t(trackName[tr])}</button>)}</div>{s.exams.slice(0, 5).map((e, k) => <p key={k} className="text-sm">{e.date} · {t(trackName[e.track as Track] ?? 'Haftalik test')} · <b>{e.score}%</b></p>)}</div>
-      <div className="card"><h2 className="font-bold">{t('Xatolarim')} ({wrong.length})</h2>{wrong.length ? wrong.slice(0, 30).map((c) => <div key={c.id} className="flex justify-between items-center border-t py-1"><span><b className={c.track === 'ar' ? 'ar text-2xl' : ''}>{c.front}</b> — {t(c.back)}</span><SpeakBtn small slow={false} onPlay={() => void playCard(c)} /></div>) : <p className="text-sm text-ink/70">{t("Hozircha xato yo'q. Viktorina va imtihondagi xatolar shu yerga tushadi.")}</p>}</div>
+      <div className="card"><h2 className="font-bold">{t('Xatolarim')} ({wrong.length})</h2>{wrong.length ? wrong.slice(0, 30).map((c) => <div key={c.id} className="flex justify-between items-center border-t py-1"><span><b className={c.track === 'ar' ? 'ar text-2xl' : ''}>{c.front}</b> — {t(c.back)}</span>{hasSound(c) && <SpeakBtn small slow={false} onPlay={() => void playCard(c)} />}</div>) : <p className="text-sm text-ink/70">{t("Hozircha xato yo'q. Viktorina va imtihondagi xatolar shu yerga tushadi.")}</p>}</div>
     </div>
   );
 }

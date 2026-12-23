@@ -32,5 +32,8 @@ for (const c of K.chants) for (const x of c.lines) say(c.lang, K.buddy[c.lang].v
 for (const m of K.missions) say(m.lang, K.buddy[m.lang].voice, m.phrase);
 for (const p of K.mumPhrases) for (const [t] of p.rows) say(p.lang, main[p.lang], t);
 for (const t of T.texts) for (const [x] of t.lines) say(t.lang, main[t.lang], x);
+const { parsePath, parsePhrases, MAIN } = await load('path/parse');
+for (const l of ['en', 'ru']) for (const k of parsePhrases(l, (await load(`path/${l}Phrases`)).default)) for (const w of k.words) say(l, MAIN[l], w.term);
+for (const l of ['en', 'ru']) for (const u of parsePath(l, (await load(`path/${l}`)).default)) { for (const x of u.lines) say(l, x.voice, x.text); for (const w of u.words) say(l, MAIN[l], w.term); }
 fs.writeFileSync(new URL('./clips.json', import.meta.url), JSON.stringify([...out.values()]));
 console.log(out.size, 'keys,', new Set([...out.values()].map((c) => c.voice + c.text)).size, 'unique clips');
