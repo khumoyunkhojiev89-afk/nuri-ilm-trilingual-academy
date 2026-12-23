@@ -18,6 +18,9 @@ let live: MediaStream | undefined, turn = 0;
 /** Turns the microphone off, also when the permission question is still open. */
 export function cancelRecord() { turn++; live?.getTracks().forEach((t) => t.stop()); live = undefined; }
 
+/** True when she only moved on before the microphone opened: that is no microphone problem. */
+export const cancelled = (e: unknown) => e instanceof Error && e.message === 'cancelled';
+
 /** Starts recording; call the returned function to stop and get the sound. Throws when there is no microphone or permission. */
 export async function record(): Promise<() => Promise<Blob>> {
   cancelRecord(); stopAll();

@@ -16,7 +16,7 @@ export function toCyr(s: string, keep?: Set<string>): string {
   let out = s;
   for (const [re, to] of map) out = out.replace(re, to);
   // "e" at word start is "э"
-  out = out.replace(/(^|[^а-яёўқғҳA-Za-z'])e/g, '$1э').replace(/(^|[^а-яёўқғҳA-Za-z'])E/g, '$1Э');
+  out = out.replace(/(^|[^а-яёўқғҳА-ЯЁЎҚҒҲA-Za-z'])e/g, '$1э').replace(/(^|[^а-яёўқғҳА-ЯЁЎҚҒҲA-Za-z'])E/g, '$1Э');
   return out.replace(/[a-z'’ʼ]/gi, (ch) => {
     const lo = ch.toLowerCase();
     const r = single[lo];

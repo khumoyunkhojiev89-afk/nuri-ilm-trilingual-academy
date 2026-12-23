@@ -5,7 +5,7 @@ import { ruAlphabet } from '../data/russianData';
 import { surahs } from '../data/quranSurahs';
 import { letterWords } from '../lib/letters';
 import { playAyah, playUrl, playWord, say } from '../lib/audio';
-import { cancelRecord, record } from '../lib/recorder';
+import { cancelled, cancelRecord, record } from '../lib/recorder';
 import { dueWords, gameWords, gradeWord, kid, newPace, newWords, saw, setKid, useKid, wordOfDay } from '../lib/kidStore';
 import { Emo, Emos, Hero, split } from './Hero';
 import { Buddy, Center, Dots, Finish, Next, Pic, PickLang, playPrompt, shuffle, tryAgain, useOnce, useScene, useWin, wait } from './parts';
@@ -289,7 +289,7 @@ export function Speak({ lang, onDone }: Act) {
   if (!w) return <Finish stars={2} onDone={onDone} />;
   const mic = async () => {
     if (rec) { const b = await rec(); setRec(null); const u = URL.createObjectURL(b); setMine(u); if (await sayW(w, l)) await playUrl(u); return; }
-    try { const stop = await record(); setRec(() => stop); } catch { setNoMic(true); }
+    try { const stop = await record(); setRec(() => stop); } catch (e) { if (!cancelled(e)) setNoMic(true); }
   };
   return (
     <Center>

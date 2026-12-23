@@ -29,6 +29,7 @@ for (const q of [...texts.flatMap((t) => t.qs), ...Object.values(placement).flat
 const { review } = await import('../src/lib/sm2.ts'), { toCyr } = await import('../src/lib/cyrillic.ts'), { merge } = await import('../src/lib/merge.ts');
 const evening = new Date(2026, 0, 5, 21).getTime(), card = { id: 'x', track: 'en', ease: 2.5, interval: 0, reps: 0, due: 0 };
 assert.equal(review(card, 2, evening).due, new Date(2026, 0, 6).getTime(), 'a word learned in the evening is due the next morning');
+assert.equal(toCyr('Chexov, Sherbet, Eshik, keldi'), 'Чехов, Шербет, Эшик, келди');
 assert.equal(toCyr("She works: -s qo'shiladi", new Set(['she', 'works', '-s'])), 'She works: -s қўшилади');
 assert.deepEqual(merge({ a: 1, b: [], c: {} }, { a: 'x', b: {}, c: null, d: 1 }), { a: 1, b: [], c: {} });
 const { enDecks, enWords } = await load('englishVocab'), { ruDecks, ruWords } = await load('russianVocab');

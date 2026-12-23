@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { surahs } from '../data/quranSurahs';
-import { playAyah, playWord } from '../lib/audio';
+import { playAyah, playWord, stopAll } from '../lib/audio';
 import { useApp, patch, addXp, mark } from '../lib/store';
 import { useT, SpeakBtn, BookmarkBtn } from './ui';
 
@@ -15,14 +15,14 @@ export default function SurahLab() {
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap gap-2">
-        {surahs.map((s, i) => <button key={s.id + s.nameUz} className={`chip ${i === si ? 'chip-on' : ''}`} onClick={() => { setSi(i); setPick(null); }}>{t(s.nameUz)}</button>)}
+        {surahs.map((s, i) => <button key={s.id + s.nameUz} className={`chip ${i === si ? 'chip-on' : ''}`} onClick={() => { stopAll(); setSi(i); setPick(null); }}>{t(s.nameUz)}</button>)}
       </div>
       <div className="card">
         <h2 className="font-bold text-lg">{t(S.nameUz)} <span className="ar text-2xl">{S.nameAr}</span></h2>
         <p className="text-sm text-ink/70">{t(S.meaning)} — {t(S.intro)}</p>
         <div className="flex items-center gap-2 mt-2 text-sm flex-wrap">
           {[0.75, 1].map((r) => <button key={r} className={`chip ${recitationSpeed === r ? 'chip-on' : ''}`} onClick={() => patch({ recitationSpeed: r })}>{r}x</button>)}
-          <label className="flex items-center gap-1"><input type="checkbox" checked={loop} onChange={(e) => setLoop(e.target.checked)} /> {t('Oyatni takrorlash')}</label>
+          <label className="flex items-center gap-1"><input type="checkbox" checked={loop} onChange={(e) => { if (!e.target.checked) stopAll(); setLoop(e.target.checked); }} /> {t('Oyatni takrorlash')}</label>
         </div>
       </div>
       {sel && pick && (

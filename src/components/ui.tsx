@@ -2,7 +2,7 @@ import { ReactNode } from 'react';
 import { Volume2, Turtle, Bookmark, BookmarkCheck } from 'lucide-react';
 import { useApp, toggleIn } from '../lib/store';
 import { toCyr } from '../lib/cyrillic';
-import { hasAudio, play } from '../lib/audio';
+import { hasAudio, play, stopAll } from '../lib/audio';
 
 /** Returns a function that renders Uzbek (Lotin) text in Lotin or Kirill depending on the setting. */
 export function useT() {
@@ -38,7 +38,7 @@ export function SubTabs<T extends string>({ items, value, onChange }: { items: [
   return (
     <div className="flex gap-2 overflow-x-auto pb-2 mb-3" role="tablist">
       {items.map(([k, label]) => (
-        <button key={k} role="tab" aria-selected={value === k} className={`chip whitespace-nowrap ${value === k ? 'chip-on' : ''}`} onClick={() => onChange(k)}>{t(label)}</button>
+        <button key={k} role="tab" aria-selected={value === k} className={`chip whitespace-nowrap ${value === k ? 'chip-on' : ''}`} onClick={() => { stopAll(); onChange(k); }}>{t(label)}</button>
       ))}
     </div>
   );

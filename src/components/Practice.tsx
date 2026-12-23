@@ -23,7 +23,7 @@ type Q =
 const choicesFrom = (pool: string[], answer: string) => shuffle([answer, ...pick([...new Set(pool)].filter((x) => x !== answer), 3)]);
 const SAME_SOUND: Record<string, string> = { son: 'sun', sun: 'son', see: 'sea', sea: 'see' };
 /** Where `term` stands as a whole word ("he" is not in "the"), or -1. */
-const wordAt = (s: string, term: string) => { const m = new RegExp(`(^|[^\\p{L}])${term}(?!\\p{L})`, 'iu').exec(s); return m ? m.index + m[1].length : -1; };
+const wordAt = (s: string, term: string) => { const m = new RegExp(`(^|[^\\p{L}])${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'iu').exec(s); return m ? m.index + m[1].length : -1; };
 
 function makeQuestion(track: Track | 'all'): Q {
   const tr: Track = track === 'all' ? (['en', 'ru', 'ar'] as Track[])[Math.floor(Math.random() * 3)] : track;
@@ -136,11 +136,11 @@ export function Quiz({ track, onExit }: { track: Track | 'all'; onExit: () => vo
         </>
       )}
       {q.kind === 'match' && <Match key={i} q={q} onDone={report} />}
-      {q.kind === 'build' && <TileBuilder key={i} task={q.task} onResult={(ok) => { if (ok) report(true); }} />}
+      {q.kind === 'build' && <TileBuilder key={i} task={q.task} onResult={(ok) => { if (ok && res === null) report(true); }} />}
       {q.kind === 'build' && res === null && <button className="btn-ghost" onClick={() => report(false)}>{t("O'tkazib yuborish")}</button>}
       {res !== null && (
         <div className="flex items-center justify-between" role="status">
-          <span className={res ? 'text-emerald font-semibold' : 'text-red-700 font-semibold'}>{res ? t("To'g'ri! +5 XP") : t("To'g'ri javob ko'rsatildi.")}</span>
+          <span className={res ? 'text-emerald font-semibold' : 'text-red-700 font-semibold'}>{res ? t("To'g'ri! +5 XP") : q.kind === 'build' ? <>{t("To'g'ri javob:")} {q.task.answer.join(' ')}</> : t("To'g'ri javob ko'rsatildi.")}</span>
           <button className="btn" onClick={next}>{t('Keyingi')}</button>
         </div>
       )}
@@ -161,10 +161,10 @@ export function Flashcards() {
   const [shown, setShown] = useState(false);
   const [last, setLast] = useState('');
   const now = Date.now();
-  const due = Object.values(srs).filter((c) => c.due <= now).sort((a, b) => a.due - b.due);
+  const due = Object.values(srs).filter((c) => c.due <= now && cardOf(c.id)).sort((a, b) => a.due - b.due);
   const cur = due[0];
   const card = cur && cardOf(cur.id);
-  const addNew = (tr: Track) => { for (const c of nextNew(tr, srs, 5, tr === 'ar' ? undefined : level[tr])) addCard({ id: c.id, track: tr }); };
+  const addNew = (tr: Track) => { setShown(false); for (const c of nextNew(tr, srs, 5, tr === 'ar' ? undefined : level[tr])) addCard({ id: c.id, track: tr }); };
   const grade = (g: Grade) => {
     if (!cur) return;
     setLast(whenLabel(cur, g));

@@ -5,7 +5,7 @@ import { quranWords } from '../data/quranVocab';
 import { placement, texts, writingPrompts, type Text } from '../data/reading';
 import { enWords } from '../data/englishVocab';
 import { cardOf, cards, hasSound, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
-import { playAyah, playWord, say } from '../lib/audio';
+import { playAyah, playWord, say, stopAll } from '../lib/audio';
 import Shadow from '../components/Shadow';
 import Choice from '../components/Choice';
 import Reader, { Meter, nextSurah } from './Reader';
@@ -80,7 +80,7 @@ export function Today({ go }: { go: Go }) {
   );
 }
 
-const quizOf = (list: Card[], n: number) => shuffle(list).slice(0, n).map((c, i) => ({ c, listen: i % 2 === 0 && c.track !== 'ar', options: shuffle([c.back, ...shuffle([...new Set(cards[c.track].map((x) => x.back))].filter((b) => b !== c.back)).slice(0, 3)]) }));
+const quizOf = (list: Card[], n: number) => shuffle(list).slice(0, n).map((c, i) => ({ c, listen: i % 2 === 0 && !!c.key, options: shuffle([c.back, ...shuffle([...new Set(cards[c.track].map((x) => x.back))].filter((b) => b !== c.back)).slice(0, 3)]) }));
 /** Hears a word she has met and picks its meaning; the written word shows after the answer. */
 function ListenWords() {
   const t = useT();
@@ -206,7 +206,7 @@ function ListenTexts() {
   const all = async (rate: number) => { const me = ++stop.current; for (const [s] of x.lines) { if (me !== stop.current || !(await say(main[x.lang], s, rate))) return; } };
   return (
     <div className="space-y-3">
-      <button className="btn-ghost" onClick={() => { stop.current++; setX(undefined); }}>← {t('Matnlar')}</button>
+      <button className="btn-ghost" onClick={() => { stop.current++; stopAll(); setX(undefined); }}>← {t('Matnlar')}</button>
       <div className="card space-y-3 text-center"><h2 className="font-bold">{t(x.title)}</h2><p className="text-sm">{t("Avval matnsiz tinglang, savollarga javob bering, keyin matnni oching.")}</p><div className="flex justify-center gap-2"><button className="btn" onClick={() => void all(1)}>🔊 {t('Tinglash')}</button><button className="btn-ghost" onClick={() => void all(0.8)}>🐢 {t('Sekin')}</button><button className="btn-ghost" onClick={() => setShow(!show)}>{show ? t('Matnni yopish') : t('Matnni ochish')}</button></div>{show && x.lines.map(([s, uz]) => <p key={s} className="text-left"><b>{s}</b><br /><span className="text-sm text-ink/70">{t(uz)}</span></p>)}</div>
       <Questions key={x.id} x={x} />
     </div>
@@ -219,7 +219,7 @@ export function Reading() {
   if (!x) return <TextList onPick={(y) => { setX(y); setAt(undefined); }} />;
   return (
     <div className="space-y-3">
-      <button className="btn-ghost" onClick={() => setX(undefined)}>← {t('Matnlar')}</button>
+      <button className="btn-ghost" onClick={() => { stopAll(); setX(undefined); }}>← {t('Matnlar')}</button>
       <div className="card space-y-2"><h2 className="font-bold">{t(x.title)}</h2><p className="text-sm text-ink/70">{t("Gapni bossangiz, ovozi va tarjimasi chiqadi.")}</p>{x.lines.map(([s, uz], i) => <button key={s} className={`block text-left text-lg rounded-lg px-2 py-1 w-full ${at === i ? 'bg-gold-soft' : ''}`} onClick={() => { setAt(i); void say(main[x.lang], s); }}>{s}{at === i && <span className="block text-sm text-ink/70">{t(uz)}</span>}</button>)}</div>
       <Questions key={x.id} x={x} />
     </div>
@@ -240,7 +240,7 @@ export function Writing() {
   return (
     <div className="space-y-4">
       <SubTabs items={LANGS} value={l} onChange={(x) => { setL(x); setI(0); setV(''); setRes(undefined); setOpen(undefined); }} />
-      <form className="card space-y-3" onSubmit={(e) => { e.preventDefault(); const ok = clean(v) === clean(s); setRes(ok); if (ok) addXp(5); }}>
+      <form className="card space-y-3" onSubmit={(e) => { e.preventDefault(); if (res !== undefined) return; const ok = clean(v) === clean(s); setRes(ok); if (ok) addXp(5); }}>
         <h2 className="font-bold">{t('Diktant: eshiting va yozing')}</h2>
         <div className="flex gap-2"><button type="button" className="btn" onClick={() => void say(main[l], s)}>🔊 {t('Tinglash')}</button><button type="button" className="btn-ghost" onClick={() => void say(main[l], s, 0.75)}>🐢</button></div>
         <label className="block text-sm">{t(uz)}<input className="mt-1 w-full border rounded-xl px-3 py-3 text-lg" lang={l} value={v} onChange={(e) => { setV(e.target.value); setRes(undefined); }} autoComplete="off" autoCorrect="off" spellCheck={false} /></label>

@@ -43,6 +43,9 @@ function set(next: AppState) {
 // An installed app can stay open for days: start the new day when it is looked at again.
 document.addEventListener('visibilitychange', () => { const next = rollDay(state); if (next !== state) set(next); });
 
+// The installed app and a browser tab share one save: take over what the other one wrote.
+window.addEventListener('storage', (e) => { if (e.key === KEY && e.newValue) { state = load(); subs.forEach((f) => f()); } });
+
 export const useApp = () => useSyncExternalStore((f) => { subs.add(f); return () => { subs.delete(f); }; }, () => state);
 export const getState = () => state;
 

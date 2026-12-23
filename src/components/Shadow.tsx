@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { play, playUrl } from '../lib/audio';
-import { cancelRecord, record } from '../lib/recorder';
+import { cancelled, cancelRecord, record } from '../lib/recorder';
 import { SpeakBtn, useT } from './ui';
 
 /** Hear a sentence, say it, compare. The recording is never kept. */
@@ -12,7 +12,7 @@ export default function Shadow({ src, uz, k }: { src: string; uz: string; k: str
   useEffect(() => cancelRecord, []);
   const mic = async () => {
     if (rec) { const b = await rec(); setRec(null); if (mine) URL.revokeObjectURL(mine); setMine(URL.createObjectURL(b)); return; }
-    try { const s = await record(); setRec(() => s); setErr(false); } catch { setErr(true); }
+    try { const s = await record(); setRec(() => s); setErr(false); } catch (e) { if (!cancelled(e)) setErr(true); }
   };
   return (
     <div className="text-center space-y-4">

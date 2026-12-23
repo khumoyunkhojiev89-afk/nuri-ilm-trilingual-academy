@@ -33,7 +33,7 @@ export default function App() {
   const [net, setNet] = useState(false);
   useEffect(() => { let h = 0; const f = () => { setNet(true); clearTimeout(h); h = window.setTimeout(() => setNet(false), 5000); }; window.addEventListener('quran-audio-failed', f); return () => window.removeEventListener('quran-audio-failed', f); }, []);
   // The phone's own back button goes one step up, like the buttons on screen; out of the child's world only through the gate.
-  const cur = useRef<Nav>({}), leaving = useRef(false);
+  const cur = useRef<Nav>({}), leaving = useRef(false), free = useRef(false);
   const show = (n: Nav) => { stopAll(); cur.current = n; setNav(n); window.scrollTo(0, 0); };
   const open = (n: Nav, replace = false) => { history[replace ? 'replaceState' : 'pushState'](n, ''); show(n); };
   const back = () => { if (!leaving.current) { leaving.current = true; history.back(); } };
@@ -42,7 +42,7 @@ export default function App() {
     const f = (e: PopStateEvent) => {
       leaving.current = false;
       const n = (e.state ?? {}) as Nav;
-      if (cur.current.w === 'kid' && n.w !== 'kid') { history.pushState({ w: 'kid' }, ''); show({ w: 'kid' }); setGate(true); } else show(n);
+      if (cur.current.w === 'kid' && n.w !== 'kid' && !free.current) { history.pushState({ w: 'kid' }, ''); show({ w: 'kid' }); setGate(true); } else { free.current = false; show(n); }
     };
     window.addEventListener('popstate', f);
     return () => window.removeEventListener('popstate', f);
@@ -50,7 +50,7 @@ export default function App() {
   return (
     <>
       {net && <p role="alert" className="fixed top-3 inset-x-3 z-50 mx-auto max-w-md rounded-xl bg-ink text-white p-3 text-center">{t("Tilovat ochilmadi. Qur'on ovozi uchun internet kerak.")}</p>}
-      {gate && <Gate onOk={() => { setGate(false); open({}, true); }} onClose={() => setGate(false)} />}
+      {gate && <Gate onOk={() => { setGate(false); free.current = true; back(); }} onClose={() => setGate(false)} />}
       {w === 'kid' ? <KidWorld id={id} open={(x) => open({ w, id: x })} back={back} onExit={() => setGate(true)} /> : w === 'mum' ? <MumWorld id={id} open={(x, replace) => open({ w, id: x }, replace)} back={back} /> : w === 'both' ? <BothWorld onExit={back} /> : (
         <main className="min-h-screen max-w-3xl mx-auto p-5 flex flex-col justify-center gap-5">
           <header className="text-center"><h1 className="text-4xl font-extrabold text-emerald-dark">Nuri Ilm</h1><p className="text-ink/70">{t("Oilamizning til va Qur'on maktabi")}</p></header>

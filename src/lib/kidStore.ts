@@ -18,13 +18,15 @@ export interface KidState {
 const KEY = 'nuri-ilm-kid-v1';
 const fresh = (): KidState => ({ stars: 0, seen: {}, letters: [], limit: 20, days: {}, goal: 60, due: {}, maths: {}, mathsAt: 0, trip: { d: '', i: 0 }, word: { d: '', id: '', lang: '' }, family: [], pet: '' });
 const isKid = (d: unknown): d is KidState => typeof d === 'object' && d !== null && typeof (d as KidState).stars === 'number' && typeof (d as KidState).days === 'object' && typeof (d as KidState).seen === 'object' && Array.isArray((d as KidState).letters);
-let state = (() => { try { const d = JSON.parse(localStorage.getItem(KEY) ?? 'null'); return isKid(d) ? merge(fresh(), d) : fresh(); } catch { return fresh(); } })();
+const load = (): KidState => { try { const d = JSON.parse(localStorage.getItem(KEY) ?? 'null'); return isKid(d) ? merge(fresh(), d) : fresh(); } catch { return fresh(); } };
+let state = load();
 const subs = new Set<() => void>();
 export function setKid(p: Partial<KidState>) {
   state = { ...state, ...p };
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* quota: keep in memory */ }
   subs.forEach((f) => f());
 }
+window.addEventListener('storage', (e) => { if (e.key === KEY && e.newValue) { state = load(); subs.forEach((f) => f()); } }); // see store.ts
 export const kid = () => state;
 export const useKid = () => useSyncExternalStore((f) => { subs.add(f); return () => { subs.delete(f); }; }, () => state);
 const day = () => state.days[today()] ?? { sec: 0, stars: 0 };
