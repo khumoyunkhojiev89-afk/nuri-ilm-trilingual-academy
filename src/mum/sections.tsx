@@ -5,7 +5,7 @@ import { placement, texts, writingPrompts, type Text } from '../data/reading';
 import { enWords } from '../data/englishVocab';
 import { cardOf, cards, hasSound, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
 import { playAyah, say, stopAll } from '../lib/audio';
-import { canListen } from '../lib/speech';
+import { allowed, canListen } from '../lib/speech';
 import Shadow from '../components/Shadow';
 import Talks from './Talks';
 import Reader, { Meter, nextSurah } from './Reader';
@@ -278,7 +278,7 @@ export function Speaking() {
   // Sentences with the words she is learning now; at zero, the first ones of the course.
   const list = useMemo(() => { const s = getState(), mine = shuffle(cards[l].filter((c) => s.srs[c.id] && c.exKey)).slice(0, 5); return [...mine, ...nextNew(l, s.srs, 200, s.level[l]).filter((c) => c.exKey).slice(0, 5 - mine.length)].map((c) => ({ src: c.example, uz: c.exampleUz, k: c.exKey! })); }, [l]);
   const [i, setI] = useState(0);
-  const x = list[i], { hear } = useApp();
+  const x = list[i];
   return (
     <div className="space-y-3">
       <SubTabs items={LANGS} value={l} onChange={(v) => { setL(v); setI(0); }} />
@@ -288,7 +288,7 @@ export function Speaking() {
           <button className="btn-ghost" onClick={() => { addXp(3); if (i === 4) mark('speak'); setI(i + 1); }}>{t('Keyingi')} →</button>
         </div>
       )}
-      {!hear && canListen() && <p className="text-sm text-ink/70">🗣️ {t("Telefon nutqingizni tekshirib, qaysi so'zlar tushunarli ekanini ko'rsata oladi. Yoqish: Birga → Ota-ona xonasi → Sozlamalar.")}</p>}
+      {!allowed() && canListen() && <p className="text-sm text-ink/70">🗣️ {t("Telefon nutqingizni tekshirib, qaysi so'zlar tushunarli ekanini ko'rsata oladi. Yoqish: Birga → Ota-ona xonasi → Sozlamalar.")}</p>}
     </div>
   );
 }

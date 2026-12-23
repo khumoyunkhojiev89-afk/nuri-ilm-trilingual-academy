@@ -14,6 +14,11 @@ type Maker = new () => Recognizer;
 const Speech = () => { const w = window as unknown as { SpeechRecognition?: Maker; webkitSpeechRecognition?: Maker }; return w.SpeechRecognition ?? w.webkitSpeechRecognition; };
 export const canListen = () => !!Speech();
 
+// Allowed for this device only: not in the saved progress, so that no backup or other device switches it on.
+const KEY = 'nuri-ilm-hear';
+export const allowed = () => localStorage.getItem(KEY) === '1';
+export const allow = (on: boolean) => localStorage.setItem(KEY, on ? '1' : '0');
+
 export type Trouble = 'cancelled' | 'denied' | 'off' | 'offline' | 'lang' | 'silent';
 const TROUBLE: Record<string, Trouble> = { 'not-allowed': 'denied', 'audio-capture': 'denied', 'service-not-allowed': 'off', network: 'offline', 'language-not-supported': 'lang' };
 const WAIT = 10000; // some iPhones start listening and then never answer or end

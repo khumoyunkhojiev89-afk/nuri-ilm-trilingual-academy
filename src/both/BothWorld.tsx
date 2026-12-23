@@ -10,6 +10,7 @@ import { cancelled, cancelRecord, deletePrompt, getPrompt, promptIds, record, sa
 import { addStars, dueWords, setKid, strongWords, useKid, week, wordOfDay } from '../lib/kidStore';
 import { addXp, exportJson, importJson, patch, today, useApp } from '../lib/store';
 import { ListenSetting } from '../components/Listen';
+import { canSync, joinFamily, leaveFamily, startFamily, sync, useSync } from '../lib/sync';
 import { SubTabs, useT } from '../components/ui';
 import { wait } from '../kid/parts';
 import { isTeacher } from '../lib/teacher';
@@ -91,6 +92,36 @@ function OurVoices() {
   );
 }
 const CAST: [string, string, string][] = [['lily', 'Lily, bolalar uchun, inglizcha', "Hello! I'm Lily. Let's play!"], ['misha', 'Misha, bolalar uchun, ruscha', 'Приве́т! Я Ми́ша. Дава́й игра́ть!'], ['emma', 'Emma, inglizcha', 'My name is Madina.'], ['james', 'James, inglizcha', 'What is the problem?'], ['sara', 'Sara, inglizcha', "I'm fine, thank you. And you?"], ['anna', 'Anna, ruscha', 'Меня́ зову́т Мади́на.'], ['dmitriy', 'Dmitriy, ruscha', 'До́брый день! Что вы жела́ете?'], ['olga', 'Olga, ruscha', 'Здра́вствуйте! Меня́ зову́т Мари́я. А вас?']];
+const SYNC_ERR = {
+  net: "Internet yo'q yoki server javob bermadi. Natijalar shu qurilmada saqlangan, keyinroq o'zi yuboriladi.",
+  code: "Bunday oila kodi topilmadi. Kodni tekshirib, qayta yozing.",
+  full: "Joy yetmadi. Natijalar shu qurilmada saqlangan, lekin umumiy nusxaga yuborilmadi.",
+  old: "Bu brauzer eski. Umumiy natija uchun telefonni yoki brauzerni yangilang.",
+};
+function Devices() {
+  const t = useT();
+  const s = useSync();
+  const [code, setCode] = useState('');
+  const [copied, setCopied] = useState(false);
+  const err = canSync() ? s.err : 'old';
+  const copy = () => void navigator.clipboard.writeText(s.code).then(() => setCopied(true), () => setCopied(false));
+  return (
+    <div className="card space-y-3"><h2 className="font-bold">{t('Barcha qurilmalarda bitta natija')}</h2>
+      {s.on ? <>
+        <p>{t('Oila kodi')}: <b className="font-mono text-lg whitespace-nowrap select-all">{s.code}</b></p>
+        <p className="text-sm text-ink/70">{t("Boshqa telefonda shu bo'limni oching va kodni yozing. Kodni saqlab qo'ying va faqat oilangizga bering: u bilan natijalarni ko'rish va o'zgartirish mumkin.")}</p>
+        <div className="flex flex-wrap gap-2"><button className="btn-ghost" onClick={copy}>{copied ? t('Nusxalandi ✓') : `📋 ${t('Kodni nusxalash')}`}</button><button className="btn-ghost" disabled={s.busy} onClick={() => void sync()}>🔄 {t('Hozir yangilash')}</button><button className="btn-ghost" onClick={() => { if (window.confirm(t("Bu qurilma umumiy natijadan uziladi. Natijalar shu qurilmada qoladi. Davom etasizmi?"))) leaveFamily(); }}>{t('Uzish')}</button></div>
+      </> : <>
+        <p className="text-sm text-ink/70">{t("Telefon va planshetda o'rganilganlar birlashadi. Ma'lumot qurilmaning o'zida shifrlanadi, uni faqat oila kodi ochadi. Ovoz yozuvlari yuborilmaydi.")}</p>
+        <button className="btn" disabled={s.busy || err === 'old'} onClick={() => void startFamily()}>{t('Birinchi qurilma: kod yaratish')}</button>
+        <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); void joinFamily(code); }}>
+          <label className="block">{t('Kodingiz bormi? Shu yerga yozing')}<br /><input className="border rounded-xl px-3 py-2 font-mono w-60 max-w-full uppercase" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="XXXX-XXXX-XXXX-XXXX" /></label>
+          <button className="btn-ghost" disabled={s.busy || err === 'old' || code.replace(/[^0-9a-z]/gi, '').length !== 16}>{t('Ulash')}</button></form>
+      </>}
+      {err ? <p role="alert" className="text-sm text-red-700">{t(SYNC_ERR[err])}</p> : <p role="status" className="text-sm text-emerald">{s.busy ? t('Yangilanmoqda...') : s.on && s.at ? `${t('Oxirgi yangilanish')}: ${new Date(s.at).toLocaleString('sv-SE').slice(0, 16)}` : ''}</p>}
+    </div>
+  );
+}
 function ParentRoom() {
   const t = useT();
   const k = useKid(), s = useApp();
@@ -98,10 +129,10 @@ function ParentRoom() {
   const [msg, setMsg] = useState('');
   const [prog, setProg] = useState('');
   const days = week(), max = Math.max(1, ...days.map((d) => d.sec));
-  const single = !!window.NURI_AUDIO;
+  const single = !!window.NURI_AUDIO, shared = useSync().on;
   const doExport = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([exportJson()], { type: 'application/json' })); a.download = `nuri-ilm-zaxira-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   const onImport = async (f?: File) => { if (f && confirmImport()) setMsg(importJson(await f.text()) ?? 'Zaxira tiklandi ✓'); };
-  const confirmImport = () => window.confirm("Hozirgi natijalar zaxiradagi bilan almashtiriladi. Davom etasizmi?");
+  const confirmImport = () => window.confirm(t(shared ? "Hozirgi natijalar BARCHA ulangan qurilmalarda zaxiradagi bilan almashtiriladi. Davom etasizmi?" : "Hozirgi natijalar zaxiradagi bilan almashtiriladi. Davom etasizmi?"));
   const save = async (name: string, urls: string[]) => {
     try { const failed = await saveOffline(name, urls, (d, n) => setProg(`${d} / ${n}`)); setMsg(failed ? `${failed} ta fayl yuklanmadi. Internetni tekshirib, qayta bosing.` : 'Oflayn uchun saqlandi ✓'); }
     catch { setMsg("Bu brauzerda oflayn saqlash ishlamaydi."); }
@@ -121,6 +152,7 @@ function ParentRoom() {
         <p className="text-sm font-semibold">{t('Matematika darajalari')}</p><div className="grid grid-cols-2 gap-x-4 text-sm">{skills.map((x) => <span key={x.id}>{x.pic} {t(x.title)}: {x.id in k.maths ? `${k.maths[x.id] + 1} / ${x.top + 1}` : t('boshlanmagan')}</span>)}</div>
         <label className="block">{t('Kunlik vaqt')}: <select className="border rounded-lg px-2 py-1" value={k.limit} onChange={(e) => setKid({ limit: Number(e.target.value) })}>{[10, 15, 20, 30, 45].map((n) => <option key={n} value={n}>{n} {t('daqiqa')}</option>)}</select></label></div>
       <div className="card space-y-2"><h2 className="font-bold">{t("Ovozlarni tinglab ko'ring")}</h2>{CAST.map(([v, n, x]) => <button key={v} className="btn-ghost w-full !justify-start" onClick={() => void say(v, x)}>🔊 {t(n)}</button>)}</div>
+      <Devices />
       <div className="card space-y-3"><h2 className="font-bold">{t('Sozlamalar va zaxira')}</h2>
         <label className="flex items-center gap-2"><input type="checkbox" checked={s.cyr} onChange={(e) => patch({ cyr: e.target.checked })} />Ўзбекча матнлар кирилл алифбосида</label>
         <ListenSetting />

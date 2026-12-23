@@ -23,7 +23,7 @@ const wide=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth)
 // switched on by the parents
 p=await open({focus:'ru'});await p.goBack();await p.locator('button',{hasText:'Birga'}).first().click();
 if(await p.locator('dialog').count()&&await p.locator('dialog').isVisible().catch(()=>false)){const q=await p.locator('dialog').innerText();const m=q.match(/(\d+)\s*([+×x*])\s*(\d+)/);if(m){await p.locator('dialog input').fill(String(m[2]==='+'?+m[1]+ +m[3]:m[1]*m[3]));await p.keyboard.press('Enter')}}
-await p.getByRole('tab',{name:'Ota-ona xonasi'}).click();const box=p.getByLabel(/nutqini tekshirish/);T('off until switched on',!(await box.isChecked()));await box.check();T('saved',(await st(p)).hear===true);await p.getByText('Google yoki Apple').scrollIntoViewIfNeeded();await p.screenshot({path:'shots/talk-setting.png'});
+await p.getByRole('tab',{name:'Ota-ona xonasi'}).click();const box=p.getByLabel(/nutqini tekshirish/);T('off until switched on',!(await box.isChecked()));await box.check();T('saved',await p.evaluate(()=>localStorage['nuri-ilm-hear'])==='1'&&!('hear' in await st(p)));await p.getByText('Google yoki Apple').scrollIntoViewIfNeeded();await p.screenshot({path:'shots/talk-setting.png'});
 await p.goto(BASE);await p.getByText('Ona akademiyasi').click();await sec(p,'Suhbat');await p.getByText('Hovlida tanishuv').click();
 const hear=async a=>{await p.evaluate(a=>{window.answer=a},a);await p.getByText('Javobni aytish').click()};
 await hear(['что то совсем другое']);T('an unclear answer is asked again',await see(p,"Javoblardan biriga o'xshamadi"));
@@ -35,5 +35,5 @@ await p.getByText('Javobni aytish').click();await p.goBack();await p.waitForTime
 await sec(p,'Gapirish');await p.getByRole('tab',{name:'Ingliz tili'}).click();const line=(await p.locator('.card p.text-2xl').innerText()).toLowerCase().replace(/[^a-z' ]/g,'').split(' ');await p.evaluate(a=>{window.answer=a},[line.slice(0,-1).join(' ')]);await p.getByText('Nutqimni tekshirish').click();await see(p,'Telefon eshitgani');T('the missed word is marked',await p.locator('[role=status] .underline').count()>0);await p.screenshot({path:'shots/talk-check.png'});
 await p.evaluate(a=>{window.answer=a},[line.join(' ')]);await p.getByText('Nutqimni tekshirish').click();T('all understood',await see(p,'Hammasi tushunarli!'));await p.context().close();
 // a browser without recognition
-p=await open({focus:'ru',hear:true},false);await sec(p,'Suhbat');await p.getByText('Hovlida tanishuv').click();T('works by tapping without recognition',await p.locator('button.flex-1').count()===3&&!(await p.getByText('Javobni aytish').count()));
+p=await open({focus:'ru'},false);await p.evaluate(()=>{localStorage['nuri-ilm-hear']='1'});await sec(p,'Suhbat');await p.getByText('Hovlida tanishuv').click();T('works by tapping without recognition',await p.locator('button.flex-1').count()===3&&!(await p.getByText('Javobni aytish').count()));
 console.log('ERR',err);if(err.length)process.exitCode=1;await b.close()})().catch(async e=>{console.error(String(e).slice(0,600),err);process.exit(1)});

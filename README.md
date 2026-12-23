@@ -14,6 +14,9 @@ A family app in Uzbek for Qur'anic Arabic, English and Russian: a child's world 
 ## Conversations and the speaking check
 `src/data/talks/en.ts` and `ru.ts` hold 20 conversations each, where every answer leads somewhere else (the format is in `parse.ts`). The speaking check (`src/lib/speech.ts`) uses the phone's own speech recognition, which may send the sound to Google or Apple: it is off until switched on in the parents' room, and never used for the child or the Qur'an. `src/lib/heard.ts` compares what was heard with the sentence.
 
+## One progress on all devices
+Off until a parent creates a family code (Birga → Ota-ona xonasi). `src/lib/sync.ts` then keeps one shared copy in `server/worker.js` (Cloudflare Worker + D1, free plan; publish with `npx wrangler deploy` in `server/`). The copy is encrypted on the device with a key made from the code, so the server can not read it. Voice recordings are never sent. `src/lib/join.ts` joins two devices: every saved field needs a rule there, or the build fails.
+
 ## Voices
 English and Russian are made with [Supertonic 3](https://github.com/supertone-inc/supertonic) through [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), both free. Each clip is listened to by a speech recognizer and remade if it was not understood.
 

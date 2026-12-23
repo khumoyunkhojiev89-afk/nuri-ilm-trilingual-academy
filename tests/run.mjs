@@ -6,7 +6,7 @@ mkdirSync('shots', { recursive: true });
 const server = await preview({ preview: { port: 4180 } });
 const BASE = server.resolvedUrls.local[0];
 const failed = [];
-for (const name of process.argv[2] ? process.argv.slice(2) : ['e2e', 'play', 'play2', 'arpath', 'speed', 'hifz', 'talk', 'fixes', 'monkey']) {
+for (const name of process.argv[2] ? process.argv.slice(2) : ['e2e', 'play', 'play2', 'arpath', 'speed', 'hifz', 'talk', 'fixes', 'sync', 'monkey']) {
   console.log(`== ${name}`);
   const code = await new Promise((done) => spawn('node', [`tests/${name}.cjs`], { stdio: 'inherit', env: { ...process.env, BASE }, timeout: 15 * 60e3 }).on('close', done));
   if (code !== 0) failed.push(name);

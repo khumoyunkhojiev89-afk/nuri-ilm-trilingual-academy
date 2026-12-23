@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { canListen, listen, type Trouble } from '../lib/speech';
+import { allow, allowed, canListen, listen, type Trouble } from '../lib/speech';
 import type { Heard, SpeechLang } from '../lib/heard';
-import { patch, useApp } from '../lib/store';
 import { useT } from './ui';
 
 const WHY: Record<Trouble, string> = {
@@ -15,13 +14,12 @@ const WHY: Record<Trouble, string> = {
 /** A microphone button that hands over what the phone understood. Not there while the check is switched off. */
 export default function Listen({ lang, label, onHeard }: { lang: SpeechLang; label: string; onHeard: (versions: string[]) => void }) {
   const t = useT();
-  const { hear } = useApp();
   const [stop, setStop] = useState<() => void>();
   const [err, setErr] = useState('');
   const live = useRef<ReturnType<typeof listen>>();
   const off = useRef(false);
   useEffect(() => { off.current = false; return () => { off.current = true; live.current?.drop(); }; }, []);
-  if (!hear || !canListen()) return null;
+  if (!allowed() || !canListen()) return null;
   const go = async () => {
     if (stop) { stop(); return; }
     setErr('');
@@ -49,7 +47,7 @@ export function Result({ x }: { x: Heard }) {
 /** The switch in the parents' room: off until they turn it on. */
 export function ListenSetting() {
   const t = useT();
-  const { hear } = useApp();
+  const [on, setOn] = useState(allowed);
   if (!canListen()) return <p className="text-sm text-ink/70">🗣️ {t("Nutqni tekshirish bu brauzerda ishlamaydi. Chrome yoki Safari'da oching.")}</p>;
-  return <label className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={hear} onChange={(e) => patch({ hear: e.target.checked })} /><span>{t("Ona gapirganda nutqini tekshirish")}<br /><span className="text-sm text-ink/70">{t("Telefonning o'z nutq tanish xizmati ishlatiladi. U ovozni Google yoki Apple serveriga yuborishi mumkin. Bola va Qur'on bo'limlarida ishlatilmaydi.")}</span></span></label>;
+  return <label className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={on} onChange={(e) => { allow(e.target.checked); setOn(e.target.checked); }} /><span>{t("Ona gapirganda nutqini tekshirish")}<br /><span className="text-sm text-ink/70">{t("Telefonning o'z nutq tanish xizmati ishlatiladi. U ovozni Google yoki Apple serveriga yuborishi mumkin. Bola va Qur'on bo'limlarida ishlatilmaydi. Har bir qurilmada alohida yoqiladi.")}</span></span></label>;
 }

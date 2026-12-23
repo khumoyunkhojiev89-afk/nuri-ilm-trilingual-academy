@@ -39,6 +39,18 @@ assert.equal(review(card, 2, evening).due, new Date(2026, 0, 6).getTime(), 'a wo
 assert.equal(toCyr('Chexov, Sherbet, Eshik, keldi'), 'Чехов, Шербет, Эшик, келди');
 assert.equal(toCyr("She works: -s qo'shiladi", new Set(['she', 'works', '-s'])), 'She works: -s қўшилади');
 assert.deepEqual(merge({ a: 1, b: [], c: {} }, { a: 'x', b: {}, c: null, d: 1 }), { a: 1, b: [], c: {} });
+// Two devices joined: what each earned adds up, deletions stay, later days win, a missed word comes back sooner.
+const { joinApp, joinKid } = await import('../src/lib/join.ts');
+const app0 = { xp: 10, streak: 4, lastActive: '2026-03-01', todayXp: 5, todayDate: '2026-03-01', dailyGoal: 50, cyr: false, recitationSpeed: 1, focus: '', newDay: '', mastered: ['a'], tajweed: [], bookmarks: ['x'], read: [], srs: { a: { id: 'a', due: 100, reps: 3 }, n: { id: 'n', due: 0, reps: 0 } }, hifz: {}, miss: { a: 1 }, level: {}, exams: [], speed: [], own: [], done: { d: '2026-03-01', ids: ['w'], n: 2 }, step: { u: 1 }, notes: { u: 'x' }, mins: {}, rl: {} };
+const L = { ...app0, xp: 15, todayXp: 10, bookmarks: [], srs: { ...app0.srs, a: { id: 'a', due: 900, reps: 4 }, n: { id: 'n', due: 0, reps: 0, at: 'q' } }, miss: {}, done: { d: '2026-03-01', ids: ['w', 's'], n: 3 }, step: { u: 4 }, notes: { u: 'x one' }, mastered: ['a', 'b'] };
+const R = { ...app0, xp: 15, todayXp: 10, srs: { a: { id: 'a', due: 200, reps: 0 }, n: { id: 'n', due: 70, reps: 1 } }, done: { d: '2026-03-01', ids: ['w', 'g'], n: 4 }, step: { u: 2 }, notes: { u: 'x two' }, mastered: ['a', 'c'], future: 1 };
+const J = joinApp(app0, L, R);
+assert.deepEqual([J.xp, J.todayXp, J.bookmarks, J.srs.a.due, J.srs.n.due, J.miss, J.step.u, J.mastered, J.future], [20, 15, [], 200, 70, {}, 4, ['a', 'c', 'b'], 1]);
+assert.deepEqual(J.done, { d: '2026-03-01', ids: ['w', 'g', 's'], n: 5 }); assert.equal(J.notes.u, 'x two\n\nx one'); assert.deepEqual(joinApp(app0, app0, R), R); assert.deepEqual(joinApp(J, J, J), J);
+const next = joinApp(app0, { ...app0, todayDate: '2026-03-02', lastActive: '2026-03-02', todayXp: 3, streak: 5, xp: 13 }, R); assert.deepEqual([next.todayXp, next.streak, next.xp], [3, 5, 18]);
+assert.equal(joinApp(app0, { ...app0, todayDate: '2026-03-09', lastActive: '2026-03-09', streak: 1 }, app0).streak, 1, 'a broken streak stays broken');
+const kid0 = { stars: 1, seen: { a: 1 }, letters: [], limit: 20, goal: 60, pet: '', family: [], mathsAt: 0, maths: {}, days: {}, due: {}, trip: { d: '', i: 0 }, word: { d: '', id: '', lang: '' } }, kids = joinKid(kid0, { ...kid0, stars: 3, limit: 30, due: { a: { b: 3, d: '2026-03-08' } }, trip: { d: '2026-03-01', i: 2 }, days: { x: { sec: 5, stars: 1 } } }, { ...kid0, stars: 4, due: { a: { b: 1, d: '2026-03-02' } }, trip: { d: '2026-03-01', i: 3 }, days: { x: { sec: 7, stars: 0 } } });
+assert.deepEqual([kids.stars, kids.limit, kids.due.a.b, kids.trip.i, kids.days.x], [6, 30, 3, 3, { sec: 12, stars: 1 }]);
 const { enDecks, enWords } = await load('englishVocab'), { ruDecks, ruWords } = await load('russianVocab');
 for (const [words, decks] of [[enWords, enDecks], [ruWords, ruDecks]]) { const t = new Set(decks.map((x) => x.id)); for (const w of words) assert.ok(t.has(w.deck), w.id); assert.equal(new Set(words.map((w) => w.id)).size, words.length); assert.ok(decks.every((x) => x.level)); }
 for (const w of [...enWords, ...ruWords]) assert.ok(w.example && w.exampleUz && w.uz, w.id);
