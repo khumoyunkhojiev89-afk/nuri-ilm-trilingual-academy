@@ -8,6 +8,8 @@ import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
 
-if ('serviceWorker' in navigator && import.meta.env.PROD) {
+if ('serviceWorker' in navigator && location.protocol !== 'file:' && import.meta.env.PROD) {
   window.addEventListener('load', () => { void navigator.serviceWorker.register('./sw.js'); });
 }
+// Ask the browser not to clear progress and recordings when storage runs low.
+void navigator.storage?.persist?.();

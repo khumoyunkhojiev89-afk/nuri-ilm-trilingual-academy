@@ -1,14 +1,13 @@
 import { useState } from 'react';
-import { CheckCircle2 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import type { Dialogue } from '../types';
 import type { LangConfig } from './langConfigs';
 import { play, hasAudio } from '../lib/audio';
 import { addXp, addCard, useApp } from '../lib/store';
-import { Page, SubTabs, SpeakBtn, BookmarkBtn, useT } from './ui';
+import { SpeakBtn, BookmarkBtn, useT } from './ui';
 import TileBuilder from './TileBuilder';
 
-type V = 'path' | 'grammar' | 'dialogs' | 'vocab' | 'extra';
+export type V = 'path' | 'grammar' | 'dialogs' | 'role' | 'vocab';
 
 function Roleplay({ d }: { d: Dialogue }) {
   const t = useT();
@@ -27,7 +26,7 @@ function Roleplay({ d }: { d: Dialogue }) {
   return (
     <div className="space-y-2 bg-emerald-soft rounded-xl p-3">
       <div className="flex gap-2 items-center text-sm">{t('Sizning rolingiz')}:
-        {roles.map((r) => <button key={r} className={`chip ${r === me ? 'chip-on' : ''}`} onClick={() => { setMe(r); setStep(0); setShown(false); }}>{r}</button>)}
+        {roles.map((r) => <button key={r} className={`chip ${r === me ? 'chip-on' : ''}`} onClick={() => { setMe(r); setStep(0); setShown(false); if (d.lines[0].speaker !== r) void play(`dlg:${d.id}:0`); }}>{r}</button>)}
       </div>
       <p className="text-sm text-ink/70">{line.speaker} ({step + 1}/{d.lines.length})</p>
       {mine && !shown ? (
@@ -47,24 +46,19 @@ function Roleplay({ d }: { d: Dialogue }) {
   );
 }
 
-export default function LangHub({ cfg }: { cfg: LangConfig }) {
+export default function LangHub({ cfg, view: v }: { cfg: LangConfig; view: V }) {
   const t = useT();
   const { srs } = useApp();
-  const [v, setV] = useState<V>('path');
   const [gi, setGi] = useState(0);
   const [bi, setBi] = useState(0);
   const [di, setDi] = useState(0);
-  const [role, setRole] = useState(false);
   const [deck, setDeck] = useState(cfg.decks[0].id);
-  const items: [V, string][] = [['path', "Yo'l"], ['grammar', 'Grammatika'], ['dialogs', 'Dialoglar'], ['vocab', "Lug'at"]];
-  if (cfg.extra) items.splice(1, 0, ['extra', cfg.extra.label]);
   const g = cfg.grammar[gi];
   const dlg = cfg.dialogues[di];
   const words = cfg.words.filter((w) => w.deck === deck);
 
   return (
-    <Page title={cfg.title} sub={cfg.sub}>
-      <SubTabs<V> items={items} value={v} onChange={setV} />
+    <div>
       {v === 'path' && (
         <div className="space-y-3">
           {cfg.path.map((p) => (
@@ -75,15 +69,14 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
           ))}
         </div>
       )}
-      {v === 'extra' && cfg.extra?.node}
       {v === 'grammar' && (
         <div className="space-y-3">
           <div className="flex flex-wrap gap-2">
-            {cfg.grammar.map((x, i) => <button key={x.id} className={`chip ${i === gi ? 'chip-on' : ''}`} onClick={() => { setGi(i); setBi(0); }}>{x.level} · {t(x.title)}</button>)}
+            {cfg.grammar.map((x, i) => <button key={x.id} className={`chip ${i === gi ? 'chip-on' : ''}`} onClick={() => { setGi(i); setBi(0); }}>{x.level} · {t(x.title, cfg.keep)}</button>)}
           </div>
           <div className="card space-y-2">
-            <h2 className="font-bold text-lg">{t(g.title)}</h2>
-            {g.body.map((p, i) => <p key={i}>{t(p)}</p>)}
+            <h2 className="font-bold text-lg">{t(g.title, cfg.keep)}</h2>
+            {g.body.map((p, i) => <p key={i}>{t(p, cfg.keep)}</p>)}
             <ul className="divide-y text-sm">
               {g.examples.map((e, i) => (
                 <li key={e.src} className="py-1 flex items-center justify-between gap-2"><span><b>{e.src}</b><br /><span className="text-ink/70">{t(e.uz)}</span></span><SpeakBtn small k={`gr:${g.id}:${i}`} /></li>
@@ -100,16 +93,12 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
           </div>
         </div>
       )}
-      {v === 'dialogs' && (
+      {(v === 'dialogs' || v === 'role') && (
         <div className="space-y-3">
           <div className="flex flex-wrap gap-2">
-            {cfg.dialogues.map((x, i) => <button key={x.id} className={`chip ${i === di ? 'chip-on' : ''}`} onClick={() => { setDi(i); setRole(false); }}>{x.emoji} {t(x.title)}</button>)}
+            {cfg.dialogues.map((x, i) => <button key={x.id} className={`chip ${i === di ? 'chip-on' : ''}`} onClick={() => { setDi(i); }}>{x.emoji} {t(x.title)}</button>)}
           </div>
-          <div className="flex gap-2">
-            <button className={`chip ${!role ? 'chip-on' : ''}`} onClick={() => setRole(false)}>{t("O'qish")}</button>
-            <button className={`chip ${role ? 'chip-on' : ''}`} onClick={() => setRole(true)}>{t('Rolli mashq')}</button>
-          </div>
-          {role ? <Roleplay key={dlg.id} d={dlg} /> : (
+          {v === 'role' ? <Roleplay key={dlg.id} d={dlg} /> : (
             <div className="card divide-y">
               {dlg.lines.map((l, i) => (
                 <div key={i} className="py-2 flex items-start justify-between gap-2">
@@ -134,12 +123,12 @@ export default function LangHub({ cfg }: { cfg: LangConfig }) {
               </div>
               <div className="flex flex-col items-end">
                 <span className="flex"><BookmarkBtn id={w.id} /><SpeakBtn small k={w.id} />{hasAudio(w.id + ':ex') && <SpeakBtn small slow={false} k={w.id + ':ex'} />}</span>
-                <button className="text-sm text-emerald underline mt-1" disabled={!!srs[w.id]} onClick={() => addCard({ id: w.id, track: cfg.track })}>{srs[w.id] ? <CheckCircle2 size={16} /> : t("Takrorlashga")}</button>
+                <button className="text-sm text-emerald underline mt-1" disabled={!!srs[w.id]} onClick={() => addCard({ id: w.id, track: cfg.track })}>{srs[w.id] ? t('Takrorlashda ✓') : t("Takrorlashga")}</button>
               </div>
             </div>
           ))}
         </div>
       )}
-    </Page>
+    </div>
   );
 }

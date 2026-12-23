@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { letters, harakat } from '../data/arabicData';
 import { addXp } from '../lib/store';
-import { useT, SpeakBtn } from './ui';
+import { consonant, letterWords } from '../lib/letters';
+import { playWord } from '../lib/audio';
+import { useT } from './ui';
 
 const VOWEL: Record<string, string> = { fatha: 'a', kasra: 'i', damma: 'u', sukun: '' };
 
@@ -10,21 +12,23 @@ export default function ArabicAlphabet() {
   const [sel, setSel] = useState(0);
   const [hk, setHk] = useState('fatha');
   const L = letters[sel];
+  const W = letterWords[sel];
   const H = harakat.find((h) => h.id === hk) ?? harakat[0];
   // Shadda doubles the consonant; tanwin adds -n; madd lengthens the vowel.
   const sound = (): string => {
-    const v = VOWEL[H.id];
-    if (v !== undefined) return L.sound + v;
-    if (H.id === 'shadda') return L.sound + L.sound + 'a';
-    if (H.id.startsWith('tanwin')) return L.sound + { 'tanwin-fath': 'an', 'tanwin-kasr': 'in', 'tanwin-damm': 'un' }[H.id];
-    return L.sound + 'aa';
+    const v = VOWEL[H.id], c = consonant(L);
+    if (v !== undefined) return c + v || "'";
+    if (H.id === 'shadda') return c + c + 'a';
+    if (H.id.startsWith('tanwin')) return c + { 'tanwin-fath': 'an', 'tanwin-kasr': 'in', 'tanwin-damm': 'un' }[H.id];
+    return c + 'aa';
   };
-  const shown = L.char + H.mark;
+  const alif = L.char === 'ا', seat = !alif ? L.char : H.id.endsWith('kasra') || H.id === 'tanwin-kasr' ? 'إ' : 'أ'; // a vowelled alif is written with hamza
+  const shown = H.id === 'madd' ? (alif ? 'آ' : L.char + 'َا') : seat + H.mark + (H.id === 'shadda' ? 'َ' : '');
 
   return (
     <div className="space-y-4">
       <div className="card">
-        <div className="flex items-center justify-between mb-2"><h2 className="font-bold">{t('28 harf')}</h2><SpeakBtn k="ar-alphabet" /></div>
+        <div className="flex items-center justify-between mb-2"><h2 className="font-bold">{t('28 harf')}</h2></div>
         <div className="grid grid-cols-4 sm:grid-cols-7 gap-2" dir="rtl">
           {letters.map((l, i) => (
             <button key={l.char} onClick={() => { setSel(i); addXp(1); }} aria-label={l.name}
@@ -42,6 +46,8 @@ export default function ArabicAlphabet() {
             <div key={k} className="rounded-xl bg-emerald-soft py-2"><div className="ar text-4xl leading-[1.8]">{v}</div><div className="text-xs">{t(k)}</div></div>
           ))}
         </div>
+        <button className="btn-ghost ar text-3xl" onClick={() => void playWord(W.s, W.a, W.w)}>🔊 {W.ar}</button>
+        <p className="text-xs text-ink/60">{t("Harf tovushini qori ovozida, shu so'z ichida eshiting:")} {t(W.uz)} ({W.s}:{W.a})</p>
         {!L.joinsNext && <p className="text-sm text-gold">{t("Bu harf keyingi harfga ulanmaydi.")}</p>}
         <p className="text-sm"><b>{t('Maxraj')} ({t(L.makhrajGroup)}):</b> {t(L.makhraj)}</p>
       </div>
@@ -57,7 +63,6 @@ export default function ArabicAlphabet() {
           <div className="text-xl font-semibold text-emerald-dark">{sound()}</div>
         </div>
         <p className="text-sm">{t(H.sound)} {t(H.explain)}</p>
-        <p className="text-xs text-ink/60">{t("Butun alifbo inson ovozida yozib olingan (28 harf tugmasi yonida). Harakatli bo'g'inlarni haqiqiy qori ovozida Qur'on suralari bo'limida eshiting.")}</p>
       </div>
     </div>
   );

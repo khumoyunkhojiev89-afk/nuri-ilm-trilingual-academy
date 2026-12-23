@@ -15,6 +15,7 @@ export interface Deck {
   id: string;
   title: string;         // Uzbek (Lotin)
   emoji: string;
+  level?: Level;         // English and Russian decks, in teaching order
 }
 
 export interface DialogueLine {
@@ -152,6 +153,7 @@ export interface SrsCard {
   interval: number;      // days
   reps: number;
   due: number;           // epoch ms
+  at?: string;           // day it was added, YYYY-MM-DD
 }
 export interface AppState {
   xp: number;
@@ -166,4 +168,10 @@ export interface AppState {
   bookmarks: string[];
   cyr: boolean;          // show Uzbek explanations in Cyrillic
   recitationSpeed: number;
+  level: { en?: string; ru?: string };
+  miss: Record<string, number>; // card id -> wrong answers not yet corrected
+  exams: { track: string; level: string; score: number; date: string }[];
+  read: string[];        // finished texts and lessons
+  done: { d: string; ids: string[] }; // parts of today's plan that are finished
+  newDay: string; // last day the daily new words were added
 }

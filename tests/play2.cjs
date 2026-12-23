@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');const BASE=process.env.BASE||'http://localhost:4173/';
+(async()=>{const b=await chromium.launch({args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
+const c=await b.newContext({viewport:{width:390,height:844},permissions:['microphone'],reducedMotion:'reduce',serviceWorkers:'block'});const p=await c.newPage();const err=[];p.on('pageerror',e=>err.push(String(e)));
+await p.addInitScript(()=>{window.played=[];HTMLMediaElement.prototype.play=function(){window.played.push(this.src);setTimeout(()=>this.onended&&this.onended(),5);return Promise.resolve()}});
+p.setDefaultTimeout(8000);await p.goto(BASE);
+const stars=async()=>Number((await p.locator('header span.kid-top').innerText()).replace(/\D/g,''));
+const open=async t=>{await p.locator('main button',{hasText:t}).click()};const nx=()=>p.getByLabel('Keyingi',{exact:true}).click();const fin=()=>p.getByLabel('Davom etish').click();
+const step=async(n,f)=>{const a=await stars();try{await f();await p.waitForTimeout(100);console.log('ok',n,'+'+(await stars()-a))}catch(e){err.push(n+': '+String(e).split('\n')[0]);await p.screenshot({path:'shots/fail-'+n+'.png'});const h=p.getByLabel('Bolalar bosh sahifasi');if(await h.count())await h.click()}};
+await p.getByText('Bolajon dunyosi').click();
+// find the right picture by trying each until the round advances
+const solve=async(rounds)=>{for(let r=0;r<rounds;r++){const dots=await p.locator('[aria-label$=" / '+rounds+'"]').getAttribute('aria-label');for(let k=0;k<4;k++){const d=p.locator('[aria-label$=" / '+rounds+'"]');if(!await d.count()||await d.getAttribute('aria-label')!==dots)break;await p.locator('.grid button').nth(k).click();await p.waitForTimeout(700)}}};
+const trace=async()=>{const B=await p.locator('canvas').boundingBox();for(let y=20;y<B.height;y+=14){await p.mouse.move(B.x+20,B.y+y);await p.mouse.down();await p.mouse.move(B.x+B.width-20,B.y+y,{steps:3});await p.mouse.up()}await nx()};
+await step('who',async()=>{await open("O'yinlar");await p.getByText('Kim gapirdi?').click();await p.waitForTimeout(500);for(let r=0;r<5;r++){const d=await p.locator('[aria-label$=" / 5"]').getAttribute('aria-label');for(let k=0;k<2;k++){const e=p.locator('[aria-label$=" / 5"]');if(!await e.count()||await e.getAttribute('aria-label')!==d)break;await p.locator('.grid button').nth(k).click();await p.waitForTimeout(700)}}await fin()});
+await p.reload();const m=async(n,f)=>{try{await f();console.log('ok',n)}catch(e){err.push(n+': '+String(e).split('\n')[0]);await p.screenshot({path:'shots/fail-'+n+'.png'})}const h=p.getByText("← Bo'limlar");if(await h.count())await h.click()};
+await p.getByText('Ona akademiyasi').click();const sec=t=>p.locator('section button',{hasText:t}).first().click();
+await m('role',async()=>{await sec('Suhbat');for(let i=0;i<30;i++){const s=p.getByText("Javobni ko'rsatish");if(await s.count())await s.click();const f=p.getByText('Tugatish (+10 XP)');if(await f.count()){await f.click();await p.getByText(/\(1\/\d+\)/).waitFor();return}await p.getByRole('button',{name:'Keyingi',exact:true}).click()}throw Error('no end')});
+await m('tajwid',async()=>{await sec('Tajvid');await p.locator('.btn').last().click();console.log(' xp',await p.evaluate(()=>JSON.stringify(localStorage).match(/tajweed[^\]]*\]/)?.[0]))});
+await p.getByText('← Bosh sahifa').click();await p.getByText('Birga',{exact:true}).click();
+await m('bedtime',async()=>{await p.getByText('Uyqu oldi ertagi').click();await p.locator('.card.w-full').first().click();const n=await p.evaluate(()=>played.length);await p.waitForTimeout(4500);const q=await p.evaluate(()=>played.length);if(q<=n)throw Error('no second line');await p.getByLabel('Ertakni yopish').click()});
+console.log('ERR',err);if(err.length)process.exitCode=1;await b.close()})().catch(e=>{console.error(e);process.exit(1)});

@@ -267,7 +267,7 @@ export const enGrammar: GrammarLesson[] = [
   "body": [
    "O'zbek tilida ko'plik -lar qo'shimchasi bilan yasaladi (kitob - kitoblar). Ingliz tilida ham xuddi shunday oddiy: oxiriga -s qo'shiladi (book - books). -s, -x, -ch, -sh dan keyin -es (box - boxes). Ba'zilari qoidadan tashqari: child - children, man - men, woman - women.",
    "Ko'rsatish olmoshlari: this (bu, yaqinda, bitta), that (anavi, uzoqda, bitta), these (bular, yaqinda, ko'p), those (anavilar, uzoqda, ko'p). Yaqin narsaga this/these, uzoq narsaga that/those deymiz.",
-   "O'zbek tilida son bilan kelganda ot ko'plikka qo'yilmaydi (besh kitob), inglizchada esa ikkitadan ko'p bo'lsa ot ko'plikda turadi: five books, two children."
+   "O'zbek tilida son bilan kelganda ot ko'plikka qo'yilmaydi (besh kitob), inglizchada esa ikkita va undan ko'p bo'lsa ot ko'plikda turadi: five books, two children."
   ],
   "examples": [
    {
@@ -338,7 +338,7 @@ export const enGrammar: GrammarLesson[] = [
   "level": "A1",
   "body": [
    "O'zbek tilida «Men har kuni ishlayman», «U ertalab choy ichadi» deymiz. Ingliz tilida bunday odatiy ishlar uchun Present Simple ishlatiladi. Fe'l asl shaklida turadi: I work, you work, we work, they work.",
-   "Faqat he / she / it dan keyin fe'l oxiriga -s qo'shiladi: she works, he drinks. Bu yagona qiyin joy. -s, -sh, -ch, -x, -o bilan tugasa -es: she watches, he goes. Unlidan oldin -y bo'lsa -ies: study - studies.",
+   "Faqat he / she / it dan keyin fe'l oxiriga -s qo'shiladi: she works, he drinks. Bu yagona qiyin joy. -s, -sh, -ch, -x, -o bilan tugasa -es: she watches, he goes. Undoshdan keyin -y bilan tugasa -ies: study - studies.",
    "Tez-tez ishlatiladigan belgi so'zlar: always (doim), usually (odatda), often (tez-tez), sometimes (ba'zan), never (hech qachon), every day (har kuni). Ular odatda fe'ldan oldin turadi: I always drink tea."
   ],
   "examples": [

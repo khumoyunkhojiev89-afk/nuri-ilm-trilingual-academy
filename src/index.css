@@ -15,3 +15,31 @@ body { background: #FAF8F5; color: #23302D; font-family: system-ui, -apple-syste
   .chip-on { @apply bg-emerald text-white border-emerald; }
   .h1 { @apply text-2xl font-bold text-emerald-dark; }
 }
+@layer components {
+  .kid-world { @apply min-h-screen text-sky-950; background: linear-gradient(#bae6fd, #ecfccb 70%, #bbf7d0); touch-action: manipulation; user-select: none; }
+  .kid-card { @apply rounded-[2rem] bg-white border-4 border-white shadow-md active:scale-95 transition; }
+  .kid-buddy { @apply relative w-32 h-32 rounded-full bg-white border-4 border-amber-300 text-7xl shadow-md; }
+  .kid-next { @apply inline-flex items-center justify-center w-20 h-20 rounded-full bg-amber-300 text-4xl shadow-md active:scale-95 transition; }
+  .kid-top { @apply inline-flex items-center justify-center w-14 h-14 rounded-full bg-white text-3xl shadow; }
+  .kid-scene { @apply flex items-end justify-center gap-4 w-full min-h-48 rounded-[2rem] bg-white/70 p-6; }
+}
+.kid-glow { animation: glow 1.4s ease-in-out infinite; }
+.kid-jump { animation: jump .5s ease-out 2; }
+@keyframes glow { 50% { box-shadow: 0 0 0 10px #fbbf24aa; } }
+@keyframes jump { 50% { transform: translateY(-24px); } }
+/* Heroes: blink, wave an ear, and talk while a sound plays (audio.ts sets data-talk). */
+.hero-mouth { opacity: 0; transform-origin: 50px 74px; }
+:root[data-talk] .hero-mouth { opacity: 1; animation: talk .28s ease-in-out infinite alternate; }
+:root[data-talk] .hero-smile { opacity: 0; }
+.hero-eyes { transform-origin: 50px 55px; animation: blink 4s infinite; }
+.hero-ear { transform-origin: 38px 40px; animation: ear 5s ease-in-out infinite; }
+@keyframes talk { from { transform: scaleY(.3); } }
+@keyframes blink { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(.1); } }
+@keyframes ear { 0%, 80%, 100% { transform: none; } 90% { transform: rotate(-14deg); } }
+.kid-bubble { border-radius: 9999px !important; background: radial-gradient(circle at 30% 25%, #fff, #e0f2fe 45%, #7dd3fc) !important; animation: float 3s ease-in-out infinite; }
+.kid-bubble:nth-child(even) { animation-delay: -1.5s; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+.kid-pop { animation: pop .35s ease-out both; }
+@keyframes pop { from { transform: scale(0); } 70% { transform: scale(1.2); } }
+.kid-away { opacity: .15; transform: translateX(3rem) rotate(20deg); transition: all .8s; }
+@media (prefers-reduced-motion: reduce) { .hero *, .kid-bubble, .kid-pop { animation: none !important; } .kid-glow { animation: none; outline: 6px solid #fbbf24; } .kid-jump { animation: none; } }

@@ -1,49 +1,80 @@
-import { audioMap } from '../data/audioMap';
+import voiceMap from '../data/voiceMap.json';
+import { globalAyah } from './quranIndex';
 
-// Human recordings only (Quran reciter, Wikimedia Commons / Lingua Libre speakers, Tatoeba contributors).
-// Items without a verified local recording simply have no audio key and show no play button.
-let current: HTMLAudioElement | null = null;
-let token = 0;
+// English and Russian: clips made with Supertonic 3 (see tools/voices). Qur'an: real recitation only, streamed, never synthesized.
+const map = voiceMap as Record<string, string>;
+declare global { interface Window { NURI_AUDIO?: Record<string, string> } } // set only in the single-file build
 
-export const hasAudio = (key: string) => key in audioMap;
-export const ayahKey = (surah: number, ayah: number) => `ay:${surah}:${ayah}`;
+// One player for everything: iPhones only let a sound start by itself on a player the user has already started with a tap.
+const el = new Audio();
+document.addEventListener('click', () => {
+  if (el.src) return;
+  el.src = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+  el.play().catch(() => undefined);
+}, { capture: true, once: true });
+let settle: ((ok: boolean) => void) | null = null;
+for (const [e, on] of [['playing', true], ['pause', false], ['ended', false], ['error', false]] as const) el.addEventListener(e, () => document.documentElement.toggleAttribute('data-talk', on)); // the drawn heroes move their mouths
+
+export const QURAN_CACHE = 'nuri-ilm-quran-v1';
+const p3 = (n: number) => String(n).padStart(3, '0');
+export const ayahUrl = (s: number, a: number) => `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${globalAyah(s, a)}.mp3`;
+export const wordUrl = (s: number, a: number, w: number) => `https://audio.qurancdn.com/wbw/${p3(s)}_${p3(a)}_${p3(w)}.mp3`;
+export const vk = (voice: string, text: string) => `${voice}|${text}`;
+export const hasAudio = (key: string) => key in map;
+
+const clipUrl = (key: string) => {
+  const id = map[key];
+  if (!id) return null;
+  const inline = window.NURI_AUDIO?.[id];
+  return inline ? `data:audio/mpeg;base64,${inline}` : `./audio/v/${id}.mp3`;
+};
 
 export function stopAll() {
-  token++;
-  if (current) { current.pause(); current = null; }
+  el.pause();
+  settle?.(false);
+  settle = null;
 }
 
-/** Plays a recording by key. Resolves false if the key has no file or the file fails to play. */
-export function play(key: string, rate = 1, loop = false): Promise<boolean> {
-  const src = audioMap[key];
-  if (!src) return Promise.resolve(false);
+/** Resolves true when the sound finished, false when it failed or something else started. */
+export function playUrl(url: string | null, rate = 1, loop = false): Promise<boolean> {
   stopAll();
-  const mine = token;
+  if (!url) return Promise.resolve(false);
   return new Promise((resolve) => {
-    const a = new Audio(src); // relative path: works under a GitHub Pages sub-path
-    current = a;
-    a.playbackRate = rate;
-    a.onerror = () => resolve(false);
-    a.onended = () => {
-      if (loop && mine === token) { a.currentTime = 0; void a.play(); } else resolve(true);
-    };
-    a.play().catch(() => resolve(false));
+    const end = (ok: boolean) => { if (settle === end) settle = null; resolve(ok); };
+    settle = end;
+    el.onerror = () => end(false);
+    el.onended = () => end(true);
+    el.src = url;
+    el.defaultPlaybackRate = el.playbackRate = rate; // loading a new sound goes back to the default rate
+    el.loop = loop;
+    el.play().catch(() => end(false));
   });
 }
+export const play = (key: string, rate = 1) => playUrl(clipUrl(key), rate);
+export const say = (voice: string, text: string, rate = 1) => play(vk(voice, text), rate);
 
-export const playAyah = (surah: number, ayah: number, rate = 1, loop = false) => play(ayahKey(surah, ayah), rate, loop);
-export const playWord = (surah: number, ayah: number, word: number, rate = 1) => play(`w:${surah}:${ayah}:${word}`, rate);
+const offlineMsg = () => window.dispatchEvent(new Event('quran-audio-failed'));
+const recite = async (url: string, rate: number, loop = false) => {
+  const ok = await playUrl(url, rate, loop);
+  if (!ok && el.error) offlineMsg();
+  return ok;
+};
+export const playAyah = (s: number, a: number, rate = 1, loop = false) => recite(ayahUrl(s, a), rate, loop);
+export const playWord = (s: number, a: number, w: number, rate = 1) => recite(wordUrl(s, a, w), rate);
 
-/** Downloads every recording into the offline cache; reports progress. */
-export async function cacheAllAudio(onProgress: (done: number, total: number) => void): Promise<number> {
-  const urls = Array.from(new Set(Object.values(audioMap)));
-  const cache = await caches.open('nuri-ilm-audio-v1');
+/** Saves files on this device after the user asks for it. Returns how many failed. */
+export async function saveOffline(cacheName: string, urls: string[], onProgress: (done: number, total: number) => void): Promise<number> {
+  const cache = await caches.open(cacheName);
   let done = 0, failed = 0;
   for (let i = 0; i < urls.length; i += 6) {
     await Promise.all(urls.slice(i, i + 6).map(async (u) => {
-      try { if (!(await cache.match(u))) await cache.add(u); } catch { failed++; }
+      if (!(await cache.match(u))) {
+        // The ayah server sends no CORS header, so its files can only be stored unread ("opaque").
+        try { await cache.add(u).catch(async (e) => { if (!u.startsWith('http')) throw e; await cache.put(u, await fetch(u, { mode: 'no-cors' })); }); } catch { failed++; }
+      }
       onProgress(++done, urls.length);
     }));
   }
   return failed;
 }
+export const clipUrls = () => Array.from(new Set(Object.values(map))).map((id) => `./audio/v/${id}.mp3`);

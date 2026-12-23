@@ -323,7 +323,7 @@ export const letters: ArabicLetter[] = [
     "joinsNext": false,
     "sound": "v / u (cho'zish)",
     "makhrajGroup": "Lab",
-    "makhraj": "Lablar yumaloqlanib \"v\" yoki \"w\" kabi aytiladi. Damma + sukunsiz vov esa \"u\" deb cho'ziladi (jawf)."
+    "makhraj": "Lablar yumaloqlanib \"v\" yoki \"w\" kabi aytiladi. Damma + sukunli vov esa \"u\" deb cho'ziladi (jawf)."
   },
   {
     "char": "ي",
@@ -335,7 +335,7 @@ export const letters: ArabicLetter[] = [
     "joinsNext": true,
     "sound": "y / i (cho'zish)",
     "makhrajGroup": "Til",
-    "makhraj": "Til o'rtasi tanglayga ko'tariladi, o'zbekcha \"y\" (yo'l) kabi. Kasra + sukunsiz ya esa \"i\" deb cho'ziladi (jawf)."
+    "makhraj": "Til o'rtasi tanglayga ko'tariladi, o'zbekcha \"y\" (yo'l) kabi. Kasra + sukunli ya esa \"i\" deb cho'ziladi (jawf)."
   }
 ];
 
@@ -488,7 +488,7 @@ export const tajweedRules: TajweedRule[] = [
     "howTo": [
       "Idg'om \"qo'shib yuborish\" degani. Sukunli نْ yoki tanvin (ـً ـٍ ـٌ) dan keyin so'zning boshida (keyingi so'zda) ي ر م ل و ن harflaridan biri kelsa, nun alohida eshitilmaydi, uning o'rniga keyingi harf shaddali bo'lib o'qiladi.",
       "Idg'om ikki xil: g'unnali (burunga ovoz bilan) ي ن م و harflari bilan, g'unnasiz ل ر harflari bilan. Masalan \"مِن يَقُولُ\" yaqulu-ga qo'shiladi va burundan 2 harakat g'unna chiqadi; \"مِن رَّبِّهِمْ\" da esa nun yo'qolib, ر shaddali bo'ladi, g'unnasiz.",
-      "Hanafiy qiroatda ham shunday: ل va ر da g'unna yo'q, qolgan to'rt harfda g'unna bor. Eslang, nun va keyingi harf bitta so'z ichida bo'lsa (masalan دُنْيَا، صِنْوَانٌ) idg'om bo'lmaydi, u izhar bo'ladi.",
+      "Hafs rivoyatida ham shunday: ل va ر da g'unna yo'q, qolgan to'rt harfda g'unna bor. Eslang, nun va keyingi harf bitta so'z ichida bo'lsa (masalan دُنْيَا، صِنْوَانٌ) idg'om bo'lmaydi, u izhar bo'ladi.",
       "Mashq qilish uchun: avval nunni aniq aytib ko'ring, keyin uni \"yutib\" yuboring va keyingi harfni kuchaytirib (shadda bilan) o'qing."
     ],
     "examples": [
@@ -804,7 +804,7 @@ export const tajweedRules: TajweedRule[] = [
     "howTo": [
       "Madd \"cho'zish\" degani. Cho'zuvchi harflar uchta: alif (ا) fatha dan keyin, vov (و) damma dan keyin sukunli, ya (ي) kasra dan keyin sukunli. Ular \"aa, uu, ii\" deb cho'ziladi.",
       "Asl (tabiiy) madd 2 harakat, ya'ni ikki barmoqni yumib ochish vaqti kabi. Bu hamzasiz va sukunsiz oddiy cho'zish.",
-      "Agar madd harfidan keyin hamza kelsa, madd uzayadi. Bir so'z ichida bo'lsa (masalan جَآءَ) muttasil madd, 4 harakat. Ikki so'z orasida bo'lsa (masalan إِنَّآ أَعْطَيْنَٰكَ) munfasil madd, bu ham 4 harakat. Hanafiy qiroatda ham shunday 4 harakat tavsiya etiladi.",
+      "Agar madd harfidan keyin hamza kelsa, madd uzayadi. Bir so'z ichida bo'lsa (masalan جَآءَ) muttasil madd, 4 harakat. Ikki so'z orasida bo'lsa (masalan إِنَّآ أَعْطَيْنَٰكَ) munfasil madd, bu ham 4 harakat. Hafs rivoyatida ham shunday 4 harakat tavsiya etiladi.",
       "To'xtaganda (waqf) so'z oxiridagi harf sukunli bo'lsa (masalan ٱلْعَٰلَمِينَ), madd arid lissukun bo'ladi: 2, 4 yoki 6 harakatgacha cho'zish mumkin. Doim bir xil ritmda cho'zing."
     ],
     "examples": [
@@ -879,7 +879,7 @@ export const tajweedRules: TajweedRule[] = [
     "howTo": [
       "G'unna burun orqali chiqadigan yoqimli, yumshoq ovoz. U nun va mim harflarida bor. Shaddali ن (نّ) va shaddali م (مّ) da g'unna eng kuchli bo'ladi.",
       "Masalan إِنَّ (inna), ثُمَّ (summa), عَمَّ (amma). Bu so'zlarda nun yoki mimni ikki harakat (taxminan bir soniya) davomida burundan cho'zib, ovozni chiqarasiz.",
-      "O'qishda burningizni yarim yoping, ovoz burundan chiqayotganini his qiling. G'unna ovozni yo'qotmasdan, tekis davom etsin va keyingi harakatga silliq o'tsin.",
+      "Tekshirish: burningizni barmoq bilan yopib ko'ring, ovoz to'xtasa, g'unna to'g'ri chiqyapti. G'unna ovozni yo'qotmasdan, tekis davom etsin va keyingi harakatga silliq o'tsin.",
       "G'unnani qisqa qilib qo'ysangiz, qoida buziladi. Uzoq cho'zib yubormang ham: aniq ikki harakat."
     ],
     "examples": [
