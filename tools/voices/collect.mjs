@@ -36,5 +36,7 @@ for (const t of T.texts) for (const [x] of t.lines) say(t.lang, main[t.lang], x)
 const { parsePath, parsePhrases, MAIN } = await load('path/parse');
 for (const l of ['en', 'ru']) for (const k of parsePhrases(l, (await load(`path/${l}Phrases`)).default)) for (const w of k.words) add(`${MAIN[l]}|${w.term}`, l, CLEARER[w.term] ?? MAIN[l], w.term);
 for (const l of ['en', 'ru']) for (const u of parsePath(l, (await load(`path/${l}`)).default)) { for (const x of u.lines) say(l, x.voice, x.text); for (const w of u.words) add(`${MAIN[l]}|${w.term}`, l, CLEARER[w.term] ?? MAIN[l], w.term); }
+const { parseTalks } = await load('talks/parse');
+for (const l of ['en', 'ru']) for (const x of parseTalks(l, (await load(`talks/${l}`)).default)) for (const p of Object.values(x.places)) { say(l, x.voice, p.text); for (const a of p.answers) say(l, MAIN[l], a.text); }
 fs.writeFileSync(new URL('./clips.json', import.meta.url), JSON.stringify([...out.values()]));
 console.log(out.size, 'keys,', new Set([...out.values()].map((c) => c.voice + c.text)).size, 'unique clips');

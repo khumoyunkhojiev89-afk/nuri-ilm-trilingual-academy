@@ -31,6 +31,7 @@ assert.deepEqual(score('ayah', 30, 3, 60000), { r: 27, ok: 90 }); assert.equal(s
 assert.deepEqual([goal('ayah', 27, 89), goal('ayah', 30, 100), goal('ayah', 4, 100), goal('ayah', 84, 100), goal('ayah', 120, 100)], [27, 33, 5, 85, 120]);
 assert.equal(Math.round(pace(['بِسْمِ', 'ٱللَّهِ', 'و'], 30).reduce((a, b) => a + b)), 6000); assert.equal(juzMinutes(86), 30);
 assert.deepEqual(firstAyahs([{ n: 129 }, { n: 5 }]), [{ n: 129 }]); assert.deepEqual(firstAyahs([{ n: 30 }, { n: 20 }, { n: 20 }, { n: 1 }]).length, 2);
+const { compare, choose } = await import('../src/lib/heard.ts');
 // Small rules that broke before.
 const { review } = await import('../src/lib/sm2.ts'), { toCyr } = await import('../src/lib/cyrillic.ts'), { merge } = await import('../src/lib/merge.ts');
 const evening = new Date(2026, 0, 5, 21).getTime(), card = { id: 'x', track: 'en', ease: 2.5, interval: 0, reps: 0, due: 0 };
@@ -136,5 +137,20 @@ const tone = new Float32Array(RATE * 3).map((_, i) => (i > RATE && i < RATE * 2 
 assert.ok(Math.abs(cut.length / RATE - 1.3) < 0.01 && Math.abs(Math.max(...cut) - 0.9) < 0.01); assert.equal(trim(new Float32Array(100)), null); assert.equal(wav(cut).size, 44 + cut.length * 2);
 console.log(`Tajweed: ${nuns} places with nun agree with the signs of the mushaf`);
 for (const id of Object.keys(same)) assert.ok(quranWords.some((w) => w.id === id), id);
+// Conversations: every place is reached, has a choice or an ending, and no answer is lost.
+const { parseTalks, endings, START } = await load('talks/parse');
+for (const l of ['en', 'ru']) {
+  const list = parseTalks(l, (await load(`talks/${l}`)).default); assert.equal(list.length, 20);
+  for (const x of list) {
+    const seen = new Set([START]); for (const p of seen) { assert.ok(x.places[p], `${x.id}: no @${p}`); x.places[p].answers.forEach((a) => seen.add(a.to)); }
+    for (const [p, y] of Object.entries(x.places)) { assert.ok(seen.has(p) && y.text && y.uz && (y.end ? !y.answers.length : y.answers.length > 1), `${x.id} @${p}`); y.answers.forEach((a, i) => assert.equal(choose(y.answers.map((b) => b.text), [a.text], l), i, `${x.id}: ${a.text}`)); }
+    assert.ok(endings(x).length > 1, x.id);
+  }
+}
+const share = (s, h, l) => compare(s, [h].flat(), l).share;
+assert.equal(share("I'm Dilnoza. It's twenty-five dollars.", "i am dill nose a it's $25", 'en'), 1, 'names are not judged, numbers may be digits');
+assert.equal(share('Приходи́те в четы́ре часа́, за две ты́сячи.', 'приходите в 4 часа за 2000', 'ru'), 1);
+assert.equal(share('Я говорю́ по-ру́сски.', ['я говорит по-русски'], 'ru'), 2 / 3); assert.equal(share('Hello', [], 'en'), 0);
+assert.equal(choose(['Red apples, please.', 'Green apples, please.'], ['apples please'], 'en'), -1, 'not clear: she is asked again');
 console.log(`Qur'an words cover ${Math.round(lemmas.reduce((n, x) => n + (x[0] ? x[3] : 0), 0) / total * 100)}% of the text`);
 console.log(`OK: ${clips.length} voiced items, ${kidWords.length} child words, ${nahv.length} nahv lessons`);

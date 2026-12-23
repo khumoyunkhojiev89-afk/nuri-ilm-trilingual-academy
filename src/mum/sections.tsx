@@ -5,7 +5,9 @@ import { placement, texts, writingPrompts, type Text } from '../data/reading';
 import { enWords } from '../data/englishVocab';
 import { cardOf, cards, hasSound, LEVELS, nextNew, playCard, stripStress, trackName, type Card, type Track } from '../lib/cards';
 import { playAyah, say, stopAll } from '../lib/audio';
+import { allowed, canListen } from '../lib/speech';
 import Shadow from '../components/Shadow';
+import Talks from './Talks';
 import Reader, { Meter, nextSurah } from './Reader';
 import SurahLab from '../components/SurahLab';
 import { NAMES } from '../lib/quran';
@@ -188,7 +190,12 @@ const Hub = (view: V) => function HubSection() {
   const [l, setL] = useState<Lang>('en');
   return <div><SubTabs items={LANGS} value={l} onChange={setL} /><LangHub key={l} cfg={l === 'en' ? enConfig : ruConfig} view={view} /></div>;
 };
-export const Grammar = Hub('grammar'); export const Dialogs = Hub('dialogs'); export const Roles = Hub('role');
+export const Grammar = Hub('grammar'); export const Dialogs = Hub('dialogs');
+const Script = Hub('role');
+export function Roles() {
+  const [v, setV] = useState<'talk' | 'role'>('talk');
+  return <div><SubTabs items={[['talk', 'Tanlovli suhbat'], ['role', "Rolni o'qish"]]} value={v} onChange={setV} />{v === 'talk' ? <Talks /> : <Script />}</div>;
+}
 
 function TextList({ onPick }: { onPick: (x: Text) => void }) {
   const t = useT();
@@ -281,6 +288,7 @@ export function Speaking() {
           <button className="btn-ghost" onClick={() => { addXp(3); if (i === 4) mark('speak'); setI(i + 1); }}>{t('Keyingi')} →</button>
         </div>
       )}
+      {!allowed() && canListen() && <p className="text-sm text-ink/70">🗣️ {t("Telefon nutqingizni tekshirib, qaysi so'zlar tushunarli ekanini ko'rsata oladi. Yoqish: Birga → Ota-ona xonasi → Sozlamalar.")}</p>}
     </div>
   );
 }
