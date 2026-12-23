@@ -28,7 +28,7 @@ for (const q of [...texts.flatMap((t) => t.qs), ...Object.values(placement).flat
 // Reading speed: right words per minute, a faster goal only after a clean reading, whole ayahs.
 const { score, goal, pace, firstAyahs, juzMinutes } = await import('../src/lib/speed.ts');
 assert.deepEqual(score('ayah', 30, 3, 60000), { r: 27, ok: 90 }); assert.equal(score('ayah', 30, 0, 1000), null, 'pressed too early'); assert.equal(score('ayah', 30, 0, 0), null);
-assert.deepEqual([goal('ayah', 27, 90), goal('ayah', 30, 100), goal('ayah', 4, 100), goal('ayah', 84, 100), goal('ayah', 120, 100)], [27, 33, 5, 85, 120]);
+assert.deepEqual([goal('ayah', 27, 89), goal('ayah', 30, 100), goal('ayah', 4, 100), goal('ayah', 84, 100), goal('ayah', 120, 100)], [27, 33, 5, 85, 120]);
 assert.equal(Math.round(pace(['بِسْمِ', 'ٱللَّهِ', 'و'], 30).reduce((a, b) => a + b)), 6000); assert.equal(juzMinutes(86), 30);
 assert.deepEqual(firstAyahs([{ n: 129 }, { n: 5 }]), [{ n: 129 }]); assert.deepEqual(firstAyahs([{ n: 30 }, { n: 20 }, { n: 20 }, { n: 1 }]).length, 2);
 // Small rules that broke before.
@@ -84,6 +84,15 @@ for (const [s, ay] of book) assert.equal(seenIn.get(s), ay.length, `surah ${s} i
 assert.equal(taught.size, nahv.length, 'every grammar lesson is on the path'); assert.equal(new Set(arUnits.map((u) => u.title)).size, arUnits.length);
 const fresh = wordsByUnit(new Map(book)); for (const u of arUnits) assert.ok(fresh[u.id].length >= 3, `${u.id}: ${fresh[u.id].length} new words`);
 console.log(`Qur'an path: ${arUnits.length} lessons, ${Object.values(fresh).flat().length} words`);
+// The eight reading levels: enough words for a lesson, each readable by its rule, and the next level after two passed sittings.
+const { LEVELS, fitsLevel, drillScore, advance, place, SHORT_SURAHS } = await import('../src/lib/levels.ts'), { latin } = await load('quran/latin');
+const amma = book.filter(([s]) => s === 1 || s > 77); for (const [s, ay] of amma) ay.forEach(([, ws], a) => assert.equal(latin[`${s}:${a + 1}`].split(' ').length, ws.length, `${s}:${a + 1}`));
+const juz = [...new Set(amma.flatMap(([, ay]) => ay.flatMap(([, ws]) => ws.map((w) => w[0]))))];
+LEVELS.forEach((l, i) => { const n = i === 7 ? SHORT_SURAHS.length : juz.filter((w) => fitsLevel(i + 1, w)).length; assert.ok(i === 7 || (n >= l.count + 17 && fitsLevel(i + 1, l.ex)), `${l.name}: ${n}`); });
+assert.ok(!fitsLevel(1, 'قُلْ') && !fitsLevel(2, 'رَبِّ') && !fitsLevel(3, 'ٱللَّهِ') && !fitsLevel(4, 'رَبِّ'));
+assert.deepEqual(drillScore(1, 24, 24, 22, 40000), { r: 36, ok: 92, passed: true }); assert.equal(drillScore(1, 24, 24, 24, 60000).passed, false, 'too slow'); assert.equal(drillScore(1, 24, 24, 20, 40000).passed, false, 'too many mistakes'); assert.equal(drillScore(1, 24, 24, 24, 500), null);
+let at1 = advance(place({}), 1, true, ['1|1:1:1'], []); assert.deepEqual(at1, { n: 1, streak: 1, again: ['1|1:1:1'] }); assert.deepEqual(advance(at1, 3, true, [], []), at1, 'practice on another level');
+assert.deepEqual(advance(at1, 1, false, [], []).streak, 0); assert.deepEqual(advance(at1, 1, true, [], ['1|1:1:1']), { n: 2, streak: 0, again: [] });
 for (const id of Object.keys(same)) assert.ok(quranWords.some((w) => w.id === id), id);
 console.log(`Qur'an words cover ${Math.round(lemmas.reduce((n, x) => n + (x[0] ? x[3] : 0), 0) / total * 100)}% of the text`);
 console.log(`OK: ${clips.length} voiced items, ${kidWords.length} child words, ${nahv.length} nahv lessons`);

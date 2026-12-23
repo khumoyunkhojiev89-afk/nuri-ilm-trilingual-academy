@@ -2,9 +2,10 @@ import { useMemo, useState } from 'react';
 import { arSteps } from '../data/letterSteps';
 import { arUnits } from '../data/quran/units';
 import SpeedCoach from '../components/SpeedCoach';
-import { useT } from '../components/ui';
+import { SubTabs, useT } from '../components/ui';
+import ReadLevel, { LevelMap } from './ReadLevel';
 import { firsts, UNIT, type SpeedKind } from '../lib/speed';
-import { stepTask, taskToday, unitTask } from '../lib/speedTasks';
+import { lastStep, onLevels, stepTask, taskToday, unitTask } from '../lib/speedTasks';
 import { getState, useApp } from '../lib/store';
 
 const KINDS: [SpeedKind, string][] = [['ayah', 'Oyatlar'], ['word', "So'zlar"], ['syllable', "Bo'g'inlar"], ['letter', 'Harflar']];
@@ -18,7 +19,7 @@ function Progress() {
       {list.length > 1 && <div className="flex items-end gap-2 h-28">{list.map((x, i) => <div key={i} className="flex-1 max-w-12 text-center text-xs">{x.r}<div className="bg-emerald rounded-t" style={{ height: `${(x.r / max) * 64}px` }} />{x.d.slice(8)}.{x.d.slice(5, 7)}</div>)}</div>}</div>;
   })}</>;
 }
-export default function Speed() {
+function Texts() {
   const t = useT();
   const [id, setId] = useState('');
   const task = useMemo(() => {
@@ -34,4 +35,11 @@ export default function Speed() {
       <Progress />
     </div>
   );
+}
+/** The levels first; while she still learns the letters, the letters themselves. */
+export default function Speed() {
+  const [v, setV] = useState<'levels' | 'texts'>(() => { const { read, rl } = getState(); return onLevels(read, rl) || lastStep(read) < 0 ? 'levels' : 'texts'; });
+  const [level, setLevel] = useState<number>();
+  if (level) return <ReadLevel level={level} onExit={() => setLevel(undefined)} />;
+  return <div><SubTabs items={[['levels', 'Darajalar'], ['texts', 'Matnlar']]} value={v} onChange={setV} />{v === 'levels' ? <LevelMap onOpen={setLevel} /> : <Texts />}</div>;
 }

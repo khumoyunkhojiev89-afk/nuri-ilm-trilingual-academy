@@ -1,13 +1,13 @@
 /** The arithmetic of the reading speed coach. No imports, so tools/check.mjs can run it. */
-export type SpeedKind = 'letter' | 'syllable' | 'word' | 'ayah';
+export type SpeedKind = 'letter' | 'syllable' | 'word' | 'ayah' | 'level';
 /** One timed reading: day, kind, text, right items per minute, share read right (%), first reading of a sitting. */
 export interface SpeedLog { d: string; k: SpeedKind; id: string; r: number; ok: number; first: boolean }
-export const UNIT: Record<SpeedKind, string> = { letter: 'harf/daqiqa', syllable: "bo'g'in/daqiqa", word: "so'z/daqiqa", ayah: "so'z/daqiqa" };
+export const UNIT: Record<SpeedKind, string> = { letter: 'harf/daqiqa', syllable: "bo'g'in/daqiqa", word: "so'z/daqiqa", ayah: "so'z/daqiqa", level: "so'z/daqiqa" };
 /** Faster than this nobody reads aloud: the button was pressed too early. */
-const TOO_FAST: Record<SpeedKind, number> = { letter: 200, syllable: 200, word: 150, ayah: 180 };
+const TOO_FAST: Record<SpeedKind, number> = { letter: 200, syllable: 200, word: 150, ayah: 180, level: 180 };
 /** About 30 minutes for a thirtieth of the Qur'an. After this the coach stops asking for more speed. */
-const ENOUGH: Record<SpeedKind, number> = { letter: 80, syllable: 80, word: 60, ayah: 85 };
-export const ACCURATE = 95;
+const ENOUGH: Record<SpeedKind, number> = { letter: 80, syllable: 80, word: 60, ayah: 85, level: 85 };
+export const ACCURATE = 90;
 const JUZ = 77429 / 30;
 
 /** Right items per minute, the usual measure of reading aloud. Null: it can not be a real reading. */

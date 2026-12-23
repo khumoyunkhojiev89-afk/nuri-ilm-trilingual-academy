@@ -26,7 +26,7 @@ const S: { id: string; pic: string; title: string; sub: string; g: string; C: Co
   { id: 'speak', pic: '🎤', title: 'Gapirish', sub: 'Yozing va solishtiring', g: 'Ingliz va rus tili', C: Speaking },
   { id: 'roles', pic: '🎭', title: 'Suhbat', sub: "Rolga kirib gaplashish", g: 'Ingliz va rus tili', C: Roles },
   { id: 'quran', pic: '🕌', title: "Qur'on o'qish", sub: "114 sura, so'zma-so'z", g: "Qur'on arab tili", C: Quran },
-  { id: 'speed', pic: '⏱️', title: "O'qish tezligi", sub: 'Fokus murabbiyi, 3 daqiqa', g: "Qur'on arab tili", C: Speed },
+  { id: 'speed', pic: '⏱️', title: "O'qish tezligi", sub: 'Fokus murabbiyi, 8 daraja', g: "Qur'on arab tili", C: Speed },
   { id: 'tajweed', pic: '🎨', title: 'Tajvid', sub: 'Rangli qoidalar', g: "Qur'on arab tili", C: TajweedLab },
   { id: 'roots', pic: '🌳', title: 'Ildizlar', sub: "So'z oilalari", g: "Qur'on arab tili", C: Roots },
   { id: 'nahv', pic: '🧭', title: 'Nahv', sub: '40 dars, C1 gacha', g: "Qur'on arab tili", C: Nahv },

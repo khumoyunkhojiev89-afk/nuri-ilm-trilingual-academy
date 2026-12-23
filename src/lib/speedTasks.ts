@@ -4,7 +4,9 @@ import { arUnits, type ArUnit } from '../data/quran/units';
 import { shuffle } from '../components/Practice';
 import { consonant, stepWord, VOWEL } from './letters';
 import { playWord } from './audio';
+import type { AppState } from '../types';
 import { NAMES, surahOf } from './quran';
+import { LEVELS, place } from './levels';
 import { firstAyahs, type SpeedKind, type SpeedLog } from './speed';
 
 export interface SpeedItem { ar: string; /** how it is read, shown after the reading */ hint?: string; play?: () => void; /** the ayah that ends here */ end?: number }
@@ -34,6 +36,8 @@ export function ayahTask(id: string, where: { s: number; a: number }[]): SpeedTa
 export const unitTask = (u: ArUnit) => ayahTask(u.id, u.parts.flatMap(([s, from, to]) => Array.from({ length: to - from + 1 }, (_, i) => ({ s, a: from + i }))));
 
 export const lastStep = (read: string[]) => arSteps.reduce((n, s, i) => (read.includes('ar0:' + s.id) ? i : n), -1);
+/** The eight levels are her daily drill: from joined letters (lesson 10) or the first drill she chose herself, until all are passed. */
+export const onLevels = (read: string[], rl: AppState['rl']) => place(rl).n <= LEVELS.length && (lastStep(read) >= 9 || !!rl.n || read.some((x) => x.startsWith('ar-u')));
 /** The text for today: what she can already read, and of the finished lessons the one she has timed least. */
 export function taskToday(read: string[], log: SpeedLog[]): SpeedTask {
   const done = arUnits.filter((u) => read.includes(u.id)), i = lastStep(read);
