@@ -100,7 +100,7 @@ export const ruAlphabet: CyrLetter[] = [
   "lower": "е",
   "name": "ye",
   "sound": "ye (so'z boshida va unlidan keyin), yumshoq undoshdan keyin \"e\"",
-  "example": "е́да",
+  "example": "еда́",
   "exampleUz": "ovqat"
  },
  {
@@ -555,7 +555,7 @@ export const ruSoundDrills: SoundDrill[] = [
     "phon": "ab-yis-NIT'"
    },
    {
-    "ru": "объе́м",
+    "ru": "объём",
     "uz": "hajm",
     "phon": "ab-YOM"
    },
@@ -693,8 +693,8 @@ export const ruSoundDrills: SoundDrill[] = [
     "phon": "ma-la-KO"
    },
    {
-    "ru": "во́да",
-    "uz": "suv (urg'u boshida)",
+    "ru": "вода́",
+    "uz": "suv (urg'u oxirida)",
     "phon": "va-DA"
    },
    {
@@ -993,8 +993,8 @@ export const ruGrammar: GrammarLesson[] = [
     "uz": "Bu mening uyim."
    },
    {
-    "src": "У меня́ есть ма́льчик.",
-    "uz": "Mening o'g'il bolam bor."
+    "src": "У меня́ есть сын.",
+    "uz": "Mening o'g'lim bor."
    }
   ],
   "builders": [
@@ -1183,7 +1183,7 @@ export const ruGrammar: GrammarLesson[] = [
   "level": "A2",
   "body": [
    "Kelasi zamonning ikki yo'li bor. Birinchisi: \"быть\" fe'lining kelasi zamon shakli + infinitiv: я бу́ду рабо́тать, ты бу́дешь, он бу́дет, мы бу́дем, вы бу́дете, они́ бу́дут. Bu davomli yoki takroriy harakat uchun.",
-   "Ikkinchisi: bir marta tugaydigan harakat (tugallangan fe'l, сове́ршенный вид). Bunday fe'l tuslanishi hozirgi zamon shakliga o'xshaydi, lekin kelasi zamonni bildiradi: я куплю́ хлеб (men non sotib olaman), я позвоню́ (men qo'ng'iroq qilaman), я сде́лаю (men qilib qo'yaman).",
+   "Ikkinchisi: bir marta tugaydigan harakat (tugallangan fe'l, соверше́нный вид). Bunday fe'l tuslanishi hozirgi zamon shakliga o'xshaydi, lekin kelasi zamonni bildiradi: я куплю́ хлеб (men non sotib olaman), я позвоню́ (men qo'ng'iroq qilaman), я сде́лаю (men qilib qo'yaman).",
    "Ish-harakatning natijasi muhim bo'lsa - tugallangan fe'lni, jarayon yoki odat muhim bo'lsa - \"бу́ду + infinitiv\" ni tanlang. A2 darajasida asosan \"бу́ду + infinitiv\" va bir nechta tayyor fe'l (куплю́, позвоню́, приду́) yetarli."
   ],
   "examples": [
@@ -1325,7 +1325,7 @@ export const ruGrammar: GrammarLesson[] = [
   "level": "A1",
   "body": [
    "Rus tilida \"ha/yo'q\" savollari faqat ohang bilan tuziladi: Вы до́ма? (Siz uydamisiz?) - gap oxirida ovoz ko'tariladi. Boshqa savollar uchun savol so'zi ishlatiladi: кто (kim), что (nima), где (qayerda), куда́ (qayerga), отку́да (qayerdan), когда́ (qachon), почему́ (nega), заче́м (nima uchun), как (qanday), како́й (qanday/qaysi), ско́лько (qancha), чей (kimning).",
-   "Savol so'zi odatda gap boshida turadi: Где апте́ка? Когда́ при́ём? Ско́лько э́то сто́ит? \"Где\" - joylashuv uchun, \"куда́\" - yo'nalish uchun: Где вы? (Siz qayerdasiz?) - Куда́ вы идёте? (Siz qayerga ketyapsiz?).",
+   "Savol so'zi odatda gap boshida turadi: Где апте́ка? Когда́ приём? Ско́лько э́то сто́ит? \"Где\" - joylashuv uchun, \"куда́\" - yo'nalish uchun: Где вы? (Siz qayerdasiz?) - Куда́ вы идёте? (Siz qayerga ketyapsiz?).",
    "\"Како́й\" otning jinsiga moslashadi: како́й дом, кака́я кварти́ра, како́е окно́, каки́е кни́ги. Shu so'zlarni yod olsangiz, har qanday vaziyatda savol bera olasiz."
   ],
   "examples": [
@@ -1465,8 +1465,8 @@ export const ruGrammar: GrammarLesson[] = [
   "level": "A2",
   "body": [
    "Rus tilida 6 ta kelishik bor. Dastlabki uchtasi kundalik nutqda eng ko'p kerak. Bosh kelishik (имени́тельный) - ot lug'atdagi shaklida, \"kim? nima?\": Э́то кни́га.",
-   "Tushum kelishigi (вини́тельный) - harakat qaratilgan narsa, \"kimni? nimani?\". Ayol jinsidagi -а ga tugaydigan so'zlar -у bo'ladi: кни́га - кни́гу, во́да - во́ду. -я - -ю: семья́ - семью́. Erkak jinsidagi jonsiz otlar o'zgarmaydi: Я ви́жу дом. Jonli erkak jinsida qaratqich kelishigi shakli ishlatiladi: Я ви́жу бра́та.",
-   "O'rin-payt kelishigi (предло́жный) doim predlog (в, на, о) bilan keladi: \"qayerda? nimada?\". Odatda -е qo'shiladi: в шко́ле, на рабо́те, в Ташке́нте; -ия, -ие ga tugasa -ии: в больни́це. \"В\" - yopiq joylarda, \"на\" - ochiq joy, tadbir va transportda: на ры́нке, на авто́бусе."
+   "Tushum kelishigi (вини́тельный) - harakat qaratilgan narsa, \"kimni? nimani?\". Ayol jinsidagi -а ga tugaydigan so'zlar -у bo'ladi: кни́га - кни́гу, вода́ - во́ду. -я - -ю: семья́ - семью́. Erkak jinsidagi jonsiz otlar o'zgarmaydi: Я ви́жу дом. Jonli erkak jinsida qaratqich kelishigi shakli ishlatiladi: Я ви́жу бра́та.",
+   "O'rin-payt kelishigi (предло́жный) doim predlog (в, на, о) bilan keladi: \"qayerda? nimada?\". Odatda -е qo'shiladi: в шко́ле, на рабо́те, в Ташке́нте; в больни́це; -ия, -ие ga tugasa -ии: в Росси́и. \"В\" - yopiq joylarda, \"на\" - ochiq joy, tadbir va transportda: на ры́нке, на авто́бусе."
   ],
   "examples": [
    {
@@ -1534,7 +1534,7 @@ export const ruGrammar: GrammarLesson[] = [
   "title": "Kelishiklar II: qaratqich, jo'nalish, vosita",
   "level": "A2",
   "body": [
-   "Qaratqich kelishigi (роди́тельный) - \"kimning? nimaning?\" va \"yo'q\" (нет) bilan: нет вре́мени, стака́н воды́, из Ташке́нта, у меня́ (menda). Ayol jinsida -а - -ы: ма́ма - ма́мы, во́да - воды́; erkak jinsida -а: бра́та, Ташке́нта; -ь, -й da -я.",
+   "Qaratqich kelishigi (роди́тельный) - \"kimning? nimaning?\" va \"yo'q\" (нет) bilan: нет вре́мени, стака́н воды́, из Ташке́нта, у меня́ (menda). Ayol jinsida -а - -ы: ма́ма - ма́мы, вода́ - воды́; erkak jinsida -а: бра́та, Ташке́нта; -ь, -й da -я.",
    "Jo'nalish kelishigi (да́тельный) - \"kimga? nimaga?\": Я звоню́ ма́ме (Men onamga qo'ng'iroq qilyapman). Ayol jinsida -е, erkak jinsida -у: ма́ма - ма́ме, брат - бра́ту. Foydali qurilma: Мне ну́жно (Menga kerak), Мне хо́лодно (Menga sovuq), Мне жа́рко.",
    "Vosita kelishigi (твори́тельный) - \"kim bilan? nima bilan?\" va kasb nomi: чай с лимо́ном, с ма́мой, Я рабо́таю врачо́м. Erkak va o'rta jinsda -ом/-ем, ayol jinsida -ой/-ей: брат - с бра́том, ма́ма - с ма́мой, окно́ - перед окно́м. \"С\" (\"bilan\") predlogini unutmang."
   ],
@@ -1901,9 +1901,9 @@ export const ruDialogues: Dialogue[] = [
    },
    {
     "speaker": "Конду́ктор",
-    "text": "Четы́ре остано́вки. Я вам ска́жу.",
+    "text": "Четы́ре остано́вки. Я вам скажу́.",
     "uz": "To'rt bekat. Men sizga aytaman.",
-    "phon": "chi-TY-ri as-ta-NOV-ki. ya vam SKA-zhu."
+    "phon": "chi-TY-ri as-ta-NOV-ki. ya vam ska-ZHU."
    }
   ]
  },
@@ -2060,9 +2060,9 @@ export const ruDialogues: Dialogue[] = [
    },
    {
     "speaker": "Мари́я",
-    "text": "Я врач. Вот мой телефо́н. Звони́те, е́сли ну́жна по́мощь.",
+    "text": "Я врач. Вот мой телефо́н. Звони́те, е́сли нужна́ по́мощь.",
     "uz": "Men shifokorman. Mana telefonim. Yordam kerak bo'lsa, qo'ng'iroq qiling.",
-    "phon": "ya vrach. vot moy ti-li-FON. zva-NI-te, YES-li NUJ-na PO-mashch."
+    "phon": "ya vrach. vot moy ti-li-FON. zva-NI-te, YES-li nuj-NA PO-mashch."
    },
    {
     "speaker": "Дилно́за",

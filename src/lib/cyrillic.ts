@@ -10,7 +10,9 @@ const single: Record<string, string> = {
   p: 'п', q: 'қ', r: 'р', s: 'с', t: 'т', u: 'у', v: 'в', x: 'х', y: 'й', z: 'з', "'": 'ъ', '’': 'ъ', 'ʼ': 'ъ',
 };
 
-export function toCyr(s: string): string {
+/** Words in `keep` stay in Latin: English words quoted inside an Uzbek explanation. */
+export function toCyr(s: string, keep?: Set<string>): string {
+  if (keep) return s.split(/(-?[A-Za-z]+(?:['’][A-Za-z]+)*['’]?)/).map((x, i) => (i % 2 && keep.has(x.toLowerCase().replace('’', "'")) ? x : toCyr(x))).join('');
   let out = s;
   for (const [re, to] of map) out = out.replace(re, to);
   // "e" at word start is "э"

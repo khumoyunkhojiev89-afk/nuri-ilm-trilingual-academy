@@ -2,84 +2,220 @@ import type { Deck, WordCard } from '../types';
 
 export const enDecks: Deck[] = [
  {
-  "id": "en-numbers",
-  "title": "Sonlar",
-  "emoji": "🔢"
+  "id": "en-phrases",
+  "title": "Birinchi iboralar",
+  "emoji": "👋",
+  "level": "A0"
  },
  {
-  "id": "en-days",
-  "title": "Hafta kunlari va oylar",
-  "emoji": "📅"
+  "id": "en-basic",
+  "title": "Eng kerakli so'zlar",
+  "emoji": "🧩",
+  "level": "A0"
  },
  {
   "id": "en-family",
   "title": "Oila va yaqinlar",
-  "emoji": "👨‍👩‍👧"
+  "emoji": "👨‍👩‍👧",
+  "level": "A0"
  },
  {
   "id": "en-food",
   "title": "Ovqat va mahsulotlar",
-  "emoji": "🍎"
+  "emoji": "🍎",
+  "level": "A0"
+ },
+ {
+  "id": "en-numbers",
+  "title": "Sonlar",
+  "emoji": "🔢",
+  "level": "A0"
  },
  {
   "id": "en-home",
   "title": "Uy va xonalar",
-  "emoji": "🏠"
- },
- {
-  "id": "en-body",
-  "title": "Tana va salomatlik",
-  "emoji": "🩺"
- },
- {
-  "id": "en-clothes",
-  "title": "Kiyim-kechak",
-  "emoji": "👗"
- },
- {
-  "id": "en-time",
-  "title": "Vaqt",
-  "emoji": "⏰"
- },
- {
-  "id": "en-places",
-  "title": "Joylar",
-  "emoji": "📍"
+  "emoji": "🏠",
+  "level": "A0"
  },
  {
   "id": "en-verbs",
   "title": "Asosiy fe'llar",
-  "emoji": "🏃‍♀️"
+  "emoji": "🏃‍♀️",
+  "level": "A0"
  },
  {
   "id": "en-adjectives",
   "title": "Sifatlar",
-  "emoji": "🎨"
+  "emoji": "🎨",
+  "level": "A0"
+ },
+ {
+  "id": "en-days",
+  "title": "Hafta kunlari va oylar",
+  "emoji": "📅",
+  "level": "A0"
+ },
+ {
+  "id": "en-place",
+  "title": "Qayerda? Yo'nalish",
+  "emoji": "🧭",
+  "level": "A0"
+ },
+ {
+  "id": "en-numbers2",
+  "title": "Sonlar: 11 dan millionga",
+  "emoji": "🔢",
+  "level": "A0"
+ },
+ {
+  "id": "en-body",
+  "title": "Tana va salomatlik",
+  "emoji": "🩺",
+  "level": "A1"
+ },
+ {
+  "id": "en-clothes",
+  "title": "Kiyim-kechak",
+  "emoji": "👗",
+  "level": "A1"
+ },
+ {
+  "id": "en-time",
+  "title": "Vaqt",
+  "emoji": "⏰",
+  "level": "A1"
+ },
+ {
+  "id": "en-places",
+  "title": "Joylar",
+  "emoji": "📍",
+  "level": "A1"
  },
  {
   "id": "en-shopping",
   "title": "Xarid va pul",
-  "emoji": "🛍️"
- },
- {
-  "id": "en-travel",
-  "title": "Sayohat",
-  "emoji": "✈️"
- },
- {
-  "id": "en-feelings",
-  "title": "His-tuyg'ular",
-  "emoji": "😊"
- },
- {
-  "id": "en-work",
-  "title": "Ish va ta'lim",
-  "emoji": "📚"
+  "emoji": "🛍️",
+  "level": "A1"
  },
  {
   "id": "en-nature",
   "title": "Ob-havo va tabiat",
-  "emoji": "🌤️"
+  "emoji": "🌤️",
+  "level": "A1"
+ },
+ {
+  "id": "en-feelings",
+  "title": "His-tuyg'ular",
+  "emoji": "😊",
+  "level": "A1"
+ },
+ {
+  "id": "en-daily",
+  "title": "Kundalik hayot",
+  "emoji": "🧹",
+  "level": "A1"
+ },
+ {
+  "id": "en-kitchen",
+  "title": "Oshxona va pishirish",
+  "emoji": "🍳",
+  "level": "A1"
+ },
+ {
+  "id": "en-food2",
+  "title": "Meva, sabzavot, taom",
+  "emoji": "🥗",
+  "level": "A1"
+ },
+ {
+  "id": "en-children",
+  "title": "Bolalar bilan",
+  "emoji": "🧸",
+  "level": "A1"
+ },
+ {
+  "id": "en-health",
+  "title": "Sog'liq",
+  "emoji": "💊",
+  "level": "A1"
+ },
+ {
+  "id": "en-market",
+  "title": "Bozorda",
+  "emoji": "🧺",
+  "level": "A1"
+ },
+ {
+  "id": "en-city",
+  "title": "Shaharda",
+  "emoji": "🏙️",
+  "level": "A1"
+ },
+ {
+  "id": "en-verbs2",
+  "title": "Ko'proq fe'llar",
+  "emoji": "⚙️",
+  "level": "A1"
+ },
+ {
+  "id": "en-adj2",
+  "title": "Ko'proq sifatlar va ranglar",
+  "emoji": "🌈",
+  "level": "A1"
+ },
+ {
+  "id": "en-travel",
+  "title": "Sayohat",
+  "emoji": "✈️",
+  "level": "A2"
+ },
+ {
+  "id": "en-work",
+  "title": "Ish va ta'lim",
+  "emoji": "📚",
+  "level": "A2"
+ },
+ {
+  "id": "en-guests",
+  "title": "Mehmon va qarindoshlar",
+  "emoji": "🍵",
+  "level": "A2"
+ },
+ {
+  "id": "en-school2",
+  "title": "Maktab va bilim",
+  "emoji": "🏫",
+  "level": "A2"
+ },
+ {
+  "id": "en-tech",
+  "title": "Telefon va internet",
+  "emoji": "📱",
+  "level": "A2"
+ },
+ {
+  "id": "en-nature2",
+  "title": "Tabiat va hayvonlar",
+  "emoji": "🐘",
+  "level": "A2"
+ },
+ {
+  "id": "en-time2",
+  "title": "Vaqt haqida ko'proq",
+  "emoji": "⏳",
+  "level": "A2"
+ },
+ {
+  "id": "en-work2",
+  "title": "Ish va qarorlar",
+  "emoji": "💼",
+  "level": "B1"
+ },
+ {
+  "id": "en-mind",
+  "title": "Fikr va tuyg'ular",
+  "emoji": "💭",
+  "level": "B1"
  }
 ];
 
@@ -90,8 +226,8 @@ export const enWords: WordCard[] = [
   "term": "zero",
   "uz": "nol",
   "phon": "zirou",
-  "example": "The thermometer went down below zero.",
-  "exampleUz": "Termometr noldan pastga tushdi."
+  "example": "The temperature is zero.",
+  "exampleUz": "Harorat nol daraja."
  },
  {
   "id": "en-002",
@@ -99,8 +235,8 @@ export const enWords: WordCard[] = [
   "term": "one",
   "uz": "bir",
   "phon": "van",
-  "example": "One can't expect everything from schools.",
-  "exampleUz": "Maktablardan hamma narsani kutib bo'lmaydi."
+  "example": "I have one brother.",
+  "exampleUz": "Mening bitta akam bor."
  },
  {
   "id": "en-003",
@@ -117,8 +253,8 @@ export const enWords: WordCard[] = [
   "term": "three",
   "uz": "uch",
   "phon": "sri",
-  "example": "Hey, look, a three-headed monkey!",
-  "exampleUz": "Hoy, qarang, uch boshli maymun!"
+  "example": "We have three cats.",
+  "exampleUz": "Bizda uchta mushuk bor."
  },
  {
   "id": "en-005",
@@ -144,8 +280,8 @@ export const enWords: WordCard[] = [
   "term": "six",
   "uz": "olti",
   "phon": "siks",
-  "example": "The train was due at six.",
-  "exampleUz": "Qaroqchilar yetti dengizda suzgan."
+  "example": "The train comes at six.",
+  "exampleUz": "Poyezd soat oltida keladi."
  },
  {
   "id": "en-008",
@@ -153,8 +289,8 @@ export const enWords: WordCard[] = [
   "term": "seven",
   "uz": "yetti",
   "phon": "seven",
-  "example": "The pirates sailed the seven seas.",
-  "exampleUz": "Dars sakkiz yarimgacha boshlanmaydi."
+  "example": "There are seven days in a week.",
+  "exampleUz": "Bir haftada yetti kun bor."
  },
  {
   "id": "en-009",
@@ -162,8 +298,8 @@ export const enWords: WordCard[] = [
   "term": "eight",
   "uz": "sakkiz",
   "phon": "eyt",
-  "example": "Class doesn't begin until eight-thirty.",
-  "exampleUz": "Kitobingizni to'qqizinchi sahifaga oching."
+  "example": "The lesson starts at eight.",
+  "exampleUz": "Dars soat sakkizda boshlanadi."
  },
  {
   "id": "en-010",
@@ -171,8 +307,8 @@ export const enWords: WordCard[] = [
   "term": "nine",
   "uz": "to'qqiz",
   "phon": "nayn",
-  "example": "Open your book to page nine.",
-  "exampleUz": "Soatingiz o'n daqiqa orqada qolyapti."
+  "example": "The shop opens at nine.",
+  "exampleUz": "Do'kon soat to'qqizda ochiladi."
  },
  {
   "id": "en-011",
@@ -180,8 +316,8 @@ export const enWords: WordCard[] = [
   "term": "ten",
   "uz": "o'n",
   "phon": "ten",
-  "example": "Your watch is ten minutes slow.",
-  "exampleUz": "Soatingiz o'n daqiqa orqada qolyapti."
+  "example": "I have ten fingers.",
+  "exampleUz": "Mening o'nta barmog'im bor."
  },
  {
   "id": "en-012",
@@ -216,8 +352,8 @@ export const enWords: WordCard[] = [
   "term": "fifty",
   "uz": "ellik",
   "phon": "fifti",
-  "example": "The bill amounts to fifty dollars.",
-  "exampleUz": "Hisob ellik dollarni tashkil qiladi."
+  "example": "This bag costs fifty dollars.",
+  "exampleUz": "Bu sumka ellik dollar turadi."
  },
  {
   "id": "en-016",
@@ -252,8 +388,8 @@ export const enWords: WordCard[] = [
   "term": "first",
   "uz": "birinchi",
   "phon": "ferst",
-  "example": "First, you have to stop smoking.",
-  "exampleUz": "Avvalo, siz chekishni tashlashingiz kerak."
+  "example": "This is my first lesson.",
+  "exampleUz": "Bu mening birinchi darsim."
  },
  {
   "id": "en-020",
@@ -279,8 +415,8 @@ export const enWords: WordCard[] = [
   "term": "Tuesday",
   "uz": "seshanba",
   "phon": "tyuzdey",
-  "example": "The meeting was arranged for Tuesday.",
-  "exampleUz": "Uchrashuv seshanbaga belgilandi."
+  "example": "The meeting is on Tuesday.",
+  "exampleUz": "Uchrashuv seshanba kuni."
  },
  {
   "id": "en-023",
@@ -315,8 +451,8 @@ export const enWords: WordCard[] = [
   "term": "Saturday",
   "uz": "shanba",
   "phon": "saterdey",
-  "example": "Christmas fell on Saturday that year.",
-  "exampleUz": "O'sha yili Rojdestvo shanba kuniga to'g'ri kelgan."
+  "example": "We rest on Saturday.",
+  "exampleUz": "Biz shanba kuni dam olamiz."
  },
  {
   "id": "en-027",
@@ -396,8 +532,8 @@ export const enWords: WordCard[] = [
   "term": "July",
   "uz": "iyul",
   "phon": "dzhulay",
-  "example": "He was born on July 28th, 1888.",
-  "exampleUz": "U 1888-yil 28-iyulda tug'ilgan."
+  "example": "My son was born in July.",
+  "exampleUz": "O'g'lim iyulda tug'ilgan."
  },
  {
   "id": "en-036",
@@ -450,8 +586,8 @@ export const enWords: WordCard[] = [
   "term": "mother",
   "uz": "ona",
   "phon": "mazer",
-  "example": "Your mother is in critical condition.",
-  "exampleUz": "Onangizning ahvoli og'ir."
+  "example": "My mother is at home.",
+  "exampleUz": "Onam uyda."
  },
  {
   "id": "en-042",
@@ -459,8 +595,8 @@ export const enWords: WordCard[] = [
   "term": "father",
   "uz": "ota",
   "phon": "fazer",
-  "example": "I'd like to see your father.",
-  "exampleUz": "Men otangizni ko'rmoqchiman."
+  "example": "My father works in an office.",
+  "exampleUz": "Otam ofisda ishlaydi."
  },
  {
   "id": "en-043",
@@ -468,8 +604,8 @@ export const enWords: WordCard[] = [
   "term": "parents",
   "uz": "ota-ona",
   "phon": "peyrents",
-  "example": "Your parents didn't come, did they?",
-  "exampleUz": "Ota-onangiz kelmadi, shundaymi?"
+  "example": "My parents live in Tashkent.",
+  "exampleUz": "Ota-onam Toshkentda yashaydi."
  },
  {
   "id": "en-044",
@@ -495,8 +631,8 @@ export const enWords: WordCard[] = [
   "term": "son",
   "uz": "o'g'il",
   "phon": "san",
-  "example": "Why do you accuse my son?",
-  "exampleUz": "Nega o'g'limni ayblayapsiz?"
+  "example": "My son is five years old.",
+  "exampleUz": "O'g'lim besh yoshda."
  },
  {
   "id": "en-047",
@@ -522,8 +658,8 @@ export const enWords: WordCard[] = [
   "term": "sister",
   "uz": "opa yoki singil",
   "phon": "sister",
-  "example": "What has become of your sister?",
-  "exampleUz": "Opangiz nima bo'ldi?"
+  "example": "My sister is a student.",
+  "exampleUz": "Singlim talaba."
  },
  {
   "id": "en-050",
@@ -576,8 +712,8 @@ export const enWords: WordCard[] = [
   "term": "child",
   "uz": "bola",
   "phon": "chayld",
-  "example": "You must look after the child.",
-  "exampleUz": "Siz bolaga qarashingiz kerak."
+  "example": "The child is playing.",
+  "exampleUz": "Bola o'ynayapti."
  },
  {
   "id": "en-056",
@@ -585,8 +721,8 @@ export const enWords: WordCard[] = [
   "term": "baby",
   "uz": "chaqaloq",
   "phon": "beybi",
-  "example": "This baby penguin is too cute!",
-  "exampleUz": "Bu pingvin bolasi juda yoqimtoy!"
+  "example": "The baby is sleeping.",
+  "exampleUz": "Chaqaloq uxlayapti."
  },
  {
   "id": "en-057",
@@ -612,8 +748,8 @@ export const enWords: WordCard[] = [
   "term": "friend",
   "uz": "do'st",
   "phon": "frend",
-  "example": "You're a friend of Tom's, eh?",
-  "exampleUz": "Siz Tomning do'stisiz, a?"
+  "example": "Dilnoza is my best friend.",
+  "exampleUz": "Dilnoza mening eng yaqin do'stim."
  },
  {
   "id": "en-060",
@@ -630,8 +766,8 @@ export const enWords: WordCard[] = [
   "term": "bread",
   "uz": "non",
   "phon": "bred",
-  "example": "Do you have bread for lunch?",
-  "exampleUz": "Tushlikka noningiz bormi?"
+  "example": "We buy bread every day.",
+  "exampleUz": "Biz har kuni non sotib olamiz."
  },
  {
   "id": "en-062",
@@ -639,8 +775,8 @@ export const enWords: WordCard[] = [
   "term": "rice",
   "uz": "guruch",
   "phon": "rays",
-  "example": "Rice is good with miso soup.",
-  "exampleUz": "Guruch miso sho'rva bilan yaxshi ketadi."
+  "example": "We cook rice with meat.",
+  "exampleUz": "Biz guruchni go'sht bilan pishiramiz."
  },
  {
   "id": "en-063",
@@ -648,8 +784,8 @@ export const enWords: WordCard[] = [
   "term": "meat",
   "uz": "go'sht",
   "phon": "mit",
-  "example": "That's the meat of a hen.",
-  "exampleUz": "Bu tovuqning go'shti."
+  "example": "This meat is fresh.",
+  "exampleUz": "Bu go'sht yangi."
  },
  {
   "id": "en-064",
@@ -666,8 +802,8 @@ export const enWords: WordCard[] = [
   "term": "fish",
   "uz": "baliq",
   "phon": "fish",
-  "example": "Did you ever see the fish?",
-  "exampleUz": "Siz hech baliqni ko'rganmisiz?"
+  "example": "I cook fish on Thursday.",
+  "exampleUz": "Men payshanba kuni baliq pishiraman."
  },
  {
   "id": "en-066",
@@ -675,8 +811,8 @@ export const enWords: WordCard[] = [
   "term": "egg",
   "uz": "tuxum",
   "phon": "eg",
-  "example": "The hen has laid an egg.",
-  "exampleUz": "Tovuq tuxum qo'ydi."
+  "example": "I eat an egg for breakfast.",
+  "exampleUz": "Men nonushtaga tuxum yeyman."
  },
  {
   "id": "en-067",
@@ -702,8 +838,8 @@ export const enWords: WordCard[] = [
   "term": "water",
   "uz": "suv",
   "phon": "voter",
-  "example": "Gold is far heavier than water.",
-  "exampleUz": "Oltin suvdan ancha og'ir."
+  "example": "Drink water every day.",
+  "exampleUz": "Har kuni suv iching."
  },
  {
   "id": "en-070",
@@ -729,8 +865,8 @@ export const enWords: WordCard[] = [
   "term": "orange",
   "uz": "apelsin",
   "phon": "orinj",
-  "example": "\"Yes, orange juice please,\" says Mike.",
-  "exampleUz": "\"Ha, apelsin sharbati bo'lsin,\" dedi Mayk."
+  "example": "This orange is sweet.",
+  "exampleUz": "Bu apelsin shirin."
  },
  {
   "id": "en-073",
@@ -810,8 +946,8 @@ export const enWords: WordCard[] = [
   "term": "sugar",
   "uz": "shakar",
   "phon": "shugar",
-  "example": "Sugar replaced honey as a sweetener.",
-  "exampleUz": "Shakar shirinlik sifatida asalning o'rnini egalladi."
+  "example": "I drink tea without sugar.",
+  "exampleUz": "Men choyni shakarsiz ichaman."
  },
  {
   "id": "en-082",
@@ -828,8 +964,8 @@ export const enWords: WordCard[] = [
   "term": "house",
   "uz": "uy (bino)",
   "phon": "haus",
-  "example": "What direction does your house face?",
-  "exampleUz": "Uyingizning old tomoni qaysi tomonga qaragan?"
+  "example": "Our house is big.",
+  "exampleUz": "Uyimiz katta."
  },
  {
   "id": "en-084",
@@ -891,8 +1027,8 @@ export const enWords: WordCard[] = [
   "term": "table",
   "uz": "stol",
   "phon": "teybl",
-  "example": "Could we have a table outside?",
-  "exampleUz": "Tashqaridan stol topib bera olasizmi?"
+  "example": "The table is new.",
+  "exampleUz": "Stol yangi."
  },
  {
   "id": "en-091",
@@ -900,8 +1036,8 @@ export const enWords: WordCard[] = [
   "term": "chair",
   "uz": "stul",
   "phon": "cheyr",
-  "example": "Your chair is identical to mine.",
-  "exampleUz": "Stulingiz meniki bilan bir xil."
+  "example": "This chair is broken.",
+  "exampleUz": "Bu stul singan."
  },
  {
   "id": "en-092",
@@ -963,8 +1099,8 @@ export const enWords: WordCard[] = [
   "term": "floor",
   "uz": "pol",
   "phon": "flo'r",
-  "example": "Your glasses fell on the floor.",
-  "exampleUz": "Ko'zoynagingiz polga tushib ketdi."
+  "example": "The child is sitting on the floor.",
+  "exampleUz": "Bola polda o'tiribdi."
  },
  {
   "id": "en-099",
@@ -990,8 +1126,8 @@ export const enWords: WordCard[] = [
   "term": "fridge",
   "uz": "muzlatgich",
   "phon": "fridj",
-  "example": "I never saw a red fridge.",
-  "exampleUz": "Men hech qachon qizil muzlatgichni ko'rmaganman."
+  "example": "The milk is in the fridge.",
+  "exampleUz": "Sut muzlatgichda."
  },
  {
   "id": "en-102",
@@ -1044,8 +1180,8 @@ export const enWords: WordCard[] = [
   "term": "nose",
   "uz": "burun",
   "phon": "nouz",
-  "example": "Your nose is running. Blow it.",
-  "exampleUz": "Burningizdan suv oqyapti. Uni tozalang."
+  "example": "Your nose is red.",
+  "exampleUz": "Burningiz qizargan."
  },
  {
   "id": "en-108",
@@ -1053,8 +1189,8 @@ export const enWords: WordCard[] = [
   "term": "mouth",
   "uz": "og'iz",
   "phon": "mauz",
-  "example": "That word dropped from his mouth.",
-  "exampleUz": "Bu so'z uning og'zidan chiqib ketdi."
+  "example": "Open your mouth, please.",
+  "exampleUz": "Iltimos, og'zingizni oching."
  },
  {
   "id": "en-109",
@@ -1087,7 +1223,7 @@ export const enWords: WordCard[] = [
   "id": "en-112",
   "deck": "en-body",
   "term": "arm",
-  "uz": "qo'l (yelka)",
+  "uz": "qo'l (yelkadan kaftgacha)",
   "phon": "arm",
   "example": "My arm is tired.",
   "exampleUz": "Qo'lim charchagan."
@@ -1096,7 +1232,7 @@ export const enWords: WordCard[] = [
   "id": "en-113",
   "deck": "en-body",
   "term": "leg",
-  "uz": "oyoq (son)",
+  "uz": "oyoq (to'liq)",
   "phon": "leg",
   "example": "My leg hurts.",
   "exampleUz": "Oyog'im og'riyapti."
@@ -1105,7 +1241,7 @@ export const enWords: WordCard[] = [
   "id": "en-114",
   "deck": "en-body",
   "term": "foot",
-  "uz": "oyoq (kaft)",
+  "uz": "oyoq (panja, tovon)",
   "phon": "fut",
   "example": "My foot is cold.",
   "exampleUz": "Oyog'im sovuq."
@@ -1116,8 +1252,8 @@ export const enWords: WordCard[] = [
   "term": "heart",
   "uz": "yurak",
   "phon": "hart",
-  "example": "My heart was filled with happiness.",
-  "exampleUz": "Yuragim baxtga to'ldi."
+  "example": "Walking is good for your heart.",
+  "exampleUz": "Yurish yurakka foydali."
  },
  {
   "id": "en-116",
@@ -1125,8 +1261,8 @@ export const enWords: WordCard[] = [
   "term": "stomach",
   "uz": "oshqozon, qorin",
   "phon": "stamak",
-  "example": "My stomach is clenched with hunger.",
-  "exampleUz": "Qornim ochlikdan qisilib ketdi."
+  "example": "My stomach hurts.",
+  "exampleUz": "Qornim og'riyapti."
  },
  {
   "id": "en-117",
@@ -1170,8 +1306,8 @@ export const enWords: WordCard[] = [
   "term": "pain",
   "uz": "og'riq",
   "phon": "peyn",
-  "example": "His face is distorted by pain.",
-  "exampleUz": "Uning yuzi og'riqdan burishib ketgan."
+  "example": "I have a pain in my back.",
+  "exampleUz": "Belimda og'riq bor."
  },
  {
   "id": "en-122",
@@ -1206,8 +1342,8 @@ export const enWords: WordCard[] = [
   "term": "dress",
   "uz": "ko'ylak (ayollar)",
   "phon": "dres",
-  "example": "Mayuko designed a dress for herself.",
-  "exampleUz": "Mayuko o'ziga ko'ylak tikdi."
+  "example": "She has a blue dress.",
+  "exampleUz": "Uning ko'k ko'ylagi bor."
  },
  {
   "id": "en-126",
@@ -1215,8 +1351,8 @@ export const enWords: WordCard[] = [
   "term": "shirt",
   "uz": "ko'ylak (erkaklar)",
   "phon": "shert",
-  "example": "You look smart in the shirt.",
-  "exampleUz": "Bu ko'ylakda siz chiroyli ko'rinasiz."
+  "example": "This shirt is white.",
+  "exampleUz": "Bu ko'ylak oq."
  },
  {
   "id": "en-127",
@@ -1233,8 +1369,8 @@ export const enWords: WordCard[] = [
   "term": "skirt",
   "uz": "yubka",
   "phon": "skert",
-  "example": "The shoes match this white skirt.",
-  "exampleUz": "Poyabzal bu oq yubkaga mos keladi."
+  "example": "I like this long skirt.",
+  "exampleUz": "Menga bu uzun yubka yoqadi."
  },
  {
   "id": "en-129",
@@ -1251,8 +1387,8 @@ export const enWords: WordCard[] = [
   "term": "jacket",
   "uz": "kurtka",
   "phon": "dzhakit",
-  "example": "The jacket was cut too long.",
-  "exampleUz": "Kurtka haddan ziyod uzun kesilgan."
+  "example": "Put on your jacket. It is cold.",
+  "exampleUz": "Kurtkangizni kiying. Havo sovuq."
  },
  {
   "id": "en-131",
@@ -1278,8 +1414,8 @@ export const enWords: WordCard[] = [
   "term": "hat",
   "uz": "shlyapa",
   "phon": "het",
-  "example": "She was wearing a black hat.",
-  "exampleUz": "U qora shlyapa kiygan edi."
+  "example": "He wears a hat in summer.",
+  "exampleUz": "U yozda shlyapa kiyadi."
  },
  {
   "id": "en-134",
@@ -1314,8 +1450,8 @@ export const enWords: WordCard[] = [
   "term": "bag",
   "uz": "sumka",
   "phon": "beg",
-  "example": "Only you can carry the bag.",
-  "exampleUz": "Sumkani faqat siz ko'tara olasiz."
+  "example": "This bag is heavy.",
+  "exampleUz": "Bu sumka og'ir."
  },
  {
   "id": "en-138",
@@ -1332,8 +1468,8 @@ export const enWords: WordCard[] = [
   "term": "button",
   "uz": "tugma",
   "phon": "batn",
-  "example": "Your second button is coming off.",
-  "exampleUz": "Ikkinchi tugmangiz uzilib ketayapti."
+  "example": "One button is missing.",
+  "exampleUz": "Bitta tugma yo'q."
  },
  {
   "id": "en-140",
@@ -1368,8 +1504,8 @@ export const enWords: WordCard[] = [
   "term": "watch",
   "uz": "qo'l soati",
   "phon": "voch",
-  "example": "Your watch is ten minutes slow.",
-  "exampleUz": "Soatingiz o'n daqiqa orqada qolyapti."
+  "example": "I have a new watch.",
+  "exampleUz": "Menda yangi soat bor."
  },
  {
   "id": "en-144",
@@ -1386,8 +1522,8 @@ export const enWords: WordCard[] = [
   "term": "morning",
   "uz": "ertalab",
   "phon": "morning",
-  "example": "The door is opened every morning.",
-  "exampleUz": "Eshik har kuni ertalab ochiladi."
+  "example": "I drink tea in the morning.",
+  "exampleUz": "Men ertalab choy ichaman."
  },
  {
   "id": "en-146",
@@ -1422,8 +1558,8 @@ export const enWords: WordCard[] = [
   "term": "hour",
   "uz": "soat (vaqt birligi)",
   "phon": "auer",
-  "example": "This clock strikes the quarter hour.",
-  "exampleUz": "Bu soat har chorak soatda uradi."
+  "example": "The lesson is one hour long.",
+  "exampleUz": "Dars bir soat davom etadi."
  },
  {
   "id": "en-150",
@@ -1431,8 +1567,8 @@ export const enWords: WordCard[] = [
   "term": "minute",
   "uz": "daqiqa",
   "phon": "minit",
-  "example": "Buses are running at 20-minute intervals.",
-  "exampleUz": "Avtobuslar 20 daqiqa oralatib qatnaydi."
+  "example": "Wait a minute, please.",
+  "exampleUz": "Iltimos, bir daqiqa kuting."
  },
  {
   "id": "en-151",
@@ -1449,8 +1585,8 @@ export const enWords: WordCard[] = [
   "term": "week",
   "uz": "hafta",
   "phon": "vik",
-  "example": "I started learning Chinese last week.",
-  "exampleUz": "Men o'tgan hafta xitoy tilini o'rganishni boshladim."
+  "example": "I started a new job last week.",
+  "exampleUz": "Men o'tgan hafta yangi ish boshladim."
  },
  {
   "id": "en-153",
@@ -1458,8 +1594,8 @@ export const enWords: WordCard[] = [
   "term": "month",
   "uz": "oy (davr)",
   "phon": "mans",
-  "example": "There was a convention last month.",
-  "exampleUz": "O'tgan oy anjuman bo'ldi."
+  "example": "My sister came last month.",
+  "exampleUz": "Singlim o'tgan oyda keldi."
  },
  {
   "id": "en-154",
@@ -1485,8 +1621,8 @@ export const enWords: WordCard[] = [
   "term": "today",
   "uz": "bugun",
   "phon": "tudey",
-  "example": "You'd better not go out today.",
-  "exampleUz": "Bugun tashqariga chiqmasangiz yaxshi bo'ladi."
+  "example": "Today is Monday.",
+  "exampleUz": "Bugun dushanba."
  },
  {
   "id": "en-157",
@@ -1521,8 +1657,8 @@ export const enWords: WordCard[] = [
   "term": "late",
   "uz": "kech",
   "phon": "leyt",
-  "example": "What keeps you up so late?",
-  "exampleUz": "Nima sizni bunchalik kech uxlatmayapti?"
+  "example": "Sorry, I am late.",
+  "exampleUz": "Kechirasiz, men kech qoldim."
  },
  {
   "id": "en-161",
@@ -1530,8 +1666,8 @@ export const enWords: WordCard[] = [
   "term": "always",
   "uz": "doim",
   "phon": "olveyz",
-  "example": "I always liked mysterious characters more.",
-  "exampleUz": "Men doim sirli qahramonlarni ko'proq yoqtirganman."
+  "example": "I always drink green tea.",
+  "exampleUz": "Men doim ko'k choy ichaman."
  },
  {
   "id": "en-162",
@@ -1539,8 +1675,8 @@ export const enWords: WordCard[] = [
   "term": "never",
   "uz": "hech qachon",
   "phon": "never",
-  "example": "This is never going to end.",
-  "exampleUz": "Bunga hech qachon oxir bo'lmaydi."
+  "example": "He never drinks coffee.",
+  "exampleUz": "U hech qachon qahva ichmaydi."
  },
  {
   "id": "en-163",
@@ -1548,8 +1684,8 @@ export const enWords: WordCard[] = [
   "term": "sometimes",
   "uz": "ba'zan",
   "phon": "samtaymz",
-  "example": "Sometimes I can't help showing emotions.",
-  "exampleUz": "Ba'zan his-tuyg'ularimni yashira olmayman."
+  "example": "Sometimes we eat in the garden.",
+  "exampleUz": "Ba'zan biz bog'da ovqatlanamiz."
  },
  {
   "id": "en-164",
@@ -1557,8 +1693,8 @@ export const enWords: WordCard[] = [
   "term": "soon",
   "uz": "tez orada",
   "phon": "sun",
-  "example": "You must help her, and soon!",
-  "exampleUz": "Siz unga yordam berishingiz kerak, va tez orada!"
+  "example": "The guests will come soon.",
+  "exampleUz": "Mehmonlar tez orada keladi."
  },
  {
   "id": "en-165",
@@ -1584,8 +1720,8 @@ export const enWords: WordCard[] = [
   "term": "street",
   "uz": "ko'cha",
   "phon": "strit",
-  "example": "The street is paved with asphalt.",
-  "exampleUz": "Ko'cha asfalt bilan qoplangan."
+  "example": "The street is quiet.",
+  "exampleUz": "Ko'cha jimjit."
  },
  {
   "id": "en-168",
@@ -1602,8 +1738,8 @@ export const enWords: WordCard[] = [
   "term": "hospital",
   "uz": "kasalxona",
   "phon": "hospital",
-  "example": "The patient was discharged from hospital.",
-  "exampleUz": "Bemor kasalxonadan javob berildi."
+  "example": "The nurse works in a hospital.",
+  "exampleUz": "Hamshira kasalxonada ishlaydi."
  },
  {
   "id": "en-170",
@@ -1620,8 +1756,8 @@ export const enWords: WordCard[] = [
   "term": "shop",
   "uz": "do'kon",
   "phon": "shop",
-  "example": "Customers stopped coming to our shop.",
-  "exampleUz": "Mijozlar do'konimizga kelmay qo'ydi."
+  "example": "The shop is near our house.",
+  "exampleUz": "Do'kon uyimiz yonida."
  },
  {
   "id": "en-172",
@@ -1629,8 +1765,8 @@ export const enWords: WordCard[] = [
   "term": "bank",
   "uz": "bank",
   "phon": "benk",
-  "example": "The bank isn't open on Sundays.",
-  "exampleUz": "Bank yakshanba kunlari ochiq emas."
+  "example": "The bank is closed today.",
+  "exampleUz": "Bugun bank yopiq."
  },
  {
   "id": "en-173",
@@ -1665,8 +1801,8 @@ export const enWords: WordCard[] = [
   "term": "restaurant",
   "uz": "restoran",
   "phon": "restront",
-  "example": "I found that restaurant by accident.",
-  "exampleUz": "Men bu restoranni tasodifan topdim."
+  "example": "This restaurant is cheap.",
+  "exampleUz": "Bu restoran arzon."
  },
  {
   "id": "en-177",
@@ -1701,8 +1837,8 @@ export const enWords: WordCard[] = [
   "term": "office",
   "uz": "ofis",
   "phon": "ofis",
-  "example": "Where is the tourist information office?",
-  "exampleUz": "Turistik ma'lumot ofisi qayerda?"
+  "example": "My husband is at the office.",
+  "exampleUz": "Erim ofisda."
  },
  {
   "id": "en-181",
@@ -1737,8 +1873,8 @@ export const enWords: WordCard[] = [
   "term": "country",
   "uz": "mamlakat",
   "phon": "kantri",
-  "example": "Italy is a very beautiful country.",
-  "exampleUz": "Italiya juda go'zal mamlakat."
+  "example": "Uzbekistan is a beautiful country.",
+  "exampleUz": "O'zbekiston go'zal mamlakat."
  },
  {
   "id": "en-185",
@@ -1755,8 +1891,8 @@ export const enWords: WordCard[] = [
   "term": "come",
   "uz": "kelmoq",
   "phon": "kam",
-  "example": "Why don't you come visit us?",
-  "exampleUz": "Nega bizning oldimizga mehmonga kelmaysiz?"
+  "example": "Come here, please.",
+  "exampleUz": "Iltimos, bu yerga keling."
  },
  {
   "id": "en-187",
@@ -1782,8 +1918,8 @@ export const enWords: WordCard[] = [
   "term": "sleep",
   "uz": "uxlamoq",
   "phon": "slip",
-  "example": "How long does a bear sleep?",
-  "exampleUz": "Ayiq qancha vaqt uxlaydi?"
+  "example": "I sleep eight hours.",
+  "exampleUz": "Men sakkiz soat uxlayman."
  },
  {
   "id": "en-190",
@@ -1800,8 +1936,8 @@ export const enWords: WordCard[] = [
   "term": "write",
   "uz": "yozmoq",
   "phon": "rayt",
-  "example": "You write a very good hand.",
-  "exampleUz": "Siz juda chiroyli yozasiz."
+  "example": "I write my name.",
+  "exampleUz": "Men ismimni yozaman."
  },
  {
   "id": "en-192",
@@ -1809,8 +1945,8 @@ export const enWords: WordCard[] = [
   "term": "speak",
   "uz": "gapirmoq",
   "phon": "spik",
-  "example": "I don't speak French well enough!",
-  "exampleUz": "Men frantsuz tilida yetarlicha yaxshi gapira olmayman!"
+  "example": "I speak English a little.",
+  "exampleUz": "Men inglizcha ozgina gapiraman."
  },
  {
   "id": "en-193",
@@ -1827,8 +1963,8 @@ export const enWords: WordCard[] = [
   "term": "see",
   "uz": "ko'rmoq",
   "phon": "si",
-  "example": "I'm glad to see you back.",
-  "exampleUz": "Sizni qaytib kelganingizni ko'rib xursandman."
+  "example": "I see a bird in the tree.",
+  "exampleUz": "Men daraxtda qush ko'ryapman."
  },
  {
   "id": "en-195",
@@ -1836,8 +1972,8 @@ export const enWords: WordCard[] = [
   "term": "know",
   "uz": "bilmoq",
   "phon": "nou",
-  "example": "I don't know what you mean.",
-  "exampleUz": "Nimani nazarda tutayotganingizni bilmayman."
+  "example": "I know this word.",
+  "exampleUz": "Men bu so'zni bilaman."
  },
  {
   "id": "en-196",
@@ -1845,8 +1981,8 @@ export const enWords: WordCard[] = [
   "term": "want",
   "uz": "xohlamoq",
   "phon": "vont",
-  "example": "I didn't want this to happen.",
-  "exampleUz": "Men bunday bo'lishini xohlamagan edim."
+  "example": "I want a cup of tea.",
+  "exampleUz": "Men bir piyola choy xohlayman."
  },
  {
   "id": "en-197",
@@ -1854,8 +1990,8 @@ export const enWords: WordCard[] = [
   "term": "like",
   "uz": "yoqtirmoq",
   "phon": "layk",
-  "example": "Would you like something to drink?",
-  "exampleUz": "Biror narsa ichishni xohlaysizmi?"
+  "example": "I like this book.",
+  "exampleUz": "Menga bu kitob yoqadi."
  },
  {
   "id": "en-198",
@@ -1872,8 +2008,8 @@ export const enWords: WordCard[] = [
   "term": "give",
   "uz": "bermoq",
   "phon": "giv",
-  "example": "Who did you give it to?",
-  "exampleUz": "Buni kimga berdingiz?"
+  "example": "Give me the key, please.",
+  "exampleUz": "Iltimos, kalitni bering."
  },
  {
   "id": "en-200",
@@ -1890,8 +2026,8 @@ export const enWords: WordCard[] = [
   "term": "buy",
   "uz": "sotib olmoq",
   "phon": "bay",
-  "example": "Money enables you to buy anything.",
-  "exampleUz": "Pul hamma narsani sotib olish imkonini beradi."
+  "example": "I buy fruit at the market.",
+  "exampleUz": "Men bozordan meva sotib olaman."
  },
  {
   "id": "en-202",
@@ -1926,8 +2062,8 @@ export const enWords: WordCard[] = [
   "term": "open",
   "uz": "ochmoq",
   "phon": "oupn",
-  "example": "Don't open before the train stops.",
-  "exampleUz": "Poyezd to'xtamaguncha eshikni ochmang."
+  "example": "Open the window, please.",
+  "exampleUz": "Iltimos, derazani oching."
  },
  {
   "id": "en-206",
@@ -1944,8 +2080,8 @@ export const enWords: WordCard[] = [
   "term": "big",
   "uz": "katta",
   "phon": "big",
-  "example": "The cows looked big and docile.",
-  "exampleUz": "Sigirlar katta va bo'ysunuvchan ko'rindi."
+  "example": "We have a big family.",
+  "exampleUz": "Oilamiz katta."
  },
  {
   "id": "en-208",
@@ -1962,8 +2098,8 @@ export const enWords: WordCard[] = [
   "term": "good",
   "uz": "yaxshi",
   "phon": "gud",
-  "example": "You write a very good hand.",
-  "exampleUz": "Siz juda chiroyli yozasiz."
+  "example": "This is a good idea.",
+  "exampleUz": "Bu yaxshi fikr."
  },
  {
   "id": "en-210",
@@ -1971,8 +2107,8 @@ export const enWords: WordCard[] = [
   "term": "bad",
   "uz": "yomon",
   "phon": "bed",
-  "example": "He wishes to erase bad memories.",
-  "exampleUz": "U yomon xotiralarni o'chirib tashlashni istaydi."
+  "example": "The weather is bad today.",
+  "exampleUz": "Bugun ob-havo yomon."
  },
  {
   "id": "en-211",
@@ -1989,8 +2125,8 @@ export const enWords: WordCard[] = [
   "term": "old",
   "uz": "eski, keksa",
   "phon": "ould",
-  "example": "Your ideas are quite old fashioned.",
-  "exampleUz": "Fikrlaringiz ancha eskicha."
+  "example": "This house is old.",
+  "exampleUz": "Bu uy eski."
  },
  {
   "id": "en-213",
@@ -1998,8 +2134,8 @@ export const enWords: WordCard[] = [
   "term": "hot",
   "uz": "issiq",
   "phon": "hot",
-  "example": "Summers are very hot in Kyoto.",
-  "exampleUz": "Kiotoda yozlar juda issiq."
+  "example": "The tea is hot.",
+  "exampleUz": "Choy issiq."
  },
  {
   "id": "en-214",
@@ -2007,8 +2143,8 @@ export const enWords: WordCard[] = [
   "term": "cold",
   "uz": "sovuq",
   "phon": "kould",
-  "example": "A cold wave passed over Japan.",
-  "exampleUz": "Yaponiya ustidan sovuq havo to'lqini o'tdi."
+  "example": "The water is cold.",
+  "exampleUz": "Suv sovuq."
  },
  {
   "id": "en-215",
@@ -2025,8 +2161,8 @@ export const enWords: WordCard[] = [
   "term": "slow",
   "uz": "sekin",
   "phon": "slou",
-  "example": "Your watch is ten minutes slow.",
-  "exampleUz": "Soatingiz o'n daqiqa orqada qolyapti."
+  "example": "The bus is slow.",
+  "exampleUz": "Avtobus sekin yuradi."
  },
  {
   "id": "en-217",
@@ -2034,8 +2170,8 @@ export const enWords: WordCard[] = [
   "term": "easy",
   "uz": "oson",
   "phon": "izi",
-  "example": "You always take things too easy.",
-  "exampleUz": "Siz har doim ishlarga haddan ziyod yengil qaraysiz."
+  "example": "This lesson is easy.",
+  "exampleUz": "Bu dars oson."
  },
  {
   "id": "en-218",
@@ -2043,8 +2179,8 @@ export const enWords: WordCard[] = [
   "term": "difficult",
   "uz": "qiyin",
   "phon": "difikalt",
-  "example": "It's difficult to have great ideas.",
-  "exampleUz": "Ajoyib g'oyalarni o'ylab topish qiyin."
+  "example": "This word is difficult.",
+  "exampleUz": "Bu so'z qiyin."
  },
  {
   "id": "en-219",
@@ -2052,8 +2188,8 @@ export const enWords: WordCard[] = [
   "term": "beautiful",
   "uz": "go'zal",
   "phon": "byutiful",
-  "example": "Nothing is beautiful but the truth.",
-  "exampleUz": "Haqiqatdan boshqa hech narsa go'zal emas."
+  "example": "What a beautiful garden!",
+  "exampleUz": "Qanday go'zal bog'!"
  },
  {
   "id": "en-220",
@@ -2088,8 +2224,8 @@ export const enWords: WordCard[] = [
   "term": "expensive",
   "uz": "qimmat",
   "phon": "ikspensiv",
-  "example": "What expensive pictures the man bought!",
-  "exampleUz": "Bu odam qanday qimmat suratlarni sotib oldi!"
+  "example": "This coat is expensive.",
+  "exampleUz": "Bu palto qimmat."
  },
  {
   "id": "en-224",
@@ -2097,8 +2233,8 @@ export const enWords: WordCard[] = [
   "term": "long",
   "uz": "uzun",
   "phon": "long",
-  "example": "I'm sorry, I can't stay long.",
-  "exampleUz": "Kechirasiz, men uzoq qola olmayman."
+  "example": "Her hair is long.",
+  "exampleUz": "Uning sochi uzun."
  },
  {
   "id": "en-225",
@@ -2142,8 +2278,8 @@ export const enWords: WordCard[] = [
   "term": "price",
   "uz": "narx",
   "phon": "prays",
-  "example": "The price of gold fluctuates daily.",
-  "exampleUz": "Oltin narxi har kuni o'zgarib turadi."
+  "example": "What is the price?",
+  "exampleUz": "Narxi qancha?"
  },
  {
   "id": "en-230",
@@ -2277,8 +2413,8 @@ export const enWords: WordCard[] = [
   "term": "gift",
   "uz": "sovg'a",
   "phon": "gift",
-  "example": "You have a gift for music.",
-  "exampleUz": "Sizda musiqaga iste'dod bor."
+  "example": "This gift is for you.",
+  "exampleUz": "Bu sovg'a siz uchun."
  },
  {
   "id": "en-245",
@@ -2286,8 +2422,8 @@ export const enWords: WordCard[] = [
   "term": "coin",
   "uz": "tanga",
   "phon": "koyn",
-  "example": "The bill was paid in coin.",
-  "exampleUz": "Hisob tangalarda to'landi."
+  "example": "I have a coin in my pocket.",
+  "exampleUz": "Cho'ntagimda tanga bor."
  },
  {
   "id": "en-246",
@@ -2322,8 +2458,8 @@ export const enWords: WordCard[] = [
   "term": "trip",
   "uz": "safar",
   "phon": "trip",
-  "example": "The trip back was very comfortable.",
-  "exampleUz": "Qaytish safari juda qulay bo'ldi."
+  "example": "Have a good trip!",
+  "exampleUz": "Oq yo'l!"
  },
  {
   "id": "en-250",
@@ -2331,8 +2467,8 @@ export const enWords: WordCard[] = [
   "term": "ticket",
   "uz": "chipta",
   "phon": "tikit",
-  "example": "Show your ticket at the barrier.",
-  "exampleUz": "Chiptangizni to'siqda ko'rsating."
+  "example": "I need a ticket to Bukhara.",
+  "exampleUz": "Menga Buxoroga chipta kerak."
  },
  {
   "id": "en-251",
@@ -2358,8 +2494,8 @@ export const enWords: WordCard[] = [
   "term": "suitcase",
   "uz": "chamadon",
   "phon": "syutkeys",
-  "example": "What's the weight of your suitcase?",
-  "exampleUz": "Chamadoningiz necha kilogramm?"
+  "example": "My suitcase is heavy.",
+  "exampleUz": "Chamadonim og'ir."
  },
  {
   "id": "en-254",
@@ -2367,8 +2503,8 @@ export const enWords: WordCard[] = [
   "term": "train",
   "uz": "poyezd",
   "phon": "treyn",
-  "example": "Don't open before the train stops.",
-  "exampleUz": "Poyezd to'xtamaguncha eshikni ochmang."
+  "example": "The train is late.",
+  "exampleUz": "Poyezd kechikyapti."
  },
  {
   "id": "en-255",
@@ -2385,8 +2521,8 @@ export const enWords: WordCard[] = [
   "term": "taxi",
   "uz": "taksi",
   "phon": "teksi",
-  "example": "You needn't have taken a taxi.",
-  "exampleUz": "Taksiga o'tirishingiz shart emas edi."
+  "example": "Let's take a taxi.",
+  "exampleUz": "Keling, taksi olamiz."
  },
  {
   "id": "en-257",
@@ -2394,8 +2530,8 @@ export const enWords: WordCard[] = [
   "term": "car",
   "uz": "mashina",
   "phon": "kar",
-  "example": "The car crashed into the wall.",
-  "exampleUz": "Mashina devorga borib urildi."
+  "example": "Our car is white.",
+  "exampleUz": "Mashinamiz oq."
  },
  {
   "id": "en-258",
@@ -2403,8 +2539,8 @@ export const enWords: WordCard[] = [
   "term": "plane",
   "uz": "samolyot",
   "phon": "plein",
-  "example": "I'll make you a model plane.",
-  "exampleUz": "Men sizga samolyot modelini yasab beraman."
+  "example": "The plane leaves at ten.",
+  "exampleUz": "Samolyot soat o'nda uchadi."
  },
  {
   "id": "en-259",
@@ -2430,8 +2566,8 @@ export const enWords: WordCard[] = [
   "term": "road",
   "uz": "yo'l",
   "phon": "roud",
-  "example": "The ball rolled across the road.",
-  "exampleUz": "To'p yo'l bo'ylab dumalab ketdi."
+  "example": "This road goes to Samarkand.",
+  "exampleUz": "Bu yo'l Samarqandga boradi."
  },
  {
   "id": "en-262",
@@ -2448,8 +2584,8 @@ export const enWords: WordCard[] = [
   "term": "tourist",
   "uz": "sayyoh",
   "phon": "turist",
-  "example": "Kyoto depends on the tourist industry.",
-  "exampleUz": "Kioto sayyohlik sanoatiga tayanadi."
+  "example": "The tourist has a map.",
+  "exampleUz": "Sayyohda xarita bor."
  },
  {
   "id": "en-264",
@@ -2457,8 +2593,8 @@ export const enWords: WordCard[] = [
   "term": "arrive",
   "uz": "yetib kelmoq",
   "phon": "araiv",
-  "example": "Let us know when you'll arrive.",
-  "exampleUz": "Qachon yetib kelishingizni bizga xabar qiling."
+  "example": "We arrive at nine.",
+  "exampleUz": "Biz soat to'qqizda yetib kelamiz."
  },
  {
   "id": "en-265",
@@ -2466,8 +2602,8 @@ export const enWords: WordCard[] = [
   "term": "leave",
   "uz": "jo'namoq",
   "phon": "liv",
-  "example": "Close the door when you leave.",
-  "exampleUz": "Ketayotganda eshikni yoping."
+  "example": "We leave at seven.",
+  "exampleUz": "Biz soat yettida jo'naymiz."
  },
  {
   "id": "en-266",
@@ -2484,8 +2620,8 @@ export const enWords: WordCard[] = [
   "term": "guide",
   "uz": "yo'lboshchi",
   "phon": "gayd",
-  "example": "Is there a tour guide available?",
-  "exampleUz": "Gid xizmati mavjudmi?"
+  "example": "Our guide speaks Uzbek.",
+  "exampleUz": "Yo'lboshchimiz o'zbekcha gapiradi."
  },
  {
   "id": "en-268",
@@ -2502,8 +2638,8 @@ export const enWords: WordCard[] = [
   "term": "happy",
   "uz": "xursand",
   "phon": "hepi",
-  "example": "The rich are not always happy.",
-  "exampleUz": "Boylar har doim ham xursand bo'lavermaydi."
+  "example": "I am very happy today.",
+  "exampleUz": "Bugun men juda xursandman."
  },
  {
   "id": "en-270",
@@ -2511,8 +2647,8 @@ export const enWords: WordCard[] = [
   "term": "sad",
   "uz": "xafa",
   "phon": "sed",
-  "example": "This is such a sad story.",
-  "exampleUz": "Bu juda xafa qiluvchi hikoya."
+  "example": "Why are you sad?",
+  "exampleUz": "Nega xafasiz?"
  },
  {
   "id": "en-271",
@@ -2520,8 +2656,8 @@ export const enWords: WordCard[] = [
   "term": "angry",
   "uz": "jahli chiqqan",
   "phon": "enggri",
-  "example": "Why did you get so angry?",
-  "exampleUz": "Nega bunchalik jahlingiz chiqdi?"
+  "example": "He is angry with me.",
+  "exampleUz": "Uning mendan jahli chiqqan."
  },
  {
   "id": "en-272",
@@ -2529,8 +2665,8 @@ export const enWords: WordCard[] = [
   "term": "afraid",
   "uz": "qo'rqqan",
   "phon": "afreyd",
-  "example": "There's nothing to be afraid of.",
-  "exampleUz": "Qo'rqadigan hech narsa yo'q."
+  "example": "My daughter is afraid of dogs.",
+  "exampleUz": "Qizim itlardan qo'rqadi."
  },
  {
   "id": "en-273",
@@ -2538,8 +2674,8 @@ export const enWords: WordCard[] = [
   "term": "surprised",
   "uz": "hayron",
   "phon": "serpraizd",
-  "example": "I'm surprised that you're so naïve.",
-  "exampleUz": "Siz shunchalik soddaligingizdan hayronman."
+  "example": "I was surprised.",
+  "exampleUz": "Men hayron qoldim."
  },
  {
   "id": "en-274",
@@ -2547,8 +2683,8 @@ export const enWords: WordCard[] = [
   "term": "proud",
   "uz": "g'ururlangan",
   "phon": "praud",
-  "example": "He is proud of his scholarship.",
-  "exampleUz": "U o'z stipendiyasi bilan faxrlanadi."
+  "example": "I am proud of my son.",
+  "exampleUz": "Men o'g'lim bilan faxrlanaman."
  },
  {
   "id": "en-275",
@@ -2556,8 +2692,8 @@ export const enWords: WordCard[] = [
   "term": "worried",
   "uz": "xavotirli",
   "phon": "varid",
-  "example": "I'm not worried about the price.",
-  "exampleUz": "Men narxdan xavotirda emasman."
+  "example": "I am worried about the exam.",
+  "exampleUz": "Men imtihondan xavotirdaman."
  },
  {
   "id": "en-276",
@@ -2646,8 +2782,8 @@ export const enWords: WordCard[] = [
   "term": "shy",
   "uz": "uyatchan",
   "phon": "shay",
-  "example": "The shy pupil murmured his answer.",
-  "exampleUz": "Uyatchan o'quvchi javobini pichirlab aytdi."
+  "example": "My daughter is shy.",
+  "exampleUz": "Qizim uyatchan."
  },
  {
   "id": "en-286",
@@ -2664,8 +2800,8 @@ export const enWords: WordCard[] = [
   "term": "kind",
   "uz": "mehribon",
   "phon": "kaynd",
-  "example": "You were kind to help me.",
-  "exampleUz": "Menga yordam berganingiz mehribonlik edi."
+  "example": "She is very kind.",
+  "exampleUz": "U juda mehribon."
  },
  {
   "id": "en-288",
@@ -2682,8 +2818,8 @@ export const enWords: WordCard[] = [
   "term": "work",
   "uz": "ish, ishlamoq",
   "phon": "verk",
-  "example": "Does it also work without registration?",
-  "exampleUz": "Bu ro'yxatdan o'tmasdan ham ishlaydimi?"
+  "example": "I work at a school.",
+  "exampleUz": "Men maktabda ishlayman."
  },
  {
   "id": "en-290",
@@ -2691,8 +2827,8 @@ export const enWords: WordCard[] = [
   "term": "job",
   "uz": "kasb, ish joyi",
   "phon": "dzhob",
-  "example": "Will you take on the job?",
-  "exampleUz": "Bu ishni zimmangizga olasizmi?"
+  "example": "She has a new job.",
+  "exampleUz": "Uning yangi ishi bor."
  },
  {
   "id": "en-291",
@@ -2700,8 +2836,8 @@ export const enWords: WordCard[] = [
   "term": "teacher",
   "uz": "o'qituvchi",
   "phon": "tichr",
-  "example": "I intended to become a teacher.",
-  "exampleUz": "Men o'qituvchi bo'lmoqchi edim."
+  "example": "My aunt is a teacher.",
+  "exampleUz": "Xolam o'qituvchi."
  },
  {
   "id": "en-292",
@@ -2709,8 +2845,8 @@ export const enWords: WordCard[] = [
   "term": "student",
   "uz": "talaba, o'quvchi",
   "phon": "styudnt",
-  "example": "You are nothing but a student.",
-  "exampleUz": "Siz shunchaki talabasiz, xolos."
+  "example": "He is a student.",
+  "exampleUz": "U talaba."
  },
  {
   "id": "en-293",
@@ -2718,8 +2854,8 @@ export const enWords: WordCard[] = [
   "term": "lesson",
   "uz": "dars",
   "phon": "lesn",
-  "example": "Have you gone over the lesson?",
-  "exampleUz": "Darsni takrorladingizmi?"
+  "example": "The lesson is interesting.",
+  "exampleUz": "Dars qiziqarli."
  },
  {
   "id": "en-294",
@@ -2736,8 +2872,8 @@ export const enWords: WordCard[] = [
   "term": "pen",
   "uz": "ruchka",
   "phon": "pen",
-  "example": "Your pen is better than mine.",
-  "exampleUz": "Sizning ruchkangiz meniknidan yaxshi."
+  "example": "Where is my pen?",
+  "exampleUz": "Ruchkam qayerda?"
  },
  {
   "id": "en-296",
@@ -2754,8 +2890,8 @@ export const enWords: WordCard[] = [
   "term": "exam",
   "uz": "imtihon",
   "phon": "igzem",
-  "example": "You'll certainly pass the coming exam.",
-  "exampleUz": "Siz kelgusi imtihondan albatta o'tasiz."
+  "example": "The exam is on Friday.",
+  "exampleUz": "Imtihon juma kuni."
  },
  {
   "id": "en-298",
@@ -2781,8 +2917,8 @@ export const enWords: WordCard[] = [
   "term": "answer",
   "uz": "javob",
   "phon": "anser",
-  "example": "Your answer is to the point.",
-  "exampleUz": "Javobingiz o'rinli."
+  "example": "Write the answer.",
+  "exampleUz": "Javobni yozing."
  },
  {
   "id": "en-301",
@@ -2808,8 +2944,8 @@ export const enWords: WordCard[] = [
   "term": "language",
   "uz": "til",
   "phon": "lengvidzh",
-  "example": "Learning a foreign language is difficult.",
-  "exampleUz": "Chet tilini o'rganish qiyin."
+  "example": "I am learning a new language.",
+  "exampleUz": "Men yangi til o'rganyapman."
  },
  {
   "id": "en-304",
@@ -2826,8 +2962,8 @@ export const enWords: WordCard[] = [
   "term": "farmer",
   "uz": "dehqon",
   "phon": "farmer",
-  "example": "That farmer cultivated a 200 acre plantation.",
-  "exampleUz": "O'sha dehqon 200 akr plantatsiyani ishlagan."
+  "example": "The farmer has ten cows.",
+  "exampleUz": "Dehqonning o'nta sigiri bor."
  },
  {
   "id": "en-306",
@@ -2835,8 +2971,8 @@ export const enWords: WordCard[] = [
   "term": "engineer",
   "uz": "muhandis",
   "phon": "endjinir",
-  "example": "The engineer climbed the telephone pole.",
-  "exampleUz": "Muhandis telefon ustuniga chiqdi."
+  "example": "My brother is an engineer.",
+  "exampleUz": "Akam muhandis."
  },
  {
   "id": "en-307",
@@ -2853,8 +2989,8 @@ export const enWords: WordCard[] = [
   "term": "study",
   "uz": "o'qimoq, o'rganmoq",
   "phon": "stadi",
-  "example": "I'd like to study in Paris.",
-  "exampleUz": "Men Parijda o'qishni xohlayman."
+  "example": "I study English every day.",
+  "exampleUz": "Men har kuni ingliz tilini o'rganaman."
  },
  {
   "id": "en-309",
@@ -2871,8 +3007,8 @@ export const enWords: WordCard[] = [
   "term": "sun",
   "uz": "quyosh",
   "phon": "san",
-  "example": "The sun rose from the sea.",
-  "exampleUz": "Quyosh dengizdan ko'tarildi."
+  "example": "The sun is shining.",
+  "exampleUz": "Quyosh porlayapti."
  },
  {
   "id": "en-311",
@@ -2880,8 +3016,8 @@ export const enWords: WordCard[] = [
   "term": "rain",
   "uz": "yomg'ir",
   "phon": "reyn",
-  "example": "It is a rainy day.",
-  "exampleUz": "Yomg'irli kun."
+  "example": "I like the rain.",
+  "exampleUz": "Menga yomg'ir yoqadi."
  },
  {
   "id": "en-312",
@@ -2889,8 +3025,8 @@ export const enWords: WordCard[] = [
   "term": "snow",
   "uz": "qor",
   "phon": "snou",
-  "example": "The hill lay covered with snow.",
-  "exampleUz": "Tepalik qor bilan qoplangan edi."
+  "example": "The children play in the snow.",
+  "exampleUz": "Bolalar qorda o'ynaydi."
  },
  {
   "id": "en-313",
@@ -2907,8 +3043,8 @@ export const enWords: WordCard[] = [
   "term": "cloud",
   "uz": "bulut",
   "phon": "klaud",
-  "example": "Look at the cloud over there.",
-  "exampleUz": "U yerdagi bulutga qarang."
+  "example": "I see a white cloud.",
+  "exampleUz": "Men oq bulutni ko'ryapman."
  },
  {
   "id": "en-315",
@@ -2916,8 +3052,8 @@ export const enWords: WordCard[] = [
   "term": "sky",
   "uz": "osmon",
   "phon": "skay",
-  "example": "The sky was bright and clear.",
-  "exampleUz": "Osmon yorqin va tiniq edi."
+  "example": "The sky is blue.",
+  "exampleUz": "Osmon ko'k."
  },
  {
   "id": "en-316",
@@ -2961,8 +3097,8 @@ export const enWords: WordCard[] = [
   "term": "river",
   "uz": "daryo",
   "phon": "river",
-  "example": "Can you swim across the river?",
-  "exampleUz": "Daryodan suzib o'ta olasizmi?"
+  "example": "The river is deep.",
+  "exampleUz": "Daryo chuqur."
  },
  {
   "id": "en-321",
@@ -2979,8 +3115,8 @@ export const enWords: WordCard[] = [
   "term": "sea",
   "uz": "dengiz",
   "phon": "si",
-  "example": "The sea looks calm and smooth.",
-  "exampleUz": "Dengiz sokin va tekis ko'rinadi."
+  "example": "We swim in the sea.",
+  "exampleUz": "Biz dengizda suzamiz."
  },
  {
   "id": "en-323",
@@ -2997,8 +3133,8 @@ export const enWords: WordCard[] = [
   "term": "summer",
   "uz": "yoz",
   "phon": "samer",
-  "example": "Last summer I traveled to Italy.",
-  "exampleUz": "O'tgan yozda men Italiyaga sayohat qildim."
+  "example": "Summer is hot here.",
+  "exampleUz": "Bu yerda yoz issiq."
  },
  {
   "id": "en-325",
@@ -3006,8 +3142,8 @@ export const enWords: WordCard[] = [
   "term": "autumn",
   "uz": "kuz",
   "phon": "otm",
-  "example": "Kyoto is most beautiful in autumn.",
-  "exampleUz": "Kioto kuzda eng go'zal bo'ladi."
+  "example": "Autumn is beautiful.",
+  "exampleUz": "Kuz go'zal."
  },
  {
   "id": "en-326",
@@ -3035,5 +3171,4298 @@ export const enWords: WordCard[] = [
   "phon": "berd",
   "example": "A bird sings in the tree.",
   "exampleUz": "Qush daraxtda sayraydi."
+ },
+ {
+  "id": "en-329",
+  "deck": "en-phrases",
+  "term": "hello",
+  "uz": "salom",
+  "phon": "helou",
+  "example": "Hello, how are you?",
+  "exampleUz": "Salom, qalaysiz?"
+ },
+ {
+  "id": "en-330",
+  "deck": "en-phrases",
+  "term": "goodbye",
+  "uz": "xayr",
+  "phon": "gudbay",
+  "example": "Goodbye, see you tomorrow.",
+  "exampleUz": "Xayr, ertagacha."
+ },
+ {
+  "id": "en-331",
+  "deck": "en-phrases",
+  "term": "yes",
+  "uz": "ha",
+  "phon": "yes",
+  "example": "Yes, I understand.",
+  "exampleUz": "Ha, tushundim."
+ },
+ {
+  "id": "en-332",
+  "deck": "en-phrases",
+  "term": "no",
+  "uz": "yo'q",
+  "phon": "nou",
+  "example": "No, thank you.",
+  "exampleUz": "Yo'q, rahmat."
+ },
+ {
+  "id": "en-333",
+  "deck": "en-phrases",
+  "term": "please",
+  "uz": "iltimos",
+  "phon": "pliz",
+  "example": "Tea, please.",
+  "exampleUz": "Choy, iltimos."
+ },
+ {
+  "id": "en-334",
+  "deck": "en-phrases",
+  "term": "thank you",
+  "uz": "rahmat",
+  "phon": "senk yu",
+  "example": "Thank you for your help.",
+  "exampleUz": "Yordamingiz uchun rahmat."
+ },
+ {
+  "id": "en-335",
+  "deck": "en-phrases",
+  "term": "sorry",
+  "uz": "kechirasiz",
+  "phon": "sori",
+  "example": "Sorry, I am late.",
+  "exampleUz": "Kechirasiz, kechikdim."
+ },
+ {
+  "id": "en-336",
+  "deck": "en-phrases",
+  "term": "welcome",
+  "uz": "marhamat, kiring",
+  "phon": "velkam",
+  "example": "Welcome to our home!",
+  "exampleUz": "Uyimizga xush kelibsiz!"
+ },
+ {
+  "id": "en-337",
+  "deck": "en-phrases",
+  "term": "okay",
+  "uz": "mayli, xo'p",
+  "phon": "okey",
+  "example": "Okay, let's go.",
+  "exampleUz": "Xo'p, ketdik."
+ },
+ {
+  "id": "en-338",
+  "deck": "en-phrases",
+  "term": "of course",
+  "uz": "albatta",
+  "phon": "ov kors",
+  "example": "Of course, sit down.",
+  "exampleUz": "Albatta, o'tiring."
+ },
+ {
+  "id": "en-339",
+  "deck": "en-phrases",
+  "term": "maybe",
+  "uz": "balki",
+  "phon": "meybi",
+  "example": "Maybe he is at home.",
+  "exampleUz": "Balki u uydadir."
+ },
+ {
+  "id": "en-340",
+  "deck": "en-phrases",
+  "term": "good luck",
+  "uz": "omad",
+  "phon": "gud lak",
+  "example": "Good luck in the exam!",
+  "exampleUz": "Imtihonda omad!"
+ },
+ {
+  "id": "en-341",
+  "deck": "en-phrases",
+  "term": "congratulations",
+  "uz": "tabriklayman",
+  "phon": "kangretuleyshnz",
+  "example": "Congratulations on the new house!",
+  "exampleUz": "Yangi uy bilan tabriklayman!"
+ },
+ {
+  "id": "en-342",
+  "deck": "en-phrases",
+  "term": "have a nice day",
+  "uz": "yaxshi dam oling",
+  "phon": "hev a nays dey",
+  "example": "Goodbye! Have a nice day!",
+  "exampleUz": "Xayr! Kuningiz yaxshi o'tsin!"
+ },
+ {
+  "id": "en-343",
+  "deck": "en-basic",
+  "term": "I",
+  "uz": "men",
+  "phon": "ay",
+  "example": "I am a mother.",
+  "exampleUz": "Men onaman."
+ },
+ {
+  "id": "en-344",
+  "deck": "en-basic",
+  "term": "you",
+  "uz": "sen, siz",
+  "phon": "yu",
+  "example": "You are very kind.",
+  "exampleUz": "Siz juda mehribonsiz."
+ },
+ {
+  "id": "en-345",
+  "deck": "en-basic",
+  "term": "he",
+  "uz": "u (erkak)",
+  "phon": "hi",
+  "example": "He is my son.",
+  "exampleUz": "U mening o'g'lim."
+ },
+ {
+  "id": "en-346",
+  "deck": "en-basic",
+  "term": "she",
+  "uz": "u (ayol)",
+  "phon": "shi",
+  "example": "She is my friend.",
+  "exampleUz": "U mening dugonam."
+ },
+ {
+  "id": "en-347",
+  "deck": "en-basic",
+  "term": "we",
+  "uz": "biz",
+  "phon": "vi",
+  "example": "We live in Tashkent.",
+  "exampleUz": "Biz Toshkentda yashaymiz."
+ },
+ {
+  "id": "en-348",
+  "deck": "en-basic",
+  "term": "they",
+  "uz": "ular",
+  "phon": "dey",
+  "example": "They are at school.",
+  "exampleUz": "Ular maktabda."
+ },
+ {
+  "id": "en-349",
+  "deck": "en-basic",
+  "term": "my",
+  "uz": "mening",
+  "phon": "may",
+  "example": "This is my house.",
+  "exampleUz": "Bu mening uyim."
+ },
+ {
+  "id": "en-350",
+  "deck": "en-basic",
+  "term": "your",
+  "uz": "sening, sizning",
+  "phon": "yor",
+  "example": "Is this your bag?",
+  "exampleUz": "Bu sizning sumkangizmi?"
+ },
+ {
+  "id": "en-351",
+  "deck": "en-basic",
+  "term": "our",
+  "uz": "bizning",
+  "phon": "aur",
+  "example": "Our garden is big.",
+  "exampleUz": "Bog'imiz katta."
+ },
+ {
+  "id": "en-352",
+  "deck": "en-basic",
+  "term": "this",
+  "uz": "bu",
+  "phon": "dis",
+  "example": "This is my book.",
+  "exampleUz": "Bu mening kitobim."
+ },
+ {
+  "id": "en-353",
+  "deck": "en-basic",
+  "term": "that",
+  "uz": "anavi",
+  "phon": "det",
+  "example": "That is his car.",
+  "exampleUz": "Anavi uning mashinasi."
+ },
+ {
+  "id": "en-354",
+  "deck": "en-basic",
+  "term": "who",
+  "uz": "kim",
+  "phon": "hu",
+  "example": "Who is this?",
+  "exampleUz": "Bu kim?"
+ },
+ {
+  "id": "en-355",
+  "deck": "en-basic",
+  "term": "what",
+  "uz": "nima",
+  "phon": "vot",
+  "example": "What is this?",
+  "exampleUz": "Bu nima?"
+ },
+ {
+  "id": "en-356",
+  "deck": "en-basic",
+  "term": "where",
+  "uz": "qayerda",
+  "phon": "ver",
+  "example": "Where is the key?",
+  "exampleUz": "Kalit qayerda?"
+ },
+ {
+  "id": "en-357",
+  "deck": "en-basic",
+  "term": "when",
+  "uz": "qachon",
+  "phon": "ven",
+  "example": "When do you come home?",
+  "exampleUz": "Uyga qachon kelasiz?"
+ },
+ {
+  "id": "en-358",
+  "deck": "en-basic",
+  "term": "why",
+  "uz": "nega",
+  "phon": "vay",
+  "example": "Why are you sad?",
+  "exampleUz": "Nega xafasiz?"
+ },
+ {
+  "id": "en-359",
+  "deck": "en-basic",
+  "term": "how",
+  "uz": "qanday",
+  "phon": "hau",
+  "example": "How do you say it in English?",
+  "exampleUz": "Buni inglizcha qanday aytasiz?"
+ },
+ {
+  "id": "en-360",
+  "deck": "en-basic",
+  "term": "how much",
+  "uz": "qancha",
+  "phon": "hau mach",
+  "example": "How much is this dress?",
+  "exampleUz": "Bu ko'ylak qancha turadi?"
+ },
+ {
+  "id": "en-361",
+  "deck": "en-basic",
+  "term": "how many",
+  "uz": "nechta",
+  "phon": "hau meni",
+  "example": "How many children do you have?",
+  "exampleUz": "Nechta farzandingiz bor?"
+ },
+ {
+  "id": "en-362",
+  "deck": "en-basic",
+  "term": "which",
+  "uz": "qaysi",
+  "phon": "vich",
+  "example": "Which bus goes to the center?",
+  "exampleUz": "Qaysi avtobus markazga boradi?"
+ },
+ {
+  "id": "en-363",
+  "deck": "en-basic",
+  "term": "and",
+  "uz": "va",
+  "phon": "end",
+  "example": "Bread and milk.",
+  "exampleUz": "Non va sut."
+ },
+ {
+  "id": "en-364",
+  "deck": "en-basic",
+  "term": "but",
+  "uz": "lekin",
+  "phon": "bat",
+  "example": "It is small but clean.",
+  "exampleUz": "U kichkina, lekin toza."
+ },
+ {
+  "id": "en-365",
+  "deck": "en-basic",
+  "term": "or",
+  "uz": "yoki",
+  "phon": "or",
+  "example": "Tea or coffee?",
+  "exampleUz": "Choymi yoki kofe?"
+ },
+ {
+  "id": "en-366",
+  "deck": "en-basic",
+  "term": "because",
+  "uz": "chunki",
+  "phon": "bikoz",
+  "example": "I am happy because you are here.",
+  "exampleUz": "Xursandman, chunki siz shu yerdasiz."
+ },
+ {
+  "id": "en-367",
+  "deck": "en-basic",
+  "term": "here",
+  "uz": "bu yerda",
+  "phon": "hir",
+  "example": "I am here.",
+  "exampleUz": "Men shu yerdaman."
+ },
+ {
+  "id": "en-368",
+  "deck": "en-basic",
+  "term": "there",
+  "uz": "u yerda",
+  "phon": "der",
+  "example": "The shop is there.",
+  "exampleUz": "Do'kon u yerda."
+ },
+ {
+  "id": "en-369",
+  "deck": "en-basic",
+  "term": "very",
+  "uz": "juda",
+  "phon": "veri",
+  "example": "The tea is very hot.",
+  "exampleUz": "Choy juda issiq."
+ },
+ {
+  "id": "en-370",
+  "deck": "en-basic",
+  "term": "also",
+  "uz": "ham",
+  "phon": "olsou",
+  "example": "I also speak Russian.",
+  "exampleUz": "Men ruscha ham gapiraman."
+ },
+ {
+  "id": "en-371",
+  "deck": "en-basic",
+  "term": "only",
+  "uz": "faqat",
+  "phon": "ounli",
+  "example": "I have only one key.",
+  "exampleUz": "Menda faqat bitta kalit bor."
+ },
+ {
+  "id": "en-372",
+  "deck": "en-basic",
+  "term": "all",
+  "uz": "hammasi",
+  "phon": "ol",
+  "example": "All my friends are here.",
+  "exampleUz": "Hamma do'stlarim shu yerda."
+ },
+ {
+  "id": "en-373",
+  "deck": "en-basic",
+  "term": "many",
+  "uz": "ko'p",
+  "phon": "meni",
+  "example": "She has many books.",
+  "exampleUz": "Uning kitoblari ko'p."
+ },
+ {
+  "id": "en-374",
+  "deck": "en-basic",
+  "term": "a little",
+  "uz": "oz",
+  "phon": "a litl",
+  "example": "I speak a little English.",
+  "exampleUz": "Men ozgina inglizcha gapiraman."
+ },
+ {
+  "id": "en-375",
+  "deck": "en-basic",
+  "term": "thing",
+  "uz": "narsa",
+  "phon": "sing",
+  "example": "What is this thing?",
+  "exampleUz": "Bu qanday narsa?"
+ },
+ {
+  "id": "en-376",
+  "deck": "en-place",
+  "term": "in",
+  "uz": "ichida",
+  "phon": "in",
+  "example": "The milk is in the fridge.",
+  "exampleUz": "Sut muzlatgichda."
+ },
+ {
+  "id": "en-377",
+  "deck": "en-place",
+  "term": "on",
+  "uz": "ustida",
+  "phon": "on",
+  "example": "The book is on the table.",
+  "exampleUz": "Kitob stol ustida."
+ },
+ {
+  "id": "en-378",
+  "deck": "en-place",
+  "term": "under",
+  "uz": "tagida",
+  "phon": "ander",
+  "example": "The cat is under the bed.",
+  "exampleUz": "Mushuk karavot tagida."
+ },
+ {
+  "id": "en-379",
+  "deck": "en-place",
+  "term": "behind",
+  "uz": "orqasida",
+  "phon": "bihaynd",
+  "example": "The garden is behind the house.",
+  "exampleUz": "Bog' uy orqasida."
+ },
+ {
+  "id": "en-380",
+  "deck": "en-place",
+  "term": "next to",
+  "uz": "yonida",
+  "phon": "nekst tu",
+  "example": "The bank is next to the shop.",
+  "exampleUz": "Bank do'konning yonida."
+ },
+ {
+  "id": "en-381",
+  "deck": "en-place",
+  "term": "between",
+  "uz": "orasida",
+  "phon": "bitvin",
+  "example": "The table is between two chairs.",
+  "exampleUz": "Stol ikki stul orasida."
+ },
+ {
+  "id": "en-382",
+  "deck": "en-place",
+  "term": "with",
+  "uz": "bilan",
+  "phon": "viz",
+  "example": "I live with my family.",
+  "exampleUz": "Men oilam bilan yashayman."
+ },
+ {
+  "id": "en-383",
+  "deck": "en-place",
+  "term": "without",
+  "uz": "-siz",
+  "phon": "vizaut",
+  "example": "Tea without sugar, please.",
+  "exampleUz": "Shakarsiz choy, iltimos."
+ },
+ {
+  "id": "en-384",
+  "deck": "en-place",
+  "term": "for",
+  "uz": "uchun",
+  "phon": "for",
+  "example": "This gift is for you.",
+  "exampleUz": "Bu sovg'a siz uchun."
+ },
+ {
+  "id": "en-385",
+  "deck": "en-place",
+  "term": "left",
+  "uz": "chapda",
+  "phon": "left",
+  "example": "Turn left here.",
+  "exampleUz": "Shu yerda chapga buriling."
+ },
+ {
+  "id": "en-386",
+  "deck": "en-place",
+  "term": "right",
+  "uz": "o'ngda",
+  "phon": "rayt",
+  "example": "The door is on the right.",
+  "exampleUz": "Eshik o'ng tomonda."
+ },
+ {
+  "id": "en-387",
+  "deck": "en-place",
+  "term": "straight",
+  "uz": "to'g'riga",
+  "phon": "streyt",
+  "example": "Go straight, then left.",
+  "exampleUz": "To'g'riga yuring, keyin chapga."
+ },
+ {
+  "id": "en-388",
+  "deck": "en-place",
+  "term": "near",
+  "uz": "yaqin",
+  "phon": "nir",
+  "example": "The school is near our house.",
+  "exampleUz": "Maktab uyimizga yaqin."
+ },
+ {
+  "id": "en-389",
+  "deck": "en-place",
+  "term": "far",
+  "uz": "uzoq",
+  "phon": "far",
+  "example": "It is not far from here.",
+  "exampleUz": "Bu yerdan uzoq emas."
+ },
+ {
+  "id": "en-390",
+  "deck": "en-place",
+  "term": "outside",
+  "uz": "tashqarida",
+  "phon": "autsayd",
+  "example": "The children are outside.",
+  "exampleUz": "Bolalar tashqarida."
+ },
+ {
+  "id": "en-391",
+  "deck": "en-daily",
+  "term": "wake up",
+  "uz": "uyg'onmoq",
+  "phon": "veyk ap",
+  "example": "I wake up at six.",
+  "exampleUz": "Men soat oltida uyg'onaman."
+ },
+ {
+  "id": "en-392",
+  "deck": "en-daily",
+  "term": "get up",
+  "uz": "turmoq",
+  "phon": "get ap",
+  "example": "She gets up early.",
+  "exampleUz": "U erta turadi."
+ },
+ {
+  "id": "en-393",
+  "deck": "en-daily",
+  "term": "get dressed",
+  "uz": "kiyinmoq",
+  "phon": "get drest",
+  "example": "The children get dressed.",
+  "exampleUz": "Bolalar kiyinyapti."
+ },
+ {
+  "id": "en-394",
+  "deck": "en-daily",
+  "term": "breakfast",
+  "uz": "nonushta",
+  "phon": "brekfast",
+  "example": "Breakfast is ready.",
+  "exampleUz": "Nonushta tayyor."
+ },
+ {
+  "id": "en-395",
+  "deck": "en-daily",
+  "term": "lunch",
+  "uz": "tushlik",
+  "phon": "lanch",
+  "example": "We have lunch at one.",
+  "exampleUz": "Biz soat birda tushlik qilamiz."
+ },
+ {
+  "id": "en-396",
+  "deck": "en-daily",
+  "term": "dinner",
+  "uz": "kechki ovqat",
+  "phon": "diner",
+  "example": "I cook dinner every day.",
+  "exampleUz": "Men har kuni kechki ovqat pishiraman."
+ },
+ {
+  "id": "en-397",
+  "deck": "en-daily",
+  "term": "sweep",
+  "uz": "supurmoq",
+  "phon": "svip",
+  "example": "I sweep the floor in the morning.",
+  "exampleUz": "Men ertalab pol supuraman."
+ },
+ {
+  "id": "en-398",
+  "deck": "en-daily",
+  "term": "clean up",
+  "uz": "tozalamoq",
+  "phon": "klin ap",
+  "example": "Let's clean up the room.",
+  "exampleUz": "Keling, xonani yig'ishtiramiz."
+ },
+ {
+  "id": "en-399",
+  "deck": "en-daily",
+  "term": "do the laundry",
+  "uz": "kir yuvmoq",
+  "phon": "du ze londri",
+  "example": "I do the laundry on Saturday.",
+  "exampleUz": "Men shanba kuni kir yuvaman."
+ },
+ {
+  "id": "en-400",
+  "deck": "en-daily",
+  "term": "iron",
+  "uz": "dazmol",
+  "phon": "ayrn",
+  "example": "The iron is very hot.",
+  "exampleUz": "Dazmol juda issiq."
+ },
+ {
+  "id": "en-401",
+  "deck": "en-daily",
+  "term": "dishes",
+  "uz": "idish-tovoq",
+  "phon": "dishiz",
+  "example": "Please wash the dishes.",
+  "exampleUz": "Iltimos, idishlarni yuving."
+ },
+ {
+  "id": "en-402",
+  "deck": "en-daily",
+  "term": "rubbish",
+  "uz": "axlat",
+  "phon": "rabish",
+  "example": "Take out the rubbish, please.",
+  "exampleUz": "Axlatni chiqarib tashla, iltimos."
+ },
+ {
+  "id": "en-403",
+  "deck": "en-daily",
+  "term": "broom",
+  "uz": "supurgi",
+  "phon": "brum",
+  "example": "The broom is behind the door.",
+  "exampleUz": "Supurgi eshik orqasida."
+ },
+ {
+  "id": "en-404",
+  "deck": "en-daily",
+  "term": "soap",
+  "uz": "sovun",
+  "phon": "soup",
+  "example": "Wash your hands with soap.",
+  "exampleUz": "Qo'lingizni sovun bilan yuving."
+ },
+ {
+  "id": "en-405",
+  "deck": "en-daily",
+  "term": "towel",
+  "uz": "sochiq",
+  "phon": "tauel",
+  "example": "This towel is dry.",
+  "exampleUz": "Bu sochiq quruq."
+ },
+ {
+  "id": "en-406",
+  "deck": "en-daily",
+  "term": "pillow",
+  "uz": "yostiq",
+  "phon": "pilou",
+  "example": "The pillow is soft.",
+  "exampleUz": "Yostiq yumshoq."
+ },
+ {
+  "id": "en-407",
+  "deck": "en-daily",
+  "term": "blanket",
+  "uz": "ko'rpa",
+  "phon": "blenkit",
+  "example": "The baby is under the blanket.",
+  "exampleUz": "Chaqaloq ko'rpa ostida."
+ },
+ {
+  "id": "en-408",
+  "deck": "en-daily",
+  "term": "sheet",
+  "uz": "choyshab",
+  "phon": "shiit",
+  "example": "I need a clean sheet.",
+  "exampleUz": "Menga toza choyshab kerak."
+ },
+ {
+  "id": "en-409",
+  "deck": "en-daily",
+  "term": "mirror",
+  "uz": "ko'zgu",
+  "phon": "mirer",
+  "example": "Look in the mirror.",
+  "exampleUz": "Ko'zguga qara."
+ },
+ {
+  "id": "en-410",
+  "deck": "en-daily",
+  "term": "comb",
+  "uz": "taroq",
+  "phon": "koum",
+  "example": "Where is my comb?",
+  "exampleUz": "Tarog'im qani?"
+ },
+ {
+  "id": "en-411",
+  "deck": "en-daily",
+  "term": "toothbrush",
+  "uz": "tish cho'tkasi",
+  "phon": "tusbrash",
+  "example": "I bought a new toothbrush.",
+  "exampleUz": "Men yangi tish cho'tkasi oldim."
+ },
+ {
+  "id": "en-412",
+  "deck": "en-daily",
+  "term": "shampoo",
+  "uz": "shampun",
+  "phon": "shempu",
+  "example": "This shampoo is for children.",
+  "exampleUz": "Bu bolalar shampuni."
+ },
+ {
+  "id": "en-413",
+  "deck": "en-daily",
+  "term": "rest",
+  "uz": "dam olmoq",
+  "phon": "rest",
+  "example": "Sit down and rest.",
+  "exampleUz": "O'tiring va dam oling."
+ },
+ {
+  "id": "en-414",
+  "deck": "en-daily",
+  "term": "go for a walk",
+  "uz": "sayr qilmoq",
+  "phon": "gou for a vok",
+  "example": "We go for a walk after dinner.",
+  "exampleUz": "Biz kechki ovqatdan keyin sayr qilamiz."
+ },
+ {
+  "id": "en-415",
+  "deck": "en-daily",
+  "term": "hurry",
+  "uz": "shoshilmoq",
+  "phon": "hari",
+  "example": "Hurry, we are late!",
+  "exampleUz": "Tezroq, kechikyapmiz!"
+ },
+ {
+  "id": "en-416",
+  "deck": "en-kitchen",
+  "term": "spoon",
+  "uz": "qoshiq",
+  "phon": "spun",
+  "example": "Give me a spoon, please.",
+  "exampleUz": "Menga qoshiq bering, iltimos."
+ },
+ {
+  "id": "en-417",
+  "deck": "en-kitchen",
+  "term": "fork",
+  "uz": "sanchqi",
+  "phon": "fork",
+  "example": "The fork is on the left.",
+  "exampleUz": "Sanchqi chap tomonda."
+ },
+ {
+  "id": "en-418",
+  "deck": "en-kitchen",
+  "term": "knife",
+  "uz": "pichoq",
+  "phon": "nayf",
+  "example": "Be careful with the knife.",
+  "exampleUz": "Pichoq bilan ehtiyot bo'ling."
+ },
+ {
+  "id": "en-419",
+  "deck": "en-kitchen",
+  "term": "plate",
+  "uz": "likopcha",
+  "phon": "pleyt",
+  "example": "Put the bread on the plate.",
+  "exampleUz": "Nonni likopchaga qo'ying."
+ },
+ {
+  "id": "en-420",
+  "deck": "en-kitchen",
+  "term": "cup",
+  "uz": "piyola",
+  "phon": "kap",
+  "example": "A cup of tea, please.",
+  "exampleUz": "Bir piyola choy, iltimos."
+ },
+ {
+  "id": "en-421",
+  "deck": "en-kitchen",
+  "term": "glass",
+  "uz": "stakan",
+  "phon": "glas",
+  "example": "I drink a glass of water.",
+  "exampleUz": "Men bir stakan suv ichaman."
+ },
+ {
+  "id": "en-422",
+  "deck": "en-kitchen",
+  "term": "teapot",
+  "uz": "choynak",
+  "phon": "tipot",
+  "example": "The teapot is full.",
+  "exampleUz": "Choynak to'la."
+ },
+ {
+  "id": "en-423",
+  "deck": "en-kitchen",
+  "term": "pot",
+  "uz": "qozon",
+  "phon": "pot",
+  "example": "The soup is in the pot.",
+  "exampleUz": "Sho'rva qozonda."
+ },
+ {
+  "id": "en-424",
+  "deck": "en-kitchen",
+  "term": "frying pan",
+  "uz": "tova",
+  "phon": "fraying pen",
+  "example": "The eggs are in the frying pan.",
+  "exampleUz": "Tuxumlar tovada."
+ },
+ {
+  "id": "en-425",
+  "deck": "en-kitchen",
+  "term": "flour",
+  "uz": "un",
+  "phon": "flauer",
+  "example": "We need two kilos of flour.",
+  "exampleUz": "Bizga ikki kilo un kerak."
+ },
+ {
+  "id": "en-426",
+  "deck": "en-kitchen",
+  "term": "oil",
+  "uz": "yog'",
+  "phon": "oyl",
+  "example": "Add a little oil.",
+  "exampleUz": "Ozgina yog' qo'shing."
+ },
+ {
+  "id": "en-427",
+  "deck": "en-kitchen",
+  "term": "boil",
+  "uz": "qaynatmoq",
+  "phon": "boyl",
+  "example": "Boil the water first.",
+  "exampleUz": "Avval suvni qaynating."
+ },
+ {
+  "id": "en-428",
+  "deck": "en-kitchen",
+  "term": "fry",
+  "uz": "qovurmoq",
+  "phon": "fray",
+  "example": "I fry the onion.",
+  "exampleUz": "Men piyoz qovuraman."
+ },
+ {
+  "id": "en-429",
+  "deck": "en-kitchen",
+  "term": "bake",
+  "uz": "pishirmoq (tandirda)",
+  "phon": "beyk",
+  "example": "She bakes bread at home.",
+  "exampleUz": "U uyda non yopadi."
+ },
+ {
+  "id": "en-430",
+  "deck": "en-kitchen",
+  "term": "cut",
+  "uz": "to'g'ramoq",
+  "phon": "kat",
+  "example": "Cut the carrots, please.",
+  "exampleUz": "Sabzini to'g'rang, iltimos."
+ },
+ {
+  "id": "en-431",
+  "deck": "en-kitchen",
+  "term": "mix",
+  "uz": "aralashtirmoq",
+  "phon": "miks",
+  "example": "Mix the flour and the eggs.",
+  "exampleUz": "Un va tuxumni aralashtiring."
+ },
+ {
+  "id": "en-432",
+  "deck": "en-kitchen",
+  "term": "add",
+  "uz": "qo'shmoq",
+  "phon": "ed",
+  "example": "Add salt and pepper.",
+  "exampleUz": "Tuz va murch qo'shing."
+ },
+ {
+  "id": "en-433",
+  "deck": "en-kitchen",
+  "term": "raw",
+  "uz": "xom",
+  "phon": "ro",
+  "example": "This meat is raw.",
+  "exampleUz": "Bu xom go'sht."
+ },
+ {
+  "id": "en-434",
+  "deck": "en-kitchen",
+  "term": "salty",
+  "uz": "sho'r",
+  "phon": "solti",
+  "example": "The soup is too salty.",
+  "exampleUz": "Sho'rva juda sho'r."
+ },
+ {
+  "id": "en-435",
+  "deck": "en-kitchen",
+  "term": "sweet",
+  "uz": "shirin",
+  "phon": "svit",
+  "example": "The melon is sweet.",
+  "exampleUz": "Qovun shirin."
+ },
+ {
+  "id": "en-436",
+  "deck": "en-kitchen",
+  "term": "sour",
+  "uz": "nordon",
+  "phon": "sauer",
+  "example": "The lemon is sour.",
+  "exampleUz": "Limon nordon."
+ },
+ {
+  "id": "en-437",
+  "deck": "en-kitchen",
+  "term": "spicy",
+  "uz": "achchiq",
+  "phon": "spaysi",
+  "example": "I don't like spicy food.",
+  "exampleUz": "Men achchiq ovqatni yoqtirmayman."
+ },
+ {
+  "id": "en-438",
+  "deck": "en-kitchen",
+  "term": "pepper",
+  "uz": "murch",
+  "phon": "peper",
+  "example": "Black pepper, please.",
+  "exampleUz": "Qora murch, iltimos."
+ },
+ {
+  "id": "en-439",
+  "deck": "en-kitchen",
+  "term": "taste",
+  "uz": "ta'm",
+  "phon": "teyst",
+  "example": "I like the taste of this tea.",
+  "exampleUz": "Menga bu choyning ta'mi yoqadi."
+ },
+ {
+  "id": "en-440",
+  "deck": "en-kitchen",
+  "term": "tablecloth",
+  "uz": "dasturxon",
+  "phon": "teyblklos",
+  "example": "The tablecloth is white.",
+  "exampleUz": "Dasturxon oq."
+ },
+ {
+  "id": "en-441",
+  "deck": "en-kitchen",
+  "term": "oven",
+  "uz": "pech, gaz plita",
+  "phon": "aven",
+  "example": "The cake is in the oven.",
+  "exampleUz": "Tort pechda."
+ },
+ {
+  "id": "en-442",
+  "deck": "en-food2",
+  "term": "honey",
+  "uz": "asal",
+  "phon": "hani",
+  "example": "Tea with honey is good for you.",
+  "exampleUz": "Asalli choy foydali."
+ },
+ {
+  "id": "en-443",
+  "deck": "en-food2",
+  "term": "jam",
+  "uz": "murabbo",
+  "phon": "jem",
+  "example": "We make jam in summer.",
+  "exampleUz": "Biz yozda murabbo pishiramiz."
+ },
+ {
+  "id": "en-444",
+  "deck": "en-food2",
+  "term": "cream",
+  "uz": "qaymoq",
+  "phon": "krim",
+  "example": "I like bread with cream.",
+  "exampleUz": "Men qaymoqli nonni yaxshi ko'raman."
+ },
+ {
+  "id": "en-445",
+  "deck": "en-food2",
+  "term": "yogurt",
+  "uz": "qatiq",
+  "phon": "yogert",
+  "example": "The yogurt is fresh.",
+  "exampleUz": "Qatiq yangi."
+ },
+ {
+  "id": "en-446",
+  "deck": "en-food2",
+  "term": "beef",
+  "uz": "mol go'shti",
+  "phon": "bif",
+  "example": "One kilo of beef, please.",
+  "exampleUz": "Bir kilo mol go'shti, iltimos."
+ },
+ {
+  "id": "en-447",
+  "deck": "en-food2",
+  "term": "lamb",
+  "uz": "qo'y go'shti",
+  "phon": "lem",
+  "example": "Lamb is good for plov.",
+  "exampleUz": "Qo'y go'shti palovga yaxshi."
+ },
+ {
+  "id": "en-448",
+  "deck": "en-food2",
+  "term": "sausage",
+  "uz": "kolbasa",
+  "phon": "sosij",
+  "example": "The child doesn't eat sausage.",
+  "exampleUz": "Bola kolbasa yemaydi."
+ },
+ {
+  "id": "en-449",
+  "deck": "en-food2",
+  "term": "cabbage",
+  "uz": "karam",
+  "phon": "kebij",
+  "example": "I need one cabbage.",
+  "exampleUz": "Menga bitta karam kerak."
+ },
+ {
+  "id": "en-450",
+  "deck": "en-food2",
+  "term": "garlic",
+  "uz": "sarimsoq",
+  "phon": "garlik",
+  "example": "Garlic is healthy.",
+  "exampleUz": "Sarimsoq foydali."
+ },
+ {
+  "id": "en-451",
+  "deck": "en-food2",
+  "term": "eggplant",
+  "uz": "baqlajon",
+  "phon": "egplent",
+  "example": "We fry eggplant with garlic.",
+  "exampleUz": "Biz baqlajonni sarimsoq bilan qovuramiz."
+ },
+ {
+  "id": "en-452",
+  "deck": "en-food2",
+  "term": "sweet pepper",
+  "uz": "qalampir",
+  "phon": "svit peper",
+  "example": "The sweet pepper is red.",
+  "exampleUz": "Bulg'or qalampiri qizil."
+ },
+ {
+  "id": "en-453",
+  "deck": "en-food2",
+  "term": "peas",
+  "uz": "no'xat",
+  "phon": "piz",
+  "example": "He likes peas in soup.",
+  "exampleUz": "U sho'rvada no'xatni yaxshi ko'radi."
+ },
+ {
+  "id": "en-454",
+  "deck": "en-food2",
+  "term": "beans",
+  "uz": "loviya",
+  "phon": "binz",
+  "example": "Beans cook for a long time.",
+  "exampleUz": "Loviya uzoq pishadi."
+ },
+ {
+  "id": "en-455",
+  "deck": "en-food2",
+  "term": "pear",
+  "uz": "nok",
+  "phon": "per",
+  "example": "This pear is soft.",
+  "exampleUz": "Bu nok yumshoq."
+ },
+ {
+  "id": "en-456",
+  "deck": "en-food2",
+  "term": "peach",
+  "uz": "shaftoli",
+  "phon": "pich",
+  "example": "The peaches are ripe.",
+  "exampleUz": "Shaftolilar pishgan."
+ },
+ {
+  "id": "en-457",
+  "deck": "en-food2",
+  "term": "apricot",
+  "uz": "o'rik",
+  "phon": "eyprikot",
+  "example": "Our apricot tree is old.",
+  "exampleUz": "O'rik daraxtimiz qari."
+ },
+ {
+  "id": "en-458",
+  "deck": "en-food2",
+  "term": "cherry",
+  "uz": "gilos",
+  "phon": "cheri",
+  "example": "Cherries are expensive now.",
+  "exampleUz": "Gilos hozir qimmat."
+ },
+ {
+  "id": "en-459",
+  "deck": "en-food2",
+  "term": "strawberry",
+  "uz": "qulupnay",
+  "phon": "stroberi",
+  "example": "My son loves strawberries.",
+  "exampleUz": "O'g'lim qulupnayni yaxshi ko'radi."
+ },
+ {
+  "id": "en-460",
+  "deck": "en-food2",
+  "term": "pomegranate",
+  "uz": "anor",
+  "phon": "pomigrenit",
+  "example": "Pomegranate juice is red.",
+  "exampleUz": "Anor sharbati qizil."
+ },
+ {
+  "id": "en-461",
+  "deck": "en-food2",
+  "term": "fig",
+  "uz": "anjir",
+  "phon": "fig",
+  "example": "Figs are sweet.",
+  "exampleUz": "Anjir shirin."
+ },
+ {
+  "id": "en-462",
+  "deck": "en-food2",
+  "term": "dates",
+  "uz": "xurmo",
+  "phon": "deyts",
+  "example": "We eat dates in Ramadan.",
+  "exampleUz": "Ramazonda xurmo yeymiz."
+ },
+ {
+  "id": "en-463",
+  "deck": "en-food2",
+  "term": "walnut",
+  "uz": "yong'oq",
+  "phon": "volnat",
+  "example": "I add walnuts to the salad.",
+  "exampleUz": "Men salatga yong'oq qo'shaman."
+ },
+ {
+  "id": "en-464",
+  "deck": "en-food2",
+  "term": "raisins",
+  "uz": "mayiz",
+  "phon": "reyzinz",
+  "example": "Raisins and nuts for guests.",
+  "exampleUz": "Mehmonlarga mayiz va yong'oq."
+ },
+ {
+  "id": "en-465",
+  "deck": "en-food2",
+  "term": "salad",
+  "uz": "salat",
+  "phon": "seled",
+  "example": "Make a salad, please.",
+  "exampleUz": "Salat tayyorlang, iltimos."
+ },
+ {
+  "id": "en-466",
+  "deck": "en-food2",
+  "term": "juice",
+  "uz": "sharbat",
+  "phon": "jus",
+  "example": "Orange juice, please.",
+  "exampleUz": "Apelsin sharbati, iltimos."
+ },
+ {
+  "id": "en-467",
+  "deck": "en-food2",
+  "term": "coffee",
+  "uz": "qahva",
+  "phon": "kofi",
+  "example": "I don't drink coffee in the evening.",
+  "exampleUz": "Men kechqurun kofe ichmayman."
+ },
+ {
+  "id": "en-468",
+  "deck": "en-food2",
+  "term": "chocolate",
+  "uz": "shokolad",
+  "phon": "choklit",
+  "example": "Not too much chocolate!",
+  "exampleUz": "Shokolad ko'p bo'lmasin!"
+ },
+ {
+  "id": "en-469",
+  "deck": "en-food2",
+  "term": "ice cream",
+  "uz": "muzqaymoq",
+  "phon": "ays krim",
+  "example": "The ice cream is cold.",
+  "exampleUz": "Muzqaymoq sovuq."
+ },
+ {
+  "id": "en-470",
+  "deck": "en-food2",
+  "term": "cake",
+  "uz": "tort",
+  "phon": "keyk",
+  "example": "The cake is for the guests.",
+  "exampleUz": "Tort mehmonlar uchun."
+ },
+ {
+  "id": "en-471",
+  "deck": "en-food2",
+  "term": "fresh",
+  "uz": "yangi (ovqat)",
+  "phon": "fresh",
+  "example": "Is the bread fresh?",
+  "exampleUz": "Non yangimi?"
+ },
+ {
+  "id": "en-472",
+  "deck": "en-children",
+  "term": "toy",
+  "uz": "o'yinchoq",
+  "phon": "toy",
+  "example": "Put the toys in the box.",
+  "exampleUz": "O'yinchoqlarni qutiga sol."
+ },
+ {
+  "id": "en-473",
+  "deck": "en-children",
+  "term": "play",
+  "uz": "o'ynamoq",
+  "phon": "pley",
+  "example": "The children play in the garden.",
+  "exampleUz": "Bolalar bog'da o'ynayapti."
+ },
+ {
+  "id": "en-474",
+  "deck": "en-children",
+  "term": "doll",
+  "uz": "qo'g'irchoq",
+  "phon": "dol",
+  "example": "The doll has blue eyes.",
+  "exampleUz": "Qo'g'irchoqning ko'zlari ko'k."
+ },
+ {
+  "id": "en-475",
+  "deck": "en-children",
+  "term": "ball",
+  "uz": "to'p",
+  "phon": "bol",
+  "example": "Throw me the ball!",
+  "exampleUz": "Menga to'pni ot!"
+ },
+ {
+  "id": "en-476",
+  "deck": "en-children",
+  "term": "fairy tale",
+  "uz": "ertak",
+  "phon": "feri teyl",
+  "example": "Read me a fairy tale.",
+  "exampleUz": "Menga ertak o'qib ber."
+ },
+ {
+  "id": "en-477",
+  "deck": "en-children",
+  "term": "song",
+  "uz": "qo'shiq",
+  "phon": "song",
+  "example": "We sing a song together.",
+  "exampleUz": "Biz birga qo'shiq aytamiz."
+ },
+ {
+  "id": "en-478",
+  "deck": "en-children",
+  "term": "sing",
+  "uz": "kuylamoq",
+  "phon": "sing",
+  "example": "My daughter likes to sing.",
+  "exampleUz": "Qizim kuylashni yaxshi ko'radi."
+ },
+ {
+  "id": "en-479",
+  "deck": "en-children",
+  "term": "draw",
+  "uz": "rasm chizmoq",
+  "phon": "dro",
+  "example": "Draw a big house.",
+  "exampleUz": "Katta uy chiz."
+ },
+ {
+  "id": "en-480",
+  "deck": "en-children",
+  "term": "picture",
+  "uz": "rasm",
+  "phon": "pikcher",
+  "example": "What a beautiful picture!",
+  "exampleUz": "Qanday chiroyli rasm!"
+ },
+ {
+  "id": "en-481",
+  "deck": "en-children",
+  "term": "count",
+  "uz": "sanamoq",
+  "phon": "kaunt",
+  "example": "Count to ten.",
+  "exampleUz": "O'ngacha sana."
+ },
+ {
+  "id": "en-482",
+  "deck": "en-children",
+  "term": "number",
+  "uz": "son, raqam",
+  "phon": "namber",
+  "example": "What number is this?",
+  "exampleUz": "Bu qaysi son?"
+ },
+ {
+  "id": "en-483",
+  "deck": "en-children",
+  "term": "letter",
+  "uz": "harf",
+  "phon": "leter",
+  "example": "This letter is new for me.",
+  "exampleUz": "Bu harf men uchun yangi."
+ },
+ {
+  "id": "en-484",
+  "deck": "en-children",
+  "term": "run",
+  "uz": "yugurmoq",
+  "phon": "ran",
+  "example": "Don't run in the house.",
+  "exampleUz": "Uyda yugurma."
+ },
+ {
+  "id": "en-485",
+  "deck": "en-children",
+  "term": "jump",
+  "uz": "sakramoq",
+  "phon": "jamp",
+  "example": "The rabbit can jump high.",
+  "exampleUz": "Quyon baland sakray oladi."
+ },
+ {
+  "id": "en-486",
+  "deck": "en-children",
+  "term": "fall",
+  "uz": "yiqilmoq",
+  "phon": "fol",
+  "example": "Be careful, don't fall.",
+  "exampleUz": "Ehtiyot bo'l, yiqilma."
+ },
+ {
+  "id": "en-487",
+  "deck": "en-children",
+  "term": "cry",
+  "uz": "yig'lamoq",
+  "phon": "kray",
+  "example": "Why is the baby crying?",
+  "exampleUz": "Chaqaloq nega yig'layapti?"
+ },
+ {
+  "id": "en-488",
+  "deck": "en-children",
+  "term": "laugh",
+  "uz": "kulmoq",
+  "phon": "laf",
+  "example": "The children laugh a lot.",
+  "exampleUz": "Bolalar ko'p kulishadi."
+ },
+ {
+  "id": "en-489",
+  "deck": "en-children",
+  "term": "hug",
+  "uz": "quchoqlamoq",
+  "phon": "hag",
+  "example": "Hug your little brother.",
+  "exampleUz": "Ukangni quchoqla."
+ },
+ {
+  "id": "en-490",
+  "deck": "en-children",
+  "term": "age",
+  "uz": "yosh (umr)",
+  "phon": "eyj",
+  "example": "What is your age?",
+  "exampleUz": "Yoshingiz nechada?"
+ },
+ {
+  "id": "en-491",
+  "deck": "en-children",
+  "term": "birthday",
+  "uz": "tug'ilgan kun",
+  "phon": "besdey",
+  "example": "Today is my son's birthday.",
+  "exampleUz": "Bugun o'g'limning tug'ilgan kuni."
+ },
+ {
+  "id": "en-492",
+  "deck": "en-children",
+  "term": "grow",
+  "uz": "o'smoq",
+  "phon": "grou",
+  "example": "Children grow fast.",
+  "exampleUz": "Bolalar tez o'sadi."
+ },
+ {
+  "id": "en-493",
+  "deck": "en-children",
+  "term": "teach",
+  "uz": "o'rgatmoq",
+  "phon": "tich",
+  "example": "I teach my son English.",
+  "exampleUz": "Men o'g'limga ingliz tilini o'rgataman."
+ },
+ {
+  "id": "en-494",
+  "deck": "en-children",
+  "term": "praise",
+  "uz": "maqtamoq",
+  "phon": "preyz",
+  "example": "Praise the child for trying.",
+  "exampleUz": "Bolani harakati uchun maqtang."
+ },
+ {
+  "id": "en-495",
+  "deck": "en-children",
+  "term": "quiet",
+  "uz": "tinch",
+  "phon": "kvayet",
+  "example": "Be quiet, the baby is sleeping.",
+  "exampleUz": "Jim bo'l, chaqaloq uxlayapti."
+ },
+ {
+  "id": "en-496",
+  "deck": "en-children",
+  "term": "loud",
+  "uz": "baland ovozli",
+  "phon": "laud",
+  "example": "The music is too loud.",
+  "exampleUz": "Musiqa juda baland."
+ },
+ {
+  "id": "en-497",
+  "deck": "en-children",
+  "term": "dangerous",
+  "uz": "xavfli",
+  "phon": "deynjeres",
+  "example": "The road is dangerous.",
+  "exampleUz": "Yo'l xavfli."
+ },
+ {
+  "id": "en-498",
+  "deck": "en-children",
+  "term": "safe",
+  "uz": "xavfsiz",
+  "phon": "seyf",
+  "example": "This toy is safe.",
+  "exampleUz": "Bu o'yinchoq xavfsiz."
+ },
+ {
+  "id": "en-499",
+  "deck": "en-health",
+  "term": "headache",
+  "uz": "boshi og'rimoq",
+  "phon": "hedeyk",
+  "example": "I have a headache.",
+  "exampleUz": "Boshim og'riyapti."
+ },
+ {
+  "id": "en-500",
+  "deck": "en-health",
+  "term": "sore throat",
+  "uz": "tomoq og'rig'i",
+  "phon": "sor srout",
+  "example": "He has a sore throat.",
+  "exampleUz": "Uning tomog'i og'riyapti."
+ },
+ {
+  "id": "en-501",
+  "deck": "en-health",
+  "term": "a cold",
+  "uz": "shamollash",
+  "phon": "a kould",
+  "example": "My son has a cold.",
+  "exampleUz": "O'g'lim shamollagan."
+ },
+ {
+  "id": "en-502",
+  "deck": "en-health",
+  "term": "temperature",
+  "uz": "harorat",
+  "phon": "temprecher",
+  "example": "His temperature is high.",
+  "exampleUz": "Uning harorati baland."
+ },
+ {
+  "id": "en-503",
+  "deck": "en-health",
+  "term": "blood",
+  "uz": "qon",
+  "phon": "blad",
+  "example": "I need a blood test.",
+  "exampleUz": "Menga qon tahlili kerak."
+ },
+ {
+  "id": "en-504",
+  "deck": "en-health",
+  "term": "bone",
+  "uz": "suyak",
+  "phon": "boun",
+  "example": "The bone is not broken.",
+  "exampleUz": "Suyak singan emas."
+ },
+ {
+  "id": "en-505",
+  "deck": "en-health",
+  "term": "knee",
+  "uz": "tizza",
+  "phon": "ni",
+  "example": "My knee hurts.",
+  "exampleUz": "Tizzam og'riyapti."
+ },
+ {
+  "id": "en-506",
+  "deck": "en-health",
+  "term": "shoulder",
+  "uz": "yelka",
+  "phon": "sholder",
+  "example": "Her shoulder hurts.",
+  "exampleUz": "Uning yelkasi og'riyapti."
+ },
+ {
+  "id": "en-507",
+  "deck": "en-health",
+  "term": "neck",
+  "uz": "bo'yin",
+  "phon": "nek",
+  "example": "The giraffe has a long neck.",
+  "exampleUz": "Jirafaning bo'yni uzun."
+ },
+ {
+  "id": "en-508",
+  "deck": "en-health",
+  "term": "hair",
+  "uz": "soch",
+  "phon": "her",
+  "example": "She has long hair.",
+  "exampleUz": "Uning sochi uzun."
+ },
+ {
+  "id": "en-509",
+  "deck": "en-health",
+  "term": "skin",
+  "uz": "teri",
+  "phon": "skin",
+  "example": "The baby's skin is soft.",
+  "exampleUz": "Chaqaloqning terisi yumshoq."
+ },
+ {
+  "id": "en-510",
+  "deck": "en-health",
+  "term": "appointment",
+  "uz": "qabul, navbat",
+  "phon": "apoyntment",
+  "example": "I have an appointment at ten.",
+  "exampleUz": "Soat o'nda shifokor qabulim bor."
+ },
+ {
+  "id": "en-511",
+  "deck": "en-health",
+  "term": "vaccine",
+  "uz": "emlash",
+  "phon": "veksin",
+  "example": "The child needs a vaccine.",
+  "exampleUz": "Bolaga emlash kerak."
+ },
+ {
+  "id": "en-512",
+  "deck": "en-health",
+  "term": "injection",
+  "uz": "ukol",
+  "phon": "injekshn",
+  "example": "The injection doesn't hurt.",
+  "exampleUz": "Ukol og'rimaydi."
+ },
+ {
+  "id": "en-513",
+  "deck": "en-health",
+  "term": "allergy",
+  "uz": "allergiya",
+  "phon": "elerji",
+  "example": "She has an allergy to nuts.",
+  "exampleUz": "Uning yong'oqqa allergiyasi bor."
+ },
+ {
+  "id": "en-514",
+  "deck": "en-health",
+  "term": "pregnant",
+  "uz": "homilador",
+  "phon": "pregnent",
+  "example": "My sister is pregnant.",
+  "exampleUz": "Opam homilador."
+ },
+ {
+  "id": "en-515",
+  "deck": "en-health",
+  "term": "healthy",
+  "uz": "sog'lom",
+  "phon": "helsi",
+  "example": "Fruit is healthy.",
+  "exampleUz": "Meva foydali."
+ },
+ {
+  "id": "en-516",
+  "deck": "en-health",
+  "term": "strong",
+  "uz": "kuchli",
+  "phon": "strong",
+  "example": "My father is strong.",
+  "exampleUz": "Dadam kuchli."
+ },
+ {
+  "id": "en-517",
+  "deck": "en-health",
+  "term": "weak",
+  "uz": "kuchsiz",
+  "phon": "vik",
+  "example": "After the illness he is weak.",
+  "exampleUz": "Kasallikdan keyin u kuchsiz."
+ },
+ {
+  "id": "en-518",
+  "deck": "en-health",
+  "term": "hurt",
+  "uz": "og'rimoq",
+  "phon": "hert",
+  "example": "Where does it hurt?",
+  "exampleUz": "Qayeringiz og'riyapti?"
+ },
+ {
+  "id": "en-519",
+  "deck": "en-health",
+  "term": "get better",
+  "uz": "tuzalmoq",
+  "phon": "get beter",
+  "example": "I hope you get better soon.",
+  "exampleUz": "Tez tuzalib ketishingizni tilayman."
+ },
+ {
+  "id": "en-520",
+  "deck": "en-health",
+  "term": "ambulance",
+  "uz": "tez yordam",
+  "phon": "embyulens",
+  "example": "Call an ambulance!",
+  "exampleUz": "Tez yordam chaqiring!"
+ },
+ {
+  "id": "en-521",
+  "deck": "en-market",
+  "term": "more expensive",
+  "uz": "qimmatroq",
+  "phon": "mor ikspensiv",
+  "example": "This one is more expensive.",
+  "exampleUz": "Bunisi qimmatroq."
+ },
+ {
+  "id": "en-522",
+  "deck": "en-market",
+  "term": "cheaper",
+  "uz": "arzonroq",
+  "phon": "chiper",
+  "example": "Do you have anything cheaper?",
+  "exampleUz": "Arzonroq narsa bormi?"
+ },
+ {
+  "id": "en-523",
+  "deck": "en-market",
+  "term": "ask the price",
+  "uz": "so'ramoq (narx)",
+  "phon": "ask ze prays",
+  "example": "Ask the price first.",
+  "exampleUz": "Avval narxini so'rang."
+ },
+ {
+  "id": "en-524",
+  "deck": "en-market",
+  "term": "weigh",
+  "uz": "tortmoq (tarozida)",
+  "phon": "vey",
+  "example": "Please weigh these apples.",
+  "exampleUz": "Bu olmalarni tortib bering, iltimos."
+ },
+ {
+  "id": "en-525",
+  "deck": "en-market",
+  "term": "half a kilo",
+  "uz": "yarim kilo",
+  "phon": "haf a kilou",
+  "example": "Half a kilo of cheese, please.",
+  "exampleUz": "Yarim kilo pishloq, iltimos."
+ },
+ {
+  "id": "en-526",
+  "deck": "en-market",
+  "term": "pair",
+  "uz": "juft",
+  "phon": "per",
+  "example": "A pair of shoes, please.",
+  "exampleUz": "Bir juft poyabzal, iltimos."
+ },
+ {
+  "id": "en-527",
+  "deck": "en-market",
+  "term": "color",
+  "uz": "rang",
+  "phon": "kaler",
+  "example": "What color do you like?",
+  "exampleUz": "Sizga qaysi rang yoqadi?"
+ },
+ {
+  "id": "en-528",
+  "deck": "en-market",
+  "term": "size",
+  "uz": "o'lcham",
+  "phon": "sayz",
+  "example": "What size is it?",
+  "exampleUz": "Bu qaysi o'lcham?"
+ },
+ {
+  "id": "en-529",
+  "deck": "en-market",
+  "term": "try on",
+  "uz": "kiyib ko'rmoq",
+  "phon": "tray on",
+  "example": "Can I try it on?",
+  "exampleUz": "Kiyib ko'rsam bo'ladimi?"
+ },
+ {
+  "id": "en-530",
+  "deck": "en-market",
+  "term": "tight",
+  "uz": "tor",
+  "phon": "tayt",
+  "example": "The shoes are too tight.",
+  "exampleUz": "Poyabzal juda tor."
+ },
+ {
+  "id": "en-531",
+  "deck": "en-market",
+  "term": "wide",
+  "uz": "keng",
+  "phon": "vayd",
+  "example": "The street is wide.",
+  "exampleUz": "Ko'cha keng."
+ },
+ {
+  "id": "en-532",
+  "deck": "en-market",
+  "term": "soft",
+  "uz": "yumshoq",
+  "phon": "soft",
+  "example": "The scarf is soft.",
+  "exampleUz": "Sharf yumshoq."
+ },
+ {
+  "id": "en-533",
+  "deck": "en-market",
+  "term": "hard",
+  "uz": "qattiq",
+  "phon": "hard",
+  "example": "This chair is hard.",
+  "exampleUz": "Bu stul qattiq."
+ },
+ {
+  "id": "en-534",
+  "deck": "en-market",
+  "term": "cotton",
+  "uz": "paxta",
+  "phon": "kotn",
+  "example": "This dress is cotton.",
+  "exampleUz": "Bu ko'ylak paxtadan."
+ },
+ {
+  "id": "en-535",
+  "deck": "en-market",
+  "term": "silk",
+  "uz": "ipak",
+  "phon": "silk",
+  "example": "Uzbek silk is famous.",
+  "exampleUz": "O'zbek ipagi mashhur."
+ },
+ {
+  "id": "en-536",
+  "deck": "en-market",
+  "term": "gold",
+  "uz": "oltin",
+  "phon": "gould",
+  "example": "A gold ring is expensive.",
+  "exampleUz": "Oltin uzuk qimmat."
+ },
+ {
+  "id": "en-537",
+  "deck": "en-market",
+  "term": "silver",
+  "uz": "kumush",
+  "phon": "silver",
+  "example": "I like silver.",
+  "exampleUz": "Menga kumush yoqadi."
+ },
+ {
+  "id": "en-538",
+  "deck": "en-market",
+  "term": "return",
+  "uz": "qaytarmoq",
+  "phon": "ritern",
+  "example": "I want to return this dress.",
+  "exampleUz": "Ko'ylakni qaytarmoqchiman."
+ },
+ {
+  "id": "en-539",
+  "deck": "en-market",
+  "term": "queue",
+  "uz": "navbat",
+  "phon": "kyu",
+  "example": "There is a long queue.",
+  "exampleUz": "Navbat uzun."
+ },
+ {
+  "id": "en-540",
+  "deck": "en-market",
+  "term": "closed",
+  "uz": "yopiq",
+  "phon": "klouzd",
+  "example": "The bank is closed today.",
+  "exampleUz": "Bank bugun yopiq."
+ },
+ {
+  "id": "en-541",
+  "deck": "en-market",
+  "term": "free of charge",
+  "uz": "bepul",
+  "phon": "fri ov charj",
+  "example": "Delivery is free of charge.",
+  "exampleUz": "Yetkazib berish bepul."
+ },
+ {
+  "id": "en-542",
+  "deck": "en-market",
+  "term": "delivery",
+  "uz": "yetkazib berish",
+  "phon": "diliveri",
+  "example": "The delivery comes tomorrow.",
+  "exampleUz": "Yetkazib berish ertaga."
+ },
+ {
+  "id": "en-543",
+  "deck": "en-market",
+  "term": "order",
+  "uz": "buyurtma",
+  "phon": "order",
+  "example": "My order is ready.",
+  "exampleUz": "Buyurtmam tayyor."
+ },
+ {
+  "id": "en-544",
+  "deck": "en-city",
+  "term": "walk",
+  "uz": "piyoda yurmoq",
+  "phon": "vok",
+  "example": "I walk to work.",
+  "exampleUz": "Men ishga piyoda boraman."
+ },
+ {
+  "id": "en-545",
+  "deck": "en-city",
+  "term": "drive",
+  "uz": "haydamoq",
+  "phon": "drayv",
+  "example": "My husband can drive.",
+  "exampleUz": "Erim mashina haydashni biladi."
+ },
+ {
+  "id": "en-546",
+  "deck": "en-city",
+  "term": "turn",
+  "uz": "burilmoq",
+  "phon": "tern",
+  "example": "Turn right at the corner.",
+  "exampleUz": "Burchakda o'ngga buriling."
+ },
+ {
+  "id": "en-547",
+  "deck": "en-city",
+  "term": "corner",
+  "uz": "burchak",
+  "phon": "korner",
+  "example": "The shop is on the corner.",
+  "exampleUz": "Do'kon burchakda."
+ },
+ {
+  "id": "en-548",
+  "deck": "en-city",
+  "term": "bus stop",
+  "uz": "bekat",
+  "phon": "bas stop",
+  "example": "Where is the bus stop?",
+  "exampleUz": "Avtobus bekati qayerda?"
+ },
+ {
+  "id": "en-549",
+  "deck": "en-city",
+  "term": "metro",
+  "uz": "metro",
+  "phon": "metrou",
+  "example": "The metro is fast.",
+  "exampleUz": "Metro tez."
+ },
+ {
+  "id": "en-550",
+  "deck": "en-city",
+  "term": "fare",
+  "uz": "yo'lkira",
+  "phon": "fer",
+  "example": "How much is the fare?",
+  "exampleUz": "Yo'lkira qancha?"
+ },
+ {
+  "id": "en-551",
+  "deck": "en-city",
+  "term": "mosque",
+  "uz": "masjid",
+  "phon": "mosk",
+  "example": "The mosque is near the park.",
+  "exampleUz": "Masjid parkning yonida."
+ },
+ {
+  "id": "en-552",
+  "deck": "en-city",
+  "term": "bazaar",
+  "uz": "bozor",
+  "phon": "bazar",
+  "example": "The bazaar opens at seven.",
+  "exampleUz": "Bozor soat yettida ochiladi."
+ },
+ {
+  "id": "en-553",
+  "deck": "en-city",
+  "term": "museum",
+  "uz": "muzey",
+  "phon": "myuziem",
+  "example": "We visit the museum on Sunday.",
+  "exampleUz": "Yakshanba kuni muzeyga boramiz."
+ },
+ {
+  "id": "en-554",
+  "deck": "en-city",
+  "term": "zoo",
+  "uz": "hayvonot bog'i",
+  "phon": "zu",
+  "example": "The children love the zoo.",
+  "exampleUz": "Bolalar hayvonot bog'ini yaxshi ko'radi."
+ },
+ {
+  "id": "en-555",
+  "deck": "en-city",
+  "term": "playground",
+  "uz": "o'yin maydonchasi",
+  "phon": "pleygraund",
+  "example": "There is a playground near our house.",
+  "exampleUz": "Uyimiz yonida o'yin maydonchasi bor."
+ },
+ {
+  "id": "en-556",
+  "deck": "en-city",
+  "term": "police",
+  "uz": "politsiya",
+  "phon": "polis",
+  "example": "Call the police!",
+  "exampleUz": "Politsiya chaqiring!"
+ },
+ {
+  "id": "en-557",
+  "deck": "en-city",
+  "term": "building",
+  "uz": "bino",
+  "phon": "bilding",
+  "example": "This building is very tall.",
+  "exampleUz": "Bu bino juda baland."
+ },
+ {
+  "id": "en-558",
+  "deck": "en-city",
+  "term": "lift",
+  "uz": "lift",
+  "phon": "lift",
+  "example": "The lift is not working.",
+  "exampleUz": "Lift ishlamayapti."
+ },
+ {
+  "id": "en-559",
+  "deck": "en-city",
+  "term": "entrance",
+  "uz": "kirish",
+  "phon": "entrens",
+  "example": "Where is the entrance?",
+  "exampleUz": "Kirish qayerda?"
+ },
+ {
+  "id": "en-560",
+  "deck": "en-city",
+  "term": "exit",
+  "uz": "chiqish",
+  "phon": "eksit",
+  "example": "The exit is there.",
+  "exampleUz": "Chiqish u yerda."
+ },
+ {
+  "id": "en-561",
+  "deck": "en-city",
+  "term": "countryside",
+  "uz": "qishloq",
+  "phon": "kantrisayd",
+  "example": "My parents live in the countryside.",
+  "exampleUz": "Ota-onam qishloqda yashaydi."
+ },
+ {
+  "id": "en-562",
+  "deck": "en-city",
+  "term": "get lost",
+  "uz": "adashib qolmoq",
+  "phon": "get lost",
+  "example": "I got lost in the city.",
+  "exampleUz": "Men shaharda adashib qoldim."
+ },
+ {
+  "id": "en-563",
+  "deck": "en-city",
+  "term": "travel",
+  "uz": "sayohat qilmoq",
+  "phon": "trevl",
+  "example": "I love to travel.",
+  "exampleUz": "Men sayohat qilishni yaxshi ko'raman."
+ },
+ {
+  "id": "en-564",
+  "deck": "en-city",
+  "term": "beach",
+  "uz": "dengiz bo'yi",
+  "phon": "bich",
+  "example": "The beach is beautiful.",
+  "exampleUz": "Dengiz bo'yi chiroyli."
+ },
+ {
+  "id": "en-565",
+  "deck": "en-verbs2",
+  "term": "sit",
+  "uz": "o'tirmoq",
+  "phon": "sit",
+  "example": "Sit here, please.",
+  "exampleUz": "Shu yerga o'tiring, iltimos."
+ },
+ {
+  "id": "en-566",
+  "deck": "en-verbs2",
+  "term": "stand",
+  "uz": "turmoq (tik)",
+  "phon": "stend",
+  "example": "Don't stand on the chair.",
+  "exampleUz": "Stul ustida turma."
+ },
+ {
+  "id": "en-567",
+  "deck": "en-verbs2",
+  "term": "come back",
+  "uz": "kelmoq (qaytib)",
+  "phon": "kam bek",
+  "example": "Come back soon!",
+  "exampleUz": "Tezroq qaytib kel!"
+ },
+ {
+  "id": "en-568",
+  "deck": "en-verbs2",
+  "term": "put",
+  "uz": "qo'ymoq",
+  "phon": "put",
+  "example": "Put the cup on the table.",
+  "exampleUz": "Piyolani stolga qo'ying."
+ },
+ {
+  "id": "en-569",
+  "deck": "en-verbs2",
+  "term": "find",
+  "uz": "topmoq",
+  "phon": "faynd",
+  "example": "I can't find my key.",
+  "exampleUz": "Kalitimni topa olmayapman."
+ },
+ {
+  "id": "en-570",
+  "deck": "en-verbs2",
+  "term": "lose",
+  "uz": "yo'qotmoq",
+  "phon": "luz",
+  "example": "Don't lose your ticket.",
+  "exampleUz": "Chiptangizni yo'qotmang."
+ },
+ {
+  "id": "en-571",
+  "deck": "en-verbs2",
+  "term": "look for",
+  "uz": "qidirmoq",
+  "phon": "luk for",
+  "example": "I am looking for my phone.",
+  "exampleUz": "Men telefonimni qidiryapman."
+ },
+ {
+  "id": "en-572",
+  "deck": "en-verbs2",
+  "term": "show",
+  "uz": "ko'rsatmoq",
+  "phon": "shou",
+  "example": "Show me the picture.",
+  "exampleUz": "Menga rasmni ko'rsating."
+ },
+ {
+  "id": "en-573",
+  "deck": "en-verbs2",
+  "term": "tell",
+  "uz": "aytmoq",
+  "phon": "tel",
+  "example": "Tell me about your family.",
+  "exampleUz": "Menga oilangiz haqida ayting."
+ },
+ {
+  "id": "en-574",
+  "deck": "en-verbs2",
+  "term": "ask",
+  "uz": "so'ramoq",
+  "phon": "ask",
+  "example": "Can I ask a question?",
+  "exampleUz": "Savol bersam maylimi?"
+ },
+ {
+  "id": "en-575",
+  "deck": "en-verbs2",
+  "term": "reply",
+  "uz": "javob bermoq",
+  "phon": "riplay",
+  "example": "Please reply to my message.",
+  "exampleUz": "Iltimos, xabarimga javob bering."
+ },
+ {
+  "id": "en-576",
+  "deck": "en-verbs2",
+  "term": "remember",
+  "uz": "eslamoq",
+  "phon": "rimember",
+  "example": "I remember this word.",
+  "exampleUz": "Men bu so'zni eslayman."
+ },
+ {
+  "id": "en-577",
+  "deck": "en-verbs2",
+  "term": "forget",
+  "uz": "unutmoq",
+  "phon": "forget",
+  "example": "Don't forget your bag.",
+  "exampleUz": "Sumkangizni unutmang."
+ },
+ {
+  "id": "en-578",
+  "deck": "en-verbs2",
+  "term": "understand",
+  "uz": "tushunmoq",
+  "phon": "anderstend",
+  "example": "I don't understand.",
+  "exampleUz": "Men tushunmayapman."
+ },
+ {
+  "id": "en-579",
+  "deck": "en-verbs2",
+  "term": "learn",
+  "uz": "o'rganmoq",
+  "phon": "lern",
+  "example": "We learn five words a day.",
+  "exampleUz": "Biz kuniga beshta so'z o'rganamiz."
+ },
+ {
+  "id": "en-580",
+  "deck": "en-verbs2",
+  "term": "think",
+  "uz": "o'ylamoq",
+  "phon": "sink",
+  "example": "I think you are right.",
+  "exampleUz": "Menimcha, siz haqsiz."
+ },
+ {
+  "id": "en-581",
+  "deck": "en-verbs2",
+  "term": "hope",
+  "uz": "umid qilmoq",
+  "phon": "houp",
+  "example": "I hope you are well.",
+  "exampleUz": "Yaxshi yuribsiz, deb umid qilaman."
+ },
+ {
+  "id": "en-582",
+  "deck": "en-verbs2",
+  "term": "wait",
+  "uz": "kutmoq",
+  "phon": "veyt",
+  "example": "Wait for me, please.",
+  "exampleUz": "Meni kuting, iltimos."
+ },
+ {
+  "id": "en-583",
+  "deck": "en-verbs2",
+  "term": "start",
+  "uz": "boshlamoq",
+  "phon": "start",
+  "example": "The lesson starts at nine.",
+  "exampleUz": "Dars soat to'qqizda boshlanadi."
+ },
+ {
+  "id": "en-584",
+  "deck": "en-verbs2",
+  "term": "finish",
+  "uz": "tugatmoq",
+  "phon": "finish",
+  "example": "I finish work at five.",
+  "exampleUz": "Men ishni soat beshda tugataman."
+ },
+ {
+  "id": "en-585",
+  "deck": "en-verbs2",
+  "term": "stop",
+  "uz": "to'xtamoq",
+  "phon": "stop",
+  "example": "Stop here, please.",
+  "exampleUz": "Shu yerda to'xtang, iltimos."
+ },
+ {
+  "id": "en-586",
+  "deck": "en-verbs2",
+  "term": "continue",
+  "uz": "davom etmoq",
+  "phon": "kentinyu",
+  "example": "Let's continue the lesson.",
+  "exampleUz": "Keling, darsni davom ettiramiz."
+ },
+ {
+  "id": "en-587",
+  "deck": "en-verbs2",
+  "term": "use",
+  "uz": "ishlatmoq",
+  "phon": "yuz",
+  "example": "Can I use your phone?",
+  "exampleUz": "Telefoningizdan foydalansam maylimi?"
+ },
+ {
+  "id": "en-588",
+  "deck": "en-verbs2",
+  "term": "choose",
+  "uz": "tanlamoq",
+  "phon": "chuz",
+  "example": "Choose one color.",
+  "exampleUz": "Bitta rang tanlang."
+ },
+ {
+  "id": "en-589",
+  "deck": "en-verbs2",
+  "term": "try",
+  "uz": "sinab ko'rmoq",
+  "phon": "tray",
+  "example": "Try this soup.",
+  "exampleUz": "Bu sho'rvani tatib ko'ring."
+ },
+ {
+  "id": "en-590",
+  "deck": "en-verbs2",
+  "term": "do",
+  "uz": "bajarmoq",
+  "phon": "du",
+  "example": "What do you do?",
+  "exampleUz": "Nima ish qilasiz?"
+ },
+ {
+  "id": "en-591",
+  "deck": "en-verbs2",
+  "term": "make",
+  "uz": "qilmoq, yasamoq",
+  "phon": "meyk",
+  "example": "I make tea for my mother.",
+  "exampleUz": "Men onamga choy damlayman."
+ },
+ {
+  "id": "en-592",
+  "deck": "en-verbs2",
+  "term": "send",
+  "uz": "yubormoq",
+  "phon": "send",
+  "example": "Send me a photo.",
+  "exampleUz": "Menga rasm yuboring."
+ },
+ {
+  "id": "en-593",
+  "deck": "en-verbs2",
+  "term": "bring",
+  "uz": "olib kelmoq",
+  "phon": "bring",
+  "example": "Bring me some water, please.",
+  "exampleUz": "Menga suv olib keling, iltimos."
+ },
+ {
+  "id": "en-594",
+  "deck": "en-verbs2",
+  "term": "meet",
+  "uz": "uchratmoq",
+  "phon": "mit",
+  "example": "Nice to meet you.",
+  "exampleUz": "Tanishganimdan xursandman."
+ },
+ {
+  "id": "en-595",
+  "deck": "en-verbs2",
+  "term": "invite",
+  "uz": "taklif qilmoq",
+  "phon": "invayt",
+  "example": "We invite you to dinner.",
+  "exampleUz": "Sizni kechki ovqatga taklif qilamiz."
+ },
+ {
+  "id": "en-596",
+  "deck": "en-verbs2",
+  "term": "promise",
+  "uz": "va'da bermoq",
+  "phon": "promis",
+  "example": "I promise to call you.",
+  "exampleUz": "Sizga qo'ng'iroq qilishga va'da beraman."
+ },
+ {
+  "id": "en-597",
+  "deck": "en-verbs2",
+  "term": "let",
+  "uz": "ruxsat bermoq",
+  "phon": "let",
+  "example": "Let me help you.",
+  "exampleUz": "Sizga yordam berishimga ruxsat bering."
+ },
+ {
+  "id": "en-598",
+  "deck": "en-verbs2",
+  "term": "turn on",
+  "uz": "yoqmoq (chiroq)",
+  "phon": "tern on",
+  "example": "Turn on the light, please.",
+  "exampleUz": "Chiroqni yoqing, iltimos."
+ },
+ {
+  "id": "en-599",
+  "deck": "en-verbs2",
+  "term": "turn off",
+  "uz": "o'chirmoq",
+  "phon": "tern of",
+  "example": "Turn off the TV.",
+  "exampleUz": "Televizorni o'chiring."
+ },
+ {
+  "id": "en-600",
+  "deck": "en-verbs2",
+  "term": "break",
+  "uz": "sindirmoq",
+  "phon": "breyk",
+  "example": "Don't break the glass.",
+  "exampleUz": "Stakanni sindirma."
+ },
+ {
+  "id": "en-601",
+  "deck": "en-verbs2",
+  "term": "repair",
+  "uz": "tuzatmoq",
+  "phon": "riper",
+  "example": "He can repair the car.",
+  "exampleUz": "U mashinani tuzata oladi."
+ },
+ {
+  "id": "en-602",
+  "deck": "en-verbs2",
+  "term": "sew",
+  "uz": "tikmoq",
+  "phon": "sou",
+  "example": "My mother sews dresses.",
+  "exampleUz": "Onam ko'ylak tikadi."
+ },
+ {
+  "id": "en-603",
+  "deck": "en-adj2",
+  "term": "simple",
+  "uz": "oson",
+  "phon": "simpl",
+  "example": "It is a simple question.",
+  "exampleUz": "Bu oddiy savol."
+ },
+ {
+  "id": "en-604",
+  "deck": "en-adj2",
+  "term": "important",
+  "uz": "muhim",
+  "phon": "importent",
+  "example": "This is an important letter.",
+  "exampleUz": "Bu muhim xat."
+ },
+ {
+  "id": "en-605",
+  "deck": "en-adj2",
+  "term": "necessary",
+  "uz": "kerakli",
+  "phon": "neseseri",
+  "example": "Water is necessary.",
+  "exampleUz": "Suv zarur."
+ },
+ {
+  "id": "en-606",
+  "deck": "en-adj2",
+  "term": "useful",
+  "uz": "foydali",
+  "phon": "yusful",
+  "example": "This word is useful.",
+  "exampleUz": "Bu so'z foydali."
+ },
+ {
+  "id": "en-607",
+  "deck": "en-adj2",
+  "term": "interesting",
+  "uz": "qiziqarli",
+  "phon": "intresting",
+  "example": "The book is interesting.",
+  "exampleUz": "Kitob qiziqarli."
+ },
+ {
+  "id": "en-608",
+  "deck": "en-adj2",
+  "term": "boring",
+  "uz": "zerikarli",
+  "phon": "boring",
+  "example": "The film is boring.",
+  "exampleUz": "Film zerikarli."
+ },
+ {
+  "id": "en-609",
+  "deck": "en-adj2",
+  "term": "correct",
+  "uz": "to'g'ri",
+  "phon": "korekt",
+  "example": "Your answer is correct.",
+  "exampleUz": "Javobingiz to'g'ri."
+ },
+ {
+  "id": "en-610",
+  "deck": "en-adj2",
+  "term": "wrong",
+  "uz": "noto'g'ri",
+  "phon": "rong",
+  "example": "This is the wrong bus.",
+  "exampleUz": "Bu boshqa avtobus, adashdingiz."
+ },
+ {
+  "id": "en-611",
+  "deck": "en-adj2",
+  "term": "the same",
+  "uz": "bir xil",
+  "phon": "ze seym",
+  "example": "We have the same bag.",
+  "exampleUz": "Sumkalarimiz bir xil."
+ },
+ {
+  "id": "en-612",
+  "deck": "en-adj2",
+  "term": "other",
+  "uz": "boshqa",
+  "phon": "ader",
+  "example": "Where is the other shoe?",
+  "exampleUz": "Poyabzalning ikkinchisi qani?"
+ },
+ {
+  "id": "en-613",
+  "deck": "en-adj2",
+  "term": "smart",
+  "uz": "aqlli",
+  "phon": "smart",
+  "example": "My daughter is smart.",
+  "exampleUz": "Qizim aqlli."
+ },
+ {
+  "id": "en-614",
+  "deck": "en-adj2",
+  "term": "lazy",
+  "uz": "dangasa",
+  "phon": "leyzi",
+  "example": "The cat is lazy.",
+  "exampleUz": "Mushuk dangasa."
+ },
+ {
+  "id": "en-615",
+  "deck": "en-adj2",
+  "term": "busy",
+  "uz": "band",
+  "phon": "bizi",
+  "example": "I am busy today.",
+  "exampleUz": "Bugun bandman."
+ },
+ {
+  "id": "en-616",
+  "deck": "en-adj2",
+  "term": "ready",
+  "uz": "tayyor",
+  "phon": "redi",
+  "example": "Are you ready?",
+  "exampleUz": "Tayyormisiz?"
+ },
+ {
+  "id": "en-617",
+  "deck": "en-adj2",
+  "term": "alone",
+  "uz": "yolg'iz",
+  "phon": "aloun",
+  "example": "She lives alone.",
+  "exampleUz": "U yolg'iz yashaydi."
+ },
+ {
+  "id": "en-618",
+  "deck": "en-adj2",
+  "term": "lucky",
+  "uz": "baxtli",
+  "phon": "laki",
+  "example": "You are a lucky man.",
+  "exampleUz": "Siz omadli odamsiz."
+ },
+ {
+  "id": "en-619",
+  "deck": "en-adj2",
+  "term": "rich",
+  "uz": "boy",
+  "phon": "rich",
+  "example": "He is rich but not happy.",
+  "exampleUz": "U boy, lekin baxtli emas."
+ },
+ {
+  "id": "en-620",
+  "deck": "en-adj2",
+  "term": "poor",
+  "uz": "kambag'al",
+  "phon": "pur",
+  "example": "We help poor families.",
+  "exampleUz": "Biz kambag'al oilalarga yordam beramiz."
+ },
+ {
+  "id": "en-621",
+  "deck": "en-adj2",
+  "term": "thick",
+  "uz": "qalin",
+  "phon": "sik",
+  "example": "It is a thick book.",
+  "exampleUz": "Bu qalin kitob."
+ },
+ {
+  "id": "en-622",
+  "deck": "en-adj2",
+  "term": "thin",
+  "uz": "yupqa",
+  "phon": "sin",
+  "example": "The paper is thin.",
+  "exampleUz": "Qog'oz yupqa."
+ },
+ {
+  "id": "en-623",
+  "deck": "en-adj2",
+  "term": "dry",
+  "uz": "quruq",
+  "phon": "dray",
+  "example": "The clothes are dry.",
+  "exampleUz": "Kiyimlar quruq."
+ },
+ {
+  "id": "en-624",
+  "deck": "en-adj2",
+  "term": "wet",
+  "uz": "ho'l",
+  "phon": "vet",
+  "example": "My shoes are wet.",
+  "exampleUz": "Poyabzalim ho'l."
+ },
+ {
+  "id": "en-625",
+  "deck": "en-adj2",
+  "term": "warm",
+  "uz": "iliq",
+  "phon": "vorm",
+  "example": "The water is warm.",
+  "exampleUz": "Suv iliq."
+ },
+ {
+  "id": "en-626",
+  "deck": "en-adj2",
+  "term": "cool",
+  "uz": "salqin",
+  "phon": "kul",
+  "example": "It is cool in the evening.",
+  "exampleUz": "Kechqurun salqin bo'ladi."
+ },
+ {
+  "id": "en-627",
+  "deck": "en-adj2",
+  "term": "empty",
+  "uz": "bo'sh",
+  "phon": "empti",
+  "example": "The box is empty.",
+  "exampleUz": "Quti bo'sh."
+ },
+ {
+  "id": "en-628",
+  "deck": "en-adj2",
+  "term": "full",
+  "uz": "to'la",
+  "phon": "ful",
+  "example": "The bus is full.",
+  "exampleUz": "Avtobus to'la."
+ },
+ {
+  "id": "en-629",
+  "deck": "en-adj2",
+  "term": "tall",
+  "uz": "baland",
+  "phon": "tol",
+  "example": "My brother is tall.",
+  "exampleUz": "Akamning bo'yi baland."
+ },
+ {
+  "id": "en-630",
+  "deck": "en-adj2",
+  "term": "low",
+  "uz": "past",
+  "phon": "lou",
+  "example": "The table is low.",
+  "exampleUz": "Stol past."
+ },
+ {
+  "id": "en-631",
+  "deck": "en-adj2",
+  "term": "round",
+  "uz": "dumaloq",
+  "phon": "raund",
+  "example": "The table is round.",
+  "exampleUz": "Stol dumaloq."
+ },
+ {
+  "id": "en-632",
+  "deck": "en-adj2",
+  "term": "favorite",
+  "uz": "sevimli",
+  "phon": "feyvrit",
+  "example": "Blue is my favorite color.",
+  "exampleUz": "Ko'k — sevimli rangim."
+ },
+ {
+  "id": "en-633",
+  "deck": "en-adj2",
+  "term": "special",
+  "uz": "maxsus",
+  "phon": "speshl",
+  "example": "Today is a special day.",
+  "exampleUz": "Bugun alohida kun."
+ },
+ {
+  "id": "en-634",
+  "deck": "en-adj2",
+  "term": "famous",
+  "uz": "mashhur",
+  "phon": "feymes",
+  "example": "Samarkand is famous.",
+  "exampleUz": "Samarqand mashhur."
+ },
+ {
+  "id": "en-635",
+  "deck": "en-adj2",
+  "term": "red",
+  "uz": "qizil",
+  "phon": "red",
+  "example": "The apple is red.",
+  "exampleUz": "Olma qizil."
+ },
+ {
+  "id": "en-636",
+  "deck": "en-adj2",
+  "term": "blue",
+  "uz": "ko'k",
+  "phon": "blu",
+  "example": "The sky is blue.",
+  "exampleUz": "Osmon ko'k."
+ },
+ {
+  "id": "en-637",
+  "deck": "en-adj2",
+  "term": "green",
+  "uz": "yashil",
+  "phon": "grin",
+  "example": "The grass is green.",
+  "exampleUz": "O't yashil."
+ },
+ {
+  "id": "en-638",
+  "deck": "en-adj2",
+  "term": "yellow",
+  "uz": "sariq",
+  "phon": "yelou",
+  "example": "The sun is yellow.",
+  "exampleUz": "Quyosh sariq."
+ },
+ {
+  "id": "en-639",
+  "deck": "en-adj2",
+  "term": "white",
+  "uz": "oq",
+  "phon": "vayt",
+  "example": "The snow is white.",
+  "exampleUz": "Qor oq."
+ },
+ {
+  "id": "en-640",
+  "deck": "en-adj2",
+  "term": "black",
+  "uz": "qora",
+  "phon": "blek",
+  "example": "My coat is black.",
+  "exampleUz": "Paltom qora."
+ },
+ {
+  "id": "en-641",
+  "deck": "en-adj2",
+  "term": "brown",
+  "uz": "jigarrang",
+  "phon": "braun",
+  "example": "The bear is brown.",
+  "exampleUz": "Ayiq jigarrang."
+ },
+ {
+  "id": "en-642",
+  "deck": "en-adj2",
+  "term": "pink",
+  "uz": "pushti",
+  "phon": "pink",
+  "example": "She has a pink dress.",
+  "exampleUz": "Uning pushti ko'ylagi bor."
+ },
+ {
+  "id": "en-643",
+  "deck": "en-adj2",
+  "term": "gray",
+  "uz": "kulrang",
+  "phon": "grey",
+  "example": "The sky is gray today.",
+  "exampleUz": "Bugun osmon kulrang."
+ },
+ {
+  "id": "en-644",
+  "deck": "en-guests",
+  "term": "welcome guests",
+  "uz": "kutib olmoq",
+  "phon": "velkam gests",
+  "example": "We always welcome guests with tea.",
+  "exampleUz": "Biz mehmonlarni doim choy bilan kutib olamiz."
+ },
+ {
+  "id": "en-645",
+  "deck": "en-guests",
+  "term": "people next door",
+  "uz": "qo'shni",
+  "phon": "pipl nekst dor",
+  "example": "The people next door are kind.",
+  "exampleUz": "Qo'shnilarimiz mehribon."
+ },
+ {
+  "id": "en-646",
+  "deck": "en-guests",
+  "term": "holiday",
+  "uz": "bayram",
+  "phon": "holidey",
+  "example": "Navruz is a spring holiday.",
+  "exampleUz": "Navro'z — bahor bayrami."
+ },
+ {
+  "id": "en-647",
+  "deck": "en-guests",
+  "term": "wedding",
+  "uz": "to'y",
+  "phon": "vedin",
+  "example": "My sister's wedding is in May.",
+  "exampleUz": "Opamning to'yi may oyida."
+ },
+ {
+  "id": "en-648",
+  "deck": "en-guests",
+  "term": "bride",
+  "uz": "kelin",
+  "phon": "brayd",
+  "example": "The bride is very beautiful.",
+  "exampleUz": "Kelin juda chiroyli."
+ },
+ {
+  "id": "en-649",
+  "deck": "en-guests",
+  "term": "groom",
+  "uz": "kuyov",
+  "phon": "grum",
+  "example": "The groom is a doctor.",
+  "exampleUz": "Kuyov — shifokor."
+ },
+ {
+  "id": "en-650",
+  "deck": "en-guests",
+  "term": "relative",
+  "uz": "qarindosh",
+  "phon": "reletiv",
+  "example": "All our relatives are coming.",
+  "exampleUz": "Hamma qarindoshlarimiz keladi."
+ },
+ {
+  "id": "en-651",
+  "deck": "en-guests",
+  "term": "grandchild",
+  "uz": "nabira",
+  "phon": "grenchayld",
+  "example": "She has five grandchildren.",
+  "exampleUz": "Uning beshta nabirasi bor."
+ },
+ {
+  "id": "en-652",
+  "deck": "en-guests",
+  "term": "nephew",
+  "uz": "jiyan",
+  "phon": "nefyu",
+  "example": "My nephew is three years old.",
+  "exampleUz": "Jiyanim uch yoshda."
+ },
+ {
+  "id": "en-653",
+  "deck": "en-guests",
+  "term": "niece",
+  "uz": "jiyan (qiz)",
+  "phon": "nis",
+  "example": "My niece sings well.",
+  "exampleUz": "Jiyanim yaxshi kuylaydi."
+ },
+ {
+  "id": "en-654",
+  "deck": "en-guests",
+  "term": "mother-in-law",
+  "uz": "qaynona",
+  "phon": "mader in lo",
+  "example": "My mother-in-law lives with us.",
+  "exampleUz": "Qaynonam biz bilan yashaydi."
+ },
+ {
+  "id": "en-655",
+  "deck": "en-guests",
+  "term": "father-in-law",
+  "uz": "qaynota",
+  "phon": "fader in lo",
+  "example": "My father-in-law is a teacher.",
+  "exampleUz": "Qaynotam o'qituvchi."
+ },
+ {
+  "id": "en-656",
+  "deck": "en-guests",
+  "term": "respect",
+  "uz": "hurmat",
+  "phon": "rispekt",
+  "example": "We respect our parents.",
+  "exampleUz": "Biz ota-onamizni hurmat qilamiz."
+ },
+ {
+  "id": "en-657",
+  "deck": "en-guests",
+  "term": "tradition",
+  "uz": "an'ana",
+  "phon": "tredishn",
+  "example": "It is a family tradition.",
+  "exampleUz": "Bu oilaviy an'ana."
+ },
+ {
+  "id": "en-658",
+  "deck": "en-guests",
+  "term": "prayer",
+  "uz": "duo",
+  "phon": "preyer",
+  "example": "We say a prayer before we eat.",
+  "exampleUz": "Biz ovqatdan oldin duo qilamiz."
+ },
+ {
+  "id": "en-659",
+  "deck": "en-guests",
+  "term": "fasting",
+  "uz": "ro'za",
+  "phon": "fasting",
+  "example": "Fasting teaches patience.",
+  "exampleUz": "Ro'za sabrga o'rgatadi."
+ },
+ {
+  "id": "en-660",
+  "deck": "en-guests",
+  "term": "be upset",
+  "uz": "xafa bo'lmoq",
+  "phon": "bi apset",
+  "example": "Please don't be upset.",
+  "exampleUz": "Iltimos, xafa bo'lmang."
+ },
+ {
+  "id": "en-661",
+  "deck": "en-guests",
+  "term": "forgive",
+  "uz": "kechirmoq",
+  "phon": "forgiv",
+  "example": "Please forgive me.",
+  "exampleUz": "Iltimos, meni kechiring."
+ },
+ {
+  "id": "en-662",
+  "deck": "en-guests",
+  "term": "advice",
+  "uz": "maslahat",
+  "phon": "edvays",
+  "example": "Thank you for your advice.",
+  "exampleUz": "Maslahatingiz uchun rahmat."
+ },
+ {
+  "id": "en-663",
+  "deck": "en-guests",
+  "term": "news",
+  "uz": "yangilik",
+  "phon": "nyuz",
+  "example": "I have good news.",
+  "exampleUz": "Yaxshi yangiligim bor."
+ },
+ {
+  "id": "en-664",
+  "deck": "en-guests",
+  "term": "story",
+  "uz": "hikoya",
+  "phon": "stori",
+  "example": "Tell us a story.",
+  "exampleUz": "Bizga hikoya aytib bering."
+ },
+ {
+  "id": "en-665",
+  "deck": "en-guests",
+  "term": "joke",
+  "uz": "hazil",
+  "phon": "jouk",
+  "example": "It was only a joke.",
+  "exampleUz": "Bu faqat hazil edi."
+ },
+ {
+  "id": "en-666",
+  "deck": "en-guests",
+  "term": "conversation",
+  "uz": "suhbat",
+  "phon": "konverseyshn",
+  "example": "We had a long conversation.",
+  "exampleUz": "Uzoq suhbatlashdik."
+ },
+ {
+  "id": "en-667",
+  "deck": "en-school2",
+  "term": "class",
+  "uz": "sinf",
+  "phon": "klas",
+  "example": "There are thirty children in the class.",
+  "exampleUz": "Sinfda o'ttizta bola bor."
+ },
+ {
+  "id": "en-668",
+  "deck": "en-school2",
+  "term": "kindergarten teacher",
+  "uz": "bog'cha tarbiyachisi",
+  "phon": "kindergarten ticher",
+  "example": "The kindergarten teacher loves children.",
+  "exampleUz": "Tarbiyachi bolalarni yaxshi ko'radi."
+ },
+ {
+  "id": "en-669",
+  "deck": "en-school2",
+  "term": "nursery",
+  "uz": "bolalar bog'chasi",
+  "phon": "nerseri",
+  "example": "My son goes to nursery.",
+  "exampleUz": "O'g'lim bog'chaga boradi."
+ },
+ {
+  "id": "en-670",
+  "deck": "en-school2",
+  "term": "parents' meeting",
+  "uz": "ota-onalar majlisi",
+  "phon": "perents miting",
+  "example": "The parents' meeting is on Friday.",
+  "exampleUz": "Ota-onalar majlisi juma kuni."
+ },
+ {
+  "id": "en-671",
+  "deck": "en-school2",
+  "term": "mark",
+  "uz": "baho",
+  "phon": "mark",
+  "example": "He got a good mark.",
+  "exampleUz": "U yaxshi baho oldi."
+ },
+ {
+  "id": "en-672",
+  "deck": "en-school2",
+  "term": "rule",
+  "uz": "qoida",
+  "phon": "rul",
+  "example": "Learn this rule.",
+  "exampleUz": "Bu qoidani yodlang."
+ },
+ {
+  "id": "en-673",
+  "deck": "en-school2",
+  "term": "example",
+  "uz": "misol",
+  "phon": "igzampl",
+  "example": "Give me an example.",
+  "exampleUz": "Menga misol keltiring."
+ },
+ {
+  "id": "en-674",
+  "deck": "en-school2",
+  "term": "page",
+  "uz": "sahifa",
+  "phon": "peyj",
+  "example": "Open page ten.",
+  "exampleUz": "O'ninchi sahifani oching."
+ },
+ {
+  "id": "en-675",
+  "deck": "en-school2",
+  "term": "dictionary",
+  "uz": "lug'at",
+  "phon": "dikshneri",
+  "example": "I need a dictionary.",
+  "exampleUz": "Menga lug'at kerak."
+ },
+ {
+  "id": "en-676",
+  "deck": "en-school2",
+  "term": "translation",
+  "uz": "tarjima",
+  "phon": "trensleyshn",
+  "example": "The translation is correct.",
+  "exampleUz": "Tarjima to'g'ri."
+ },
+ {
+  "id": "en-677",
+  "deck": "en-school2",
+  "term": "pronunciation",
+  "uz": "talaffuz",
+  "phon": "prenansieyshn",
+  "example": "Your pronunciation is good.",
+  "exampleUz": "Talaffuzingiz yaxshi."
+ },
+ {
+  "id": "en-678",
+  "deck": "en-school2",
+  "term": "topic",
+  "uz": "mavzu",
+  "phon": "topik",
+  "example": "The topic of the lesson is food.",
+  "exampleUz": "Dars mavzusi — ovqat."
+ },
+ {
+  "id": "en-679",
+  "deck": "en-school2",
+  "term": "knowledge",
+  "uz": "bilim",
+  "phon": "nolij",
+  "example": "Knowledge is light.",
+  "exampleUz": "Bilim — nur."
+ },
+ {
+  "id": "en-680",
+  "deck": "en-school2",
+  "term": "maths",
+  "uz": "matematika",
+  "phon": "mats",
+  "example": "He likes maths.",
+  "exampleUz": "U matematikani yaxshi ko'radi."
+ },
+ {
+  "id": "en-681",
+  "deck": "en-school2",
+  "term": "history",
+  "uz": "tarix",
+  "phon": "histeri",
+  "example": "She reads books about history.",
+  "exampleUz": "U tarix haqida kitob o'qiydi."
+ },
+ {
+  "id": "en-682",
+  "deck": "en-school2",
+  "term": "university",
+  "uz": "universitet",
+  "phon": "yuniversiti",
+  "example": "My brother studies at the university.",
+  "exampleUz": "Akam universitetda o'qiydi."
+ },
+ {
+  "id": "en-683",
+  "deck": "en-school2",
+  "term": "mistake",
+  "uz": "xato",
+  "phon": "misteyk",
+  "example": "It is not a big mistake.",
+  "exampleUz": "Bu katta xato emas."
+ },
+ {
+  "id": "en-684",
+  "deck": "en-school2",
+  "term": "check",
+  "uz": "tekshirmoq",
+  "phon": "chek",
+  "example": "Check your answers.",
+  "exampleUz": "Javoblaringizni tekshiring."
+ },
+ {
+  "id": "en-685",
+  "deck": "en-school2",
+  "term": "repeat",
+  "uz": "takrorlamoq",
+  "phon": "ripit",
+  "example": "Repeat after me.",
+  "exampleUz": "Ortimdan takrorlang."
+ },
+ {
+  "id": "en-686",
+  "deck": "en-school2",
+  "term": "learn by heart",
+  "uz": "yodlamoq",
+  "phon": "lern bay hart",
+  "example": "I learn this surah by heart.",
+  "exampleUz": "Men bu surani yod olyapman."
+ },
+ {
+  "id": "en-687",
+  "deck": "en-school2",
+  "term": "explain",
+  "uz": "tushuntirmoq",
+  "phon": "ikspleyn",
+  "example": "Can you explain this word?",
+  "exampleUz": "Bu so'zni tushuntira olasizmi?"
+ },
+ {
+  "id": "en-688",
+  "deck": "en-school2",
+  "term": "chance",
+  "uz": "imkoniyat",
+  "phon": "chans",
+  "example": "It is a good chance to learn.",
+  "exampleUz": "Bu o'rganish uchun yaxshi imkoniyat."
+ },
+ {
+  "id": "en-689",
+  "deck": "en-school2",
+  "term": "goal",
+  "uz": "maqsad",
+  "phon": "goul",
+  "example": "My goal is to speak well.",
+  "exampleUz": "Maqsadim — yaxshi gapirish."
+ },
+ {
+  "id": "en-690",
+  "deck": "en-school2",
+  "term": "plan",
+  "uz": "reja",
+  "phon": "plen",
+  "example": "We have a new plan.",
+  "exampleUz": "Bizda yangi reja bor."
+ },
+ {
+  "id": "en-691",
+  "deck": "en-tech",
+  "term": "phone",
+  "uz": "telefon",
+  "phon": "foun",
+  "example": "My phone is new.",
+  "exampleUz": "Telefonim yangi."
+ },
+ {
+  "id": "en-692",
+  "deck": "en-tech",
+  "term": "message",
+  "uz": "xabar",
+  "phon": "mesij",
+  "example": "I got your message.",
+  "exampleUz": "Xabaringizni oldim."
+ },
+ {
+  "id": "en-693",
+  "deck": "en-tech",
+  "term": "call",
+  "uz": "qo'ng'iroq",
+  "phon": "kol",
+  "example": "I have a call from the school.",
+  "exampleUz": "Maktabdan qo'ng'iroq bo'lyapti."
+ },
+ {
+  "id": "en-694",
+  "deck": "en-tech",
+  "term": "password",
+  "uz": "parol",
+  "phon": "pasvord",
+  "example": "I forgot my password.",
+  "exampleUz": "Parolimni unutib qo'ydim."
+ },
+ {
+  "id": "en-695",
+  "deck": "en-tech",
+  "term": "screen",
+  "uz": "ekran",
+  "phon": "skrin",
+  "example": "Too much screen time is bad for children.",
+  "exampleUz": "Ekran oldida ko'p o'tirish bolalarga zarar."
+ },
+ {
+  "id": "en-696",
+  "deck": "en-tech",
+  "term": "computer",
+  "uz": "kompyuter",
+  "phon": "kompyuter",
+  "example": "The computer is slow today.",
+  "exampleUz": "Bugun kompyuter sekin."
+ },
+ {
+  "id": "en-697",
+  "deck": "en-tech",
+  "term": "email",
+  "uz": "elektron pochta",
+  "phon": "imeyl",
+  "example": "Write me an email.",
+  "exampleUz": "Menga elektron xat yozing."
+ },
+ {
+  "id": "en-698",
+  "deck": "en-tech",
+  "term": "link",
+  "uz": "havola",
+  "phon": "link",
+  "example": "Open this link.",
+  "exampleUz": "Bu havolani oching."
+ },
+ {
+  "id": "en-699",
+  "deck": "en-tech",
+  "term": "photo",
+  "uz": "rasm, foto",
+  "phon": "foutou",
+  "example": "Take a photo of us, please.",
+  "exampleUz": "Bizni suratga oling, iltimos."
+ },
+ {
+  "id": "en-700",
+  "deck": "en-tech",
+  "term": "charge",
+  "uz": "zaryadlamoq",
+  "phon": "charj",
+  "example": "I need to charge my phone.",
+  "exampleUz": "Telefonimni zaryadlashim kerak."
+ },
+ {
+  "id": "en-701",
+  "deck": "en-tech",
+  "term": "the internet",
+  "uz": "tarmoq, internet",
+  "phon": "ze internet",
+  "example": "The internet is not working.",
+  "exampleUz": "Internet ishlamayapti."
+ },
+ {
+  "id": "en-702",
+  "deck": "en-tech",
+  "term": "download",
+  "uz": "yuklab olmoq",
+  "phon": "daunloud",
+  "example": "Download this app.",
+  "exampleUz": "Bu ilovani yuklab oling."
+ },
+ {
+  "id": "en-703",
+  "deck": "en-tech",
+  "term": "app",
+  "uz": "ilova",
+  "phon": "ep",
+  "example": "This app is for children.",
+  "exampleUz": "Bu ilova bolalar uchun."
+ },
+ {
+  "id": "en-704",
+  "deck": "en-tech",
+  "term": "print",
+  "uz": "chop etmoq",
+  "phon": "print",
+  "example": "Can you print this page?",
+  "exampleUz": "Bu sahifani chop eta olasizmi?"
+ },
+ {
+  "id": "en-705",
+  "deck": "en-nature2",
+  "term": "forest",
+  "uz": "o'rmon",
+  "phon": "forist",
+  "example": "There are bears in the forest.",
+  "exampleUz": "O'rmonda ayiqlar bor."
+ },
+ {
+  "id": "en-706",
+  "deck": "en-nature2",
+  "term": "lake",
+  "uz": "ko'l",
+  "phon": "leyk",
+  "example": "The lake is deep.",
+  "exampleUz": "Ko'l chuqur."
+ },
+ {
+  "id": "en-707",
+  "deck": "en-nature2",
+  "term": "desert",
+  "uz": "cho'l",
+  "phon": "dezert",
+  "example": "It is very hot in the desert.",
+  "exampleUz": "Cho'l juda issiq."
+ },
+ {
+  "id": "en-708",
+  "deck": "en-nature2",
+  "term": "island",
+  "uz": "orol",
+  "phon": "aylend",
+  "example": "It is a small island.",
+  "exampleUz": "Bu kichkina orol."
+ },
+ {
+  "id": "en-709",
+  "deck": "en-nature2",
+  "term": "sand",
+  "uz": "qum",
+  "phon": "send",
+  "example": "The children play in the sand.",
+  "exampleUz": "Bolalar qumda o'ynayapti."
+ },
+ {
+  "id": "en-710",
+  "deck": "en-nature2",
+  "term": "stone",
+  "uz": "tosh",
+  "phon": "stoun",
+  "example": "This stone is heavy.",
+  "exampleUz": "Bu tosh og'ir."
+ },
+ {
+  "id": "en-711",
+  "deck": "en-nature2",
+  "term": "leaf",
+  "uz": "barg",
+  "phon": "lif",
+  "example": "A yellow leaf fell.",
+  "exampleUz": "Sariq barg tushdi."
+ },
+ {
+  "id": "en-712",
+  "deck": "en-nature2",
+  "term": "air",
+  "uz": "havo",
+  "phon": "er",
+  "example": "The air is clean here.",
+  "exampleUz": "Bu yerda havo toza."
+ },
+ {
+  "id": "en-713",
+  "deck": "en-nature2",
+  "term": "storm",
+  "uz": "bo'ron",
+  "phon": "storm",
+  "example": "There was a storm at night.",
+  "exampleUz": "Kechasi bo'ron bo'ldi."
+ },
+ {
+  "id": "en-714",
+  "deck": "en-nature2",
+  "term": "fog",
+  "uz": "tuman",
+  "phon": "fog",
+  "example": "I can't drive in the fog.",
+  "exampleUz": "Tumanda mashina hayday olmayman."
+ },
+ {
+  "id": "en-715",
+  "deck": "en-nature2",
+  "term": "ice",
+  "uz": "muz",
+  "phon": "ays",
+  "example": "There is ice on the road.",
+  "exampleUz": "Yo'lda muz bor."
+ },
+ {
+  "id": "en-716",
+  "deck": "en-nature2",
+  "term": "fire",
+  "uz": "olov",
+  "phon": "fayr",
+  "example": "Don't play with fire.",
+  "exampleUz": "Olov bilan o'ynama."
+ },
+ {
+  "id": "en-717",
+  "deck": "en-nature2",
+  "term": "earth",
+  "uz": "yer kurrasi",
+  "phon": "ers",
+  "example": "The earth is round.",
+  "exampleUz": "Yer dumaloq."
+ },
+ {
+  "id": "en-718",
+  "deck": "en-nature2",
+  "term": "lion",
+  "uz": "sher",
+  "phon": "layn",
+  "example": "The lion is strong.",
+  "exampleUz": "Sher kuchli."
+ },
+ {
+  "id": "en-719",
+  "deck": "en-nature2",
+  "term": "elephant",
+  "uz": "fil",
+  "phon": "elefant",
+  "example": "The elephant is the biggest animal here.",
+  "exampleUz": "Fil bu yerdagi eng katta hayvon."
+ },
+ {
+  "id": "en-720",
+  "deck": "en-nature2",
+  "term": "rabbit",
+  "uz": "quyon",
+  "phon": "rebit",
+  "example": "The rabbit eats carrots.",
+  "exampleUz": "Quyon sabzi yeydi."
+ },
+ {
+  "id": "en-721",
+  "deck": "en-nature2",
+  "term": "mouse",
+  "uz": "sichqon",
+  "phon": "maus",
+  "example": "A mouse is under the table.",
+  "exampleUz": "Stol tagida sichqon bor."
+ },
+ {
+  "id": "en-722",
+  "deck": "en-nature2",
+  "term": "bear",
+  "uz": "ayiq",
+  "phon": "ber",
+  "example": "The bear sleeps in winter.",
+  "exampleUz": "Ayiq qishda uxlaydi."
+ },
+ {
+  "id": "en-723",
+  "deck": "en-nature2",
+  "term": "wolf",
+  "uz": "bo'ri",
+  "phon": "vulf",
+  "example": "The wolf lives in the forest.",
+  "exampleUz": "Bo'ri o'rmonda yashaydi."
+ },
+ {
+  "id": "en-724",
+  "deck": "en-nature2",
+  "term": "fox",
+  "uz": "tulki",
+  "phon": "foks",
+  "example": "The fox is red.",
+  "exampleUz": "Tulki malla."
+ },
+ {
+  "id": "en-725",
+  "deck": "en-nature2",
+  "term": "bee",
+  "uz": "asalari",
+  "phon": "bi",
+  "example": "The bee makes honey.",
+  "exampleUz": "Asalari asal yig'adi."
+ },
+ {
+  "id": "en-726",
+  "deck": "en-nature2",
+  "term": "butterfly",
+  "uz": "kapalak",
+  "phon": "baterflay",
+  "example": "Look, a butterfly!",
+  "exampleUz": "Qara, kapalak!"
+ },
+ {
+  "id": "en-727",
+  "deck": "en-nature2",
+  "term": "fly",
+  "uz": "pashsha",
+  "phon": "flay",
+  "example": "There is a fly in the kitchen.",
+  "exampleUz": "Oshxonada pashsha bor."
+ },
+ {
+  "id": "en-728",
+  "deck": "en-nature2",
+  "term": "chick",
+  "uz": "jo'ja",
+  "phon": "chik",
+  "example": "The chick is yellow.",
+  "exampleUz": "Jo'ja sariq."
+ },
+ {
+  "id": "en-729",
+  "deck": "en-nature2",
+  "term": "plant",
+  "uz": "ekin ekmoq",
+  "phon": "plant",
+  "example": "We plant tomatoes in April.",
+  "exampleUz": "Aprelda pomidor ekamiz."
+ },
+ {
+  "id": "en-730",
+  "deck": "en-nature2",
+  "term": "water the flowers",
+  "uz": "sug'ormoq",
+  "phon": "voter ze flauerz",
+  "example": "Water the flowers every day.",
+  "exampleUz": "Gullarni har kuni sug'oring."
+ },
+ {
+  "id": "en-731",
+  "deck": "en-time2",
+  "term": "tonight",
+  "uz": "bugun kechqurun",
+  "phon": "tunayt",
+  "example": "We have guests tonight.",
+  "exampleUz": "Bugun kechqurun mehmonlarimiz bor."
+ },
+ {
+  "id": "en-732",
+  "deck": "en-time2",
+  "term": "tomorrow morning",
+  "uz": "ertaga ertalab",
+  "phon": "tumorou morning",
+  "example": "Call me tomorrow morning.",
+  "exampleUz": "Ertaga ertalab menga qo'ng'iroq qiling."
+ },
+ {
+  "id": "en-733",
+  "deck": "en-time2",
+  "term": "every day",
+  "uz": "har kuni",
+  "phon": "evri dey",
+  "example": "I read every day.",
+  "exampleUz": "Men har kuni o'qiyman."
+ },
+ {
+  "id": "en-734",
+  "deck": "en-time2",
+  "term": "usually",
+  "uz": "odatda",
+  "phon": "yujueli",
+  "example": "I usually get up at six.",
+  "exampleUz": "Men odatda oltida turaman."
+ },
+ {
+  "id": "en-735",
+  "deck": "en-time2",
+  "term": "often",
+  "uz": "tez-tez",
+  "phon": "ofen",
+  "example": "We often visit my parents.",
+  "exampleUz": "Ota-onamnikiga tez-tez boramiz."
+ },
+ {
+  "id": "en-736",
+  "deck": "en-time2",
+  "term": "from time to time",
+  "uz": "ba'zan",
+  "phon": "from taym tu taym",
+  "example": "I bake cakes from time to time.",
+  "exampleUz": "Ba'zan tort pishiraman."
+ },
+ {
+  "id": "en-737",
+  "deck": "en-time2",
+  "term": "already",
+  "uz": "allaqachon",
+  "phon": "olredi",
+  "example": "I have already eaten.",
+  "exampleUz": "Men allaqachon ovqatlandim."
+ },
+ {
+  "id": "en-738",
+  "deck": "en-time2",
+  "term": "still",
+  "uz": "hali",
+  "phon": "stil",
+  "example": "He is still asleep.",
+  "exampleUz": "U hali uxlayapti."
+ },
+ {
+  "id": "en-739",
+  "deck": "en-time2",
+  "term": "just",
+  "uz": "hozirgina",
+  "phon": "jast",
+  "example": "I have just come home.",
+  "exampleUz": "Men hozirgina uyga keldim."
+ },
+ {
+  "id": "en-740",
+  "deck": "en-time2",
+  "term": "after",
+  "uz": "keyin",
+  "phon": "after",
+  "example": "After lunch we go home.",
+  "exampleUz": "Tushlikdan keyin uyga ketamiz."
+ },
+ {
+  "id": "en-741",
+  "deck": "en-time2",
+  "term": "before",
+  "uz": "oldin",
+  "phon": "bifor",
+  "example": "Wash your hands before you eat.",
+  "exampleUz": "Ovqatdan oldin qo'lingizni yuving."
+ },
+ {
+  "id": "en-742",
+  "deck": "en-time2",
+  "term": "during",
+  "uz": "davomida",
+  "phon": "dyuring",
+  "example": "Don't talk during the lesson.",
+  "exampleUz": "Dars vaqtida gaplashmang."
+ },
+ {
+  "id": "en-743",
+  "deck": "en-time2",
+  "term": "ago",
+  "uz": "oldin, avval (vaqt)",
+  "phon": "egou",
+  "example": "I came two years ago.",
+  "exampleUz": "Men ikki yil oldin keldim."
+ },
+ {
+  "id": "en-744",
+  "deck": "en-time2",
+  "term": "century",
+  "uz": "asr",
+  "phon": "senchuri",
+  "example": "It was built in the last century.",
+  "exampleUz": "U o'tgan asrda qurilgan."
+ },
+ {
+  "id": "en-745",
+  "deck": "en-time2",
+  "term": "future",
+  "uz": "kelajak",
+  "phon": "fyucher",
+  "example": "Children are our future.",
+  "exampleUz": "Bolalar — kelajagimiz."
+ },
+ {
+  "id": "en-746",
+  "deck": "en-time2",
+  "term": "past",
+  "uz": "o'tmish",
+  "phon": "past",
+  "example": "We learn from the past.",
+  "exampleUz": "Biz o'tmishdan o'rganamiz."
+ },
+ {
+  "id": "en-747",
+  "deck": "en-time2",
+  "term": "suddenly",
+  "uz": "birdaniga",
+  "phon": "sadenli",
+  "example": "Suddenly it started to rain.",
+  "exampleUz": "Birdan yomg'ir yog'a boshladi."
+ },
+ {
+  "id": "en-748",
+  "deck": "en-time2",
+  "term": "finally",
+  "uz": "nihoyat",
+  "phon": "fayneli",
+  "example": "Finally, we are home!",
+  "exampleUz": "Nihoyat uydamiz!"
+ },
+ {
+  "id": "en-749",
+  "deck": "en-time2",
+  "term": "weekend plans",
+  "uz": "dam olish kunlari",
+  "phon": "vikend plenz",
+  "example": "What are your weekend plans?",
+  "exampleUz": "Dam olish kunlariga rejangiz qanday?"
+ },
+ {
+  "id": "en-750",
+  "deck": "en-work2",
+  "term": "task",
+  "uz": "vazifa, topshiriq",
+  "phon": "task",
+  "example": "This task is not easy.",
+  "exampleUz": "Bu topshiriq oson emas."
+ },
+ {
+  "id": "en-751",
+  "deck": "en-work2",
+  "term": "problem",
+  "uz": "muammo",
+  "phon": "problem",
+  "example": "There is a problem with the car.",
+  "exampleUz": "Mashinada muammo bor."
+ },
+ {
+  "id": "en-752",
+  "deck": "en-work2",
+  "term": "solution",
+  "uz": "yechim",
+  "phon": "selushn",
+  "example": "We found a good solution.",
+  "exampleUz": "Biz yaxshi yechim topdik."
+ },
+ {
+  "id": "en-753",
+  "deck": "en-work2",
+  "term": "decision",
+  "uz": "qaror",
+  "phon": "disijn",
+  "example": "It was a difficult decision.",
+  "exampleUz": "Bu qiyin qaror edi."
+ },
+ {
+  "id": "en-754",
+  "deck": "en-work2",
+  "term": "opinion",
+  "uz": "fikr",
+  "phon": "epinyen",
+  "example": "What is your opinion?",
+  "exampleUz": "Sizning fikringiz qanday?"
+ },
+ {
+  "id": "en-755",
+  "deck": "en-work2",
+  "term": "experience",
+  "uz": "tajriba",
+  "phon": "ikspiriens",
+  "example": "She has a lot of experience.",
+  "exampleUz": "Uning tajribasi katta."
+ },
+ {
+  "id": "en-756",
+  "deck": "en-work2",
+  "term": "meeting",
+  "uz": "yig'ilish",
+  "phon": "miting",
+  "example": "The meeting is at ten.",
+  "exampleUz": "Yig'ilish soat o'nda."
+ },
+ {
+  "id": "en-757",
+  "deck": "en-work2",
+  "term": "report",
+  "uz": "hisobot",
+  "phon": "riport",
+  "example": "The report is ready.",
+  "exampleUz": "Hisobot tayyor."
+ },
+ {
+  "id": "en-758",
+  "deck": "en-work2",
+  "term": "contract",
+  "uz": "shartnoma",
+  "phon": "kontrakt",
+  "example": "Sign the contract, please.",
+  "exampleUz": "Shartnomani imzolang, iltimos."
+ },
+ {
+  "id": "en-759",
+  "deck": "en-work2",
+  "term": "signature",
+  "uz": "imzo",
+  "phon": "signicher",
+  "example": "Your signature is here.",
+  "exampleUz": "Imzoyingiz shu yerda."
+ },
+ {
+  "id": "en-760",
+  "deck": "en-work2",
+  "term": "application",
+  "uz": "ariza",
+  "phon": "eplikeyshn",
+  "example": "I wrote an application.",
+  "exampleUz": "Men ariza yozdim."
+ },
+ {
+  "id": "en-761",
+  "deck": "en-work2",
+  "term": "information",
+  "uz": "ma'lumot",
+  "phon": "informeyshn",
+  "example": "I need more information.",
+  "exampleUz": "Menga ko'proq ma'lumot kerak."
+ },
+ {
+  "id": "en-762",
+  "deck": "en-work2",
+  "term": "support",
+  "uz": "yordam",
+  "phon": "seport",
+  "example": "Thank you for your support.",
+  "exampleUz": "Qo'llab-quvvatlaganingiz uchun rahmat."
+ },
+ {
+  "id": "en-763",
+  "deck": "en-work2",
+  "term": "responsibility",
+  "uz": "mas'uliyat",
+  "phon": "risponsebiliti",
+  "example": "Children are a big responsibility.",
+  "exampleUz": "Bolalar — katta mas'uliyat."
+ },
+ {
+  "id": "en-764",
+  "deck": "en-work2",
+  "term": "success",
+  "uz": "muvaffaqiyat",
+  "phon": "sekses",
+  "example": "I wish you success.",
+  "exampleUz": "Sizga muvaffaqiyat tilayman."
+ },
+ {
+  "id": "en-765",
+  "deck": "en-work2",
+  "term": "effort",
+  "uz": "harakat, intilish",
+  "phon": "efort",
+  "example": "Every effort is important.",
+  "exampleUz": "Har bir harakat muhim."
+ },
+ {
+  "id": "en-766",
+  "deck": "en-work2",
+  "term": "reason",
+  "uz": "sabab",
+  "phon": "rizn",
+  "example": "What is the reason?",
+  "exampleUz": "Sababi nima?"
+ },
+ {
+  "id": "en-767",
+  "deck": "en-work2",
+  "term": "result",
+  "uz": "natija",
+  "phon": "rizalt",
+  "example": "The result is very good.",
+  "exampleUz": "Natija juda yaxshi."
+ },
+ {
+  "id": "en-768",
+  "deck": "en-work2",
+  "term": "quality",
+  "uz": "sifat",
+  "phon": "kvoliti",
+  "example": "The quality is high.",
+  "exampleUz": "Sifati yuqori."
+ },
+ {
+  "id": "en-769",
+  "deck": "en-work2",
+  "term": "difference",
+  "uz": "farq",
+  "phon": "difrens",
+  "example": "What is the difference?",
+  "exampleUz": "Farqi nimada?"
+ },
+ {
+  "id": "en-770",
+  "deck": "en-work2",
+  "term": "offer",
+  "uz": "taklif",
+  "phon": "ofer",
+  "example": "It is a good offer.",
+  "exampleUz": "Bu yaxshi taklif."
+ },
+ {
+  "id": "en-771",
+  "deck": "en-mind",
+  "term": "patience",
+  "uz": "sabr",
+  "phon": "peyshns",
+  "example": "A mother needs patience.",
+  "exampleUz": "Onaga sabr kerak."
+ },
+ {
+  "id": "en-772",
+  "deck": "en-mind",
+  "term": "trust",
+  "uz": "ishonch",
+  "phon": "trast",
+  "example": "Trust is important in a family.",
+  "exampleUz": "Oilada ishonch muhim."
+ },
+ {
+  "id": "en-773",
+  "deck": "en-mind",
+  "term": "believe",
+  "uz": "ishonmoq",
+  "phon": "biliv",
+  "example": "I believe you.",
+  "exampleUz": "Men senga ishonaman."
+ },
+ {
+  "id": "en-774",
+  "deck": "en-mind",
+  "term": "truth",
+  "uz": "haqiqat",
+  "phon": "trus",
+  "example": "Always tell the truth.",
+  "exampleUz": "Doim rost gapiring."
+ },
+ {
+  "id": "en-775",
+  "deck": "en-mind",
+  "term": "lie",
+  "uz": "yolg'on",
+  "phon": "lay",
+  "example": "It is not a lie.",
+  "exampleUz": "Bu yolg'on emas."
+ },
+ {
+  "id": "en-776",
+  "deck": "en-mind",
+  "term": "happiness",
+  "uz": "baxt",
+  "phon": "hepines",
+  "example": "Family is happiness.",
+  "exampleUz": "Oila — bu baxt."
+ },
+ {
+  "id": "en-777",
+  "deck": "en-mind",
+  "term": "fear",
+  "uz": "qo'rquv",
+  "phon": "fir",
+  "example": "She spoke without fear.",
+  "exampleUz": "U qo'rqmasdan gapirdi."
+ },
+ {
+  "id": "en-778",
+  "deck": "en-mind",
+  "term": "dream",
+  "uz": "orzu",
+  "phon": "drim",
+  "example": "My dream is to travel.",
+  "exampleUz": "Orzuim — sayohat qilish."
+ },
+ {
+  "id": "en-779",
+  "deck": "en-mind",
+  "term": "memory",
+  "uz": "xotira",
+  "phon": "memeri",
+  "example": "He has a good memory.",
+  "exampleUz": "Uning xotirasi yaxshi."
+ },
+ {
+  "id": "en-780",
+  "deck": "en-mind",
+  "term": "idea",
+  "uz": "fikr, g'oya",
+  "phon": "aydie",
+  "example": "What a good idea!",
+  "exampleUz": "Qanday yaxshi g'oya!"
+ },
+ {
+  "id": "en-781",
+  "deck": "en-mind",
+  "term": "habit",
+  "uz": "odat",
+  "phon": "hebit",
+  "example": "Reading is a good habit.",
+  "exampleUz": "Kitob o'qish — yaxshi odat."
+ },
+ {
+  "id": "en-782",
+  "deck": "en-mind",
+  "term": "life",
+  "uz": "hayot",
+  "phon": "layf",
+  "example": "Life is beautiful.",
+  "exampleUz": "Hayot go'zal."
+ },
+ {
+  "id": "en-783",
+  "deck": "en-mind",
+  "term": "peace",
+  "uz": "tinchlik",
+  "phon": "pis",
+  "example": "We want peace.",
+  "exampleUz": "Biz tinchlik istaymiz."
+ },
+ {
+  "id": "en-784",
+  "deck": "en-mind",
+  "term": "freedom",
+  "uz": "erkinlik",
+  "phon": "fridem",
+  "example": "Children need some freedom.",
+  "exampleUz": "Bolalarga ozgina erkinlik kerak."
+ },
+ {
+  "id": "en-785",
+  "deck": "en-mind",
+  "term": "agree",
+  "uz": "rozi bo'lmoq",
+  "phon": "egri",
+  "example": "I agree with you.",
+  "exampleUz": "Men sizga qo'shilaman."
+ },
+ {
+  "id": "en-786",
+  "deck": "en-mind",
+  "term": "argue",
+  "uz": "bahslashmoq",
+  "phon": "argyu",
+  "example": "Let's not argue.",
+  "exampleUz": "Keling, bahslashmaylik."
+ },
+ {
+  "id": "en-787",
+  "deck": "en-mind",
+  "term": "worry",
+  "uz": "xavotirlanmoq",
+  "phon": "vari",
+  "example": "Don't worry, everything is fine.",
+  "exampleUz": "Xavotir olmang, hammasi yaxshi."
+ },
+ {
+  "id": "en-788",
+  "deck": "en-mind",
+  "term": "calm down",
+  "uz": "tinchlanmoq",
+  "phon": "kam daun",
+  "example": "Calm down and tell me.",
+  "exampleUz": "Tinchlaning va menga ayting."
+ },
+ {
+  "id": "en-789",
+  "deck": "en-mind",
+  "term": "take care of",
+  "uz": "g'amxo'rlik qilmoq",
+  "phon": "teyk ker ov",
+  "example": "I take care of my children.",
+  "exampleUz": "Men bolalarimga g'amxo'rlik qilaman."
+ },
+ {
+  "id": "en-790",
+  "deck": "en-numbers2",
+  "term": "eleven",
+  "uz": "o'n bir",
+  "phon": "ileven",
+  "example": "The shop closes at eleven.",
+  "exampleUz": "Do'kon soat o'n birda yopiladi."
+ },
+ {
+  "id": "en-791",
+  "deck": "en-numbers2",
+  "term": "thirteen",
+  "uz": "o'n uch",
+  "phon": "sertin",
+  "example": "She is thirteen years old.",
+  "exampleUz": "U o'n uch yoshda."
+ },
+ {
+  "id": "en-792",
+  "deck": "en-numbers2",
+  "term": "fourteen",
+  "uz": "o'n to'rt",
+  "phon": "fortin",
+  "example": "Two weeks is fourteen days.",
+  "exampleUz": "Ikki hafta — o'n to'rt kun."
+ },
+ {
+  "id": "en-793",
+  "deck": "en-numbers2",
+  "term": "fifteen",
+  "uz": "o'n besh",
+  "phon": "fiftin",
+  "example": "Wait fifteen minutes.",
+  "exampleUz": "O'n besh daqiqa kuting."
+ },
+ {
+  "id": "en-794",
+  "deck": "en-numbers2",
+  "term": "sixteen",
+  "uz": "o'n olti",
+  "phon": "sikstin",
+  "example": "My brother is sixteen.",
+  "exampleUz": "Ukam o'n olti yoshda."
+ },
+ {
+  "id": "en-795",
+  "deck": "en-numbers2",
+  "term": "seventeen",
+  "uz": "o'n yetti",
+  "phon": "seventin",
+  "example": "There are seventeen people here.",
+  "exampleUz": "Bu yerda o'n yetti kishi bor."
+ },
+ {
+  "id": "en-796",
+  "deck": "en-numbers2",
+  "term": "eighteen",
+  "uz": "o'n sakkiz",
+  "phon": "eytin",
+  "example": "She is eighteen today.",
+  "exampleUz": "Bugun u o'n sakkizga to'ldi."
+ },
+ {
+  "id": "en-797",
+  "deck": "en-numbers2",
+  "term": "nineteen",
+  "uz": "o'n to'qqiz",
+  "phon": "nayntin",
+  "example": "Open page nineteen.",
+  "exampleUz": "O'n to'qqizinchi sahifani oching."
+ },
+ {
+  "id": "en-798",
+  "deck": "en-numbers2",
+  "term": "forty",
+  "uz": "qirq",
+  "phon": "forti",
+  "example": "My mother is forty.",
+  "exampleUz": "Onam qirq yoshda."
+ },
+ {
+  "id": "en-799",
+  "deck": "en-numbers2",
+  "term": "sixty",
+  "uz": "oltmish",
+  "phon": "siksti",
+  "example": "An hour has sixty minutes.",
+  "exampleUz": "Bir soatda oltmish daqiqa bor."
+ },
+ {
+  "id": "en-800",
+  "deck": "en-numbers2",
+  "term": "seventy",
+  "uz": "yetmish",
+  "phon": "seventi",
+  "example": "My grandfather is seventy.",
+  "exampleUz": "Bobom yetmish yoshda."
+ },
+ {
+  "id": "en-801",
+  "deck": "en-numbers2",
+  "term": "eighty",
+  "uz": "sakson",
+  "phon": "eyti",
+  "example": "The bus goes eighty kilometers.",
+  "exampleUz": "Avtobus sakson kilometr yuradi."
+ },
+ {
+  "id": "en-802",
+  "deck": "en-numbers2",
+  "term": "ninety",
+  "uz": "to'qson",
+  "phon": "naynti",
+  "example": "It costs ninety dollars.",
+  "exampleUz": "Bu to'qson dollar turadi."
+ },
+ {
+  "id": "en-803",
+  "deck": "en-numbers2",
+  "term": "million",
+  "uz": "million",
+  "phon": "milyen",
+  "example": "A million people live here.",
+  "exampleUz": "Bu yerda million odam yashaydi."
+ },
+ {
+  "id": "en-804",
+  "deck": "en-numbers2",
+  "term": "last",
+  "uz": "oxirgi",
+  "phon": "last",
+  "example": "This is the last lesson.",
+  "exampleUz": "Bu oxirgi dars."
+ },
+ {
+  "id": "en-805",
+  "deck": "en-numbers2",
+  "term": "next",
+  "uz": "keyingi",
+  "phon": "nekst",
+  "example": "The next lesson is on Monday.",
+  "exampleUz": "Keyingi dars dushanba kuni."
  }
 ];

@@ -11,7 +11,7 @@ export default function QuranVocabView() {
   const words = quranWords.filter((w) => w.deck === deck);
   return (
     <div className="space-y-3">
-      <p className="text-sm text-ink/70">{t("Eng ko'p uchraydigan 150 ta so'z — Qur'on matnining katta qismini tushunish uchun asos.")}</p>
+      <p className="text-sm text-ink/70">{t("Qur'onda ko'p uchraydigan 150 ta so'z, har biri o'z oyati bilan.")}</p>
       <div className="flex flex-wrap gap-2">
         {quranDecks.map((d) => <button key={d.id} className={`chip ${d.id === deck ? 'chip-on' : ''}`} onClick={() => setDeck(d.id)}>{t(d.title)}</button>)}
       </div>

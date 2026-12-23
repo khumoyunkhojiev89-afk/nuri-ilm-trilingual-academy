@@ -1,11 +1,13 @@
-const SHELL = 'nuri-ilm-shell-v2';
-const AUDIO = 'nuri-ilm-audio-v1';
+const SHELL = 'nuri-ilm-shell-v5';
+const AUDIO = 'nuri-ilm-audio-v2'; // raise the number after remaking an existing clip: phones keep the old take otherwise
+const QURAN = 'nuri-ilm-quran-v1'; // filled only when the user presses "save"
+const QURAN_HOSTS = ['cdn.islamic.network', 'audio.qurancdn.com'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
     fetch('./precache.json', { cache: 'no-cache' })
       .then((r) => r.json())
-      .then((list) => caches.open(SHELL).then((c) => c.addAll(list)))
+      .then((list) => caches.open(SHELL).then((c) => c.addAll(list.map((u) => new Request(u, { cache: 'no-cache' })))))
       .catch(() => {}) // dev server has no precache.json: runtime caching still works
       .then(() => self.skipWaiting()),
   );
@@ -13,7 +15,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== SHELL && k !== AUDIO).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
+    caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== SHELL && k !== AUDIO && k !== QURAN).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
   );
 });
 
@@ -32,7 +34,19 @@ async function rangeResponse(req, full) {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
+  if (req.method === 'GET' && QURAN_HOSTS.includes(url.host)) {
+    e.respondWith(caches.open(QURAN).then((c) => c.match(url.href)).then((hit) => (!hit ? fetch(req) : hit.type !== 'opaque' && req.headers.has('range') ? rangeResponse(req, hit) : hit)));
+    return;
+  }
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+  if (req.mode === 'navigate') { // newest version first (GitHub Pages lets browsers keep a page 10 minutes), so updates reach every phone; the saved page when offline or slow
+    e.respondWith(
+      Promise.race([fetch(req.url, { cache: 'no-cache' }), new Promise((_, no) => setTimeout(no, 4000))])
+        .then((res) => { if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(SHELL).then((c) => c.put('./', copy))); } return res; })
+        .catch(async () => (await caches.match('./')) || (await caches.match('./index.html')) || fetch(req)),
+    );
+    return;
+  }
   const isAudio = /\.mp3$/.test(url.pathname);
   e.respondWith(
     (async () => {
@@ -45,7 +59,6 @@ self.addEventListener('fetch', (e) => {
         if (res.ok && res.status === 200) cache.put(key, res.clone());
         return isAudio && req.headers.has('range') && res.ok ? rangeResponse(req, res) : res;
       } catch {
-        if (req.mode === 'navigate') return (await caches.match('./index.html')) || (await caches.match('./')) || Response.error();
         return Response.error();
       }
     })(),

@@ -1,9 +1,22 @@
-# Nuri Ilm — Til va Qur'on Akademiyasi
+# Nuri Ilm
 
-Uzbek-first PWA for learning Quranic Arabic, English and Russian. Offline-capable, no paid APIs, **human voices only** (see `CREDITS.md`).
+A family app in Uzbek for Qur'anic Arabic, English and Russian: a child's world (4-5 years, no reading needed: words, stories, maths, a garden that grows), a mother's academy from the first letter, and shared sections.
 
-- `npm install && npm run dev` — develop (service worker only registers in production builds)
-- `npm run build && npm run preview` — production build with offline support
-- Deployed to GitHub Pages by `.github/workflows/pages.yml`; all paths are relative, so it works under a sub-path.
+- `npm install && npm run dev`: develop
+- `npm run build`: installable web app in `dist/`, deployed to GitHub Pages by `.github/workflows/pages.yml`
+- `npm run single`: one file, `Nuri-Ilm.html`, that opens with a double click
+- `npm test`: fails if any lesson item has no voice
+- `npm run test:app`: clicks through the built app (run `npm run build` first; needs `npx playwright install chromium` once). GitHub runs both before every publish.
 
-Audio lives in `public/audio/` and is mapped by key in `src/data/audioMap.ts`. An item without a recording has no play button, and lessons only contain items that have one.
+## Voices
+English and Russian are made with [Supertonic 3](https://github.com/supertone-inc/supertonic) through [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), both free. Each clip is listened to by a speech recognizer and remade if it was not understood.
+
+After changing any text:
+1. `node --experimental-strip-types tools/voices/collect.mjs`
+2. Unpack `sherpa-onnx-supertonic-3-tts-int8-2026-05-11` (release `tts-models`) and `sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8` (release `asr-models`) from sherpa-onnx into a models folder, each in its own subfolder named after it. `pip install sherpa-onnx numpy`.
+3. `python tools/voices/make.py MODELS 0 1`, then `python tools/voices/make.py --map`. Only new lines are voiced.
+4. If you remade an existing clip, raise the number in `AUDIO` in `public/sw.js`, or phones keep the old one.
+
+To change a character's voice, edit `VOICES` in `make.py`, delete `public/audio/v`, and run step 3.
+
+Qur'an recitation is never synthesized. It is streamed from a real reciter and saved on the device only when the user asks.

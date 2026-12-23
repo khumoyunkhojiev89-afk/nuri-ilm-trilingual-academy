@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { surahs } from '../data/quranSurahs';
 import { playAyah, playWord } from '../lib/audio';
-import { useApp, patch, addXp } from '../lib/store';
+import { useApp, patch, addXp, mark } from '../lib/store';
 import { useT, SpeakBtn, BookmarkBtn } from './ui';
 
 export default function SurahLab() {
@@ -37,7 +37,7 @@ export default function SurahLab() {
             <span>{S.id}:{a.n}</span>
             <span className="flex items-center">
               <BookmarkBtn id={`ay:${S.id}:${a.n}`} />
-              <SpeakBtn onPlay={(slow) => { void playAyah(S.id, a.n, slow ? 0.75 : recitationSpeed, loop); addXp(1); }} />
+              <SpeakBtn onPlay={(slow) => { void playAyah(S.id, a.n, slow ? 0.75 : recitationSpeed, loop); addXp(1); mark('quran'); }} />
             </span>
           </div>
           <p className="ar ar-lg flex flex-wrap gap-x-3 justify-start" style={{ direction: 'rtl' }}>

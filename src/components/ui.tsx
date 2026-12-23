@@ -7,10 +7,10 @@ import { hasAudio, play } from '../lib/audio';
 /** Returns a function that renders Uzbek (Lotin) text in Lotin or Kirill depending on the setting. */
 export function useT() {
   const { cyr } = useApp();
-  return (s: string) => (cyr ? toCyr(s) : s);
+  return (s: string, keep?: Set<string>) => (cyr ? toCyr(s, keep) : s);
 }
 
-/** Plays the human recording `k` (normal and slow). Renders nothing when no verified recording exists. */
+/** Plays the recording `k`, normal and slow. */
 export function SpeakBtn({ k, onPlay, slow = true, small = false }: { k?: string; onPlay?: (slow: boolean) => void; slow?: boolean; small?: boolean }) {
   if (k && !hasAudio(k)) return null;
   const go = (s: boolean) => (onPlay ? onPlay(s) : void play(k!, s ? 0.75 : 1));
