@@ -4,5 +4,7 @@
 - **Recitation**: Mishary Rashid Alafasy, streamed from Islamic Network (cdn.islamic.network).
 - **Word-by-word recitation**: Quran Foundation / Quran.com (audio.qurancdn.com), streamed.
 - **Uzbek ayah meanings**: Shayx Muhammad Sodiq Muhammad Yusuf, commentary removed and converted from Cyrillic to Latin, from github.com/fawazahmed0/quran-api.
+- **Qur'an word grammar and roots**: derived from the [Quranic Arabic Corpus](https://corpus.quran.com) morphology v0.4 (Kais Dukes, GNU GPL), in the corrected version by mustafa0x (github.com/mustafa0x/quran-morphology). Uzbek word meanings and notes in the reader are short study aids written for this app and still need a teacher's check.
+- **Stress marks** in the Russian story: silero-stress, checked by hand.
 - **Fonts**: Amiri Quran, Noto Naskh Arabic (OFL).
 - **Example sentences**: some English and Russian sentences come from Tatoeba (CC BY 2.0 FR).

@@ -14,6 +14,8 @@ document.addEventListener('click', () => {
 }, { capture: true, once: true });
 let settle: ((ok: boolean) => void) | null = null;
 for (const [e, on] of [['playing', true], ['pause', false], ['ended', false], ['error', false]] as const) el.addEventListener(e, () => document.documentElement.toggleAttribute('data-talk', on)); // the drawn heroes move their mouths
+// A phone call or another app can pause the sound for good: then it counts as "not finished", or the child's screen would wait for ever.
+el.addEventListener('pause', () => { if (el.paused && !el.ended) settle?.(false); });
 
 export const QURAN_CACHE = 'nuri-ilm-quran-v1';
 const p3 = (n: number) => String(n).padStart(3, '0');

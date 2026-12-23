@@ -4,7 +4,7 @@ Usage: python make.py MODELS_DIR SHARD SHARDS      then: python make.py --map
 import sys, os, re, json, glob, hashlib, subprocess, unicodedata
 from difflib import SequenceMatcher
 HERE = os.path.dirname(os.path.abspath(__file__)); APP = os.path.join(HERE, '..', '..'); OUT = os.path.join(APP, 'public/audio/v')
-VOICES = {'emma': (0, 1.0), 'sara': (4, 1.0), 'james': (7, 1.0), 'lily': (1, .92), 'anna': (3, 1.0), 'olga': (1, 1.0), 'dmitriy': (8, 1.0), 'misha': (6, .95)}
+VOICES = {'emma': (0, 1.0), 'sara': (4, 1.0), 'james': (7, 1.0), 'lily': (1, .92), 'anna': (3, 1.0), 'olga': (1, 1.0), 'dmitriy': (8, 1.0), 'misha': (6, .95), 'nora': (3, 1.0), 'helen': (2, 1.0), 'amina': (2, 1.0)}
 clips = json.load(open(os.path.join(HERE, 'clips.json')))
 name = lambda c: hashlib.sha1(f"{c['voice']}|{c['text']}".encode()).hexdigest()[:12]
 

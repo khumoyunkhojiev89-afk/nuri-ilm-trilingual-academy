@@ -10,7 +10,7 @@ export const today = () => new Date().toLocaleDateString('sv-SE');
 const fresh = (): AppState => ({
   xp: 0, streak: 0, lastActive: '', todayXp: 0, todayDate: today(), dailyGoal: 50,
   mastered: [], srs: {}, tajweed: [], bookmarks: [], cyr: false, recitationSpeed: 1,
-  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '',
+  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '', focus: '', step: {}, notes: {}, mins: {}, own: [],
 });
 
 function load(): AppState {
@@ -43,6 +43,9 @@ function set(next: AppState) {
 // An installed app can stay open for days: start the new day when it is looked at again.
 document.addEventListener('visibilitychange', () => { const next = rollDay(state); if (next !== state) set(next); });
 
+// The installed app and a browser tab share one save: take over what the other one wrote.
+window.addEventListener('storage', (e) => { if (e.key === KEY && e.newValue) { state = load(); subs.forEach((f) => f()); } });
+
 export const useApp = () => useSyncExternalStore((f) => { subs.add(f); return () => { subs.delete(f); }; }, () => state);
 export const getState = () => state;
 
@@ -67,9 +70,10 @@ export function addCard(card: Pick<SrsCard, 'id' | 'track'>) {
 
 /** Ticks a part of today's plan. */
 export function mark(id: string) {
-  const ids = state.done.d === today() ? state.done.ids : [];
-  if (!ids.includes(id)) set({ ...state, done: { d: today(), ids: [...ids, id] } });
+  const now = doneToday();
+  if (!now.ids.includes(id)) set({ ...state, done: { ...now, ids: [...now.ids, id] } });
 }
+export const doneToday = () => (state.done.d === today() ? state.done : { d: today(), ids: [], n: 0 });
 export const isDone = (id: string) => state.done.d === today() && state.done.ids.includes(id);
 
 export function gradeCard(id: string, q: Grade) {
@@ -78,7 +82,8 @@ export function gradeCard(id: string, q: Grade) {
   noteAnswer(id, q > 0);
   const next = review(c, q);
   const mastered = next.interval >= 21 ? Array.from(new Set([...state.mastered, id])) : state.mastered.filter((x) => x !== id);
-  set({ ...state, srs: { ...state.srs, [id]: next }, mastered });
+  const now = doneToday();
+  set({ ...state, srs: { ...state.srs, [id]: next }, mastered, done: { ...now, n: (now.n ?? 0) + 1 } });
   addXp([1, 3, 5, 7][q]);
 }
 

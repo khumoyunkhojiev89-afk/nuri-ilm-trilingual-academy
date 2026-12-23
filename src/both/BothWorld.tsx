@@ -6,7 +6,7 @@ import { quranWords } from '../data/quranVocab';
 import { tajweedRules } from '../data/arabicData';
 import { letterWords } from '../lib/letters';
 import { ayahUrl, clipUrls, playUrl, QURAN_CACHE, saveOffline, say, stopAll, wordUrl } from '../lib/audio';
-import { cancelRecord, deletePrompt, getPrompt, promptIds, record, savePrompt } from '../lib/recorder';
+import { cancelled, cancelRecord, deletePrompt, getPrompt, promptIds, record, savePrompt } from '../lib/recorder';
 import { addStars, dueWords, setKid, strongWords, useKid, week, wordOfDay } from '../lib/kidStore';
 import { addXp, exportJson, importJson, patch, today, useApp } from '../lib/store';
 import { SubTabs, useT } from '../components/ui';
@@ -77,7 +77,7 @@ function OurVoices() {
     try {
       if (rec) { const b = await rec.stop(); setRec(undefined); await savePrompt(rec.id, b); load(); return; }
       setErr(''); setRec({ id, stop: await record() });
-    } catch { setRec(undefined); setErr("Yozib bo'lmadi. Brauzerda mikrofonga ruxsat bering."); }
+    } catch (e) { if (cancelled(e)) return; setRec(undefined); setErr("Yozib bo'lmadi. Brauzerda mikrofonga ruxsat bering."); }
   };
   const hear = async (id: string) => { const b = await getPrompt(id); if (b) { const u = URL.createObjectURL(b); await playUrl(u); URL.revokeObjectURL(u); } };
   return (
@@ -132,5 +132,5 @@ export default function BothWorld({ onExit }: { onExit: () => void }) {
   const t = useT();
   const [v, setV] = useState('word');
   useEffect(() => stopAll, []);
-  return <div className="max-w-3xl mx-auto p-4 pb-16"><header className="flex items-center gap-3 mb-4"><button className="btn-ghost" onClick={onExit}>← {t('Bosh sahifa')}</button><h1 className="h1">{t('Birga')}</h1></header><SubTabs items={TABS} value={v} onChange={(x) => { stopAll(); setV(x); }} />{v === 'word' && <DayWord />}{v === 'week' && <FamilyTask />}{v === 'mum' && <MumTeaches />}{v === 'bed' && <Bedtime />}{v === 'goal' && <Goal />}{v === 'voices' && <OurVoices />}{v === 'room' && <ParentRoom />}</div>;
+  return <div className="max-w-3xl mx-auto p-4 pb-16"><header className="flex items-center gap-3 mb-4"><button className="btn-ghost" onClick={onExit}>← {t('Bosh sahifa')}</button><h1 className="h1">{t('Birga')}</h1></header><SubTabs items={TABS} value={v} onChange={setV} />{v === 'word' && <DayWord />}{v === 'week' && <FamilyTask />}{v === 'mum' && <MumTeaches />}{v === 'bed' && <Bedtime />}{v === 'goal' && <Goal />}{v === 'voices' && <OurVoices />}{v === 'room' && <ParentRoom />}</div>;
 }

@@ -1,12 +1,13 @@
 import { useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { cards, allCards, cardById, nextNew, stripStress, trackName, playCard, type Track } from '../lib/cards';
+import { cards, allCards, cardOf, hasSound, nextNew, stripStress, trackName, playCard, type Track } from '../lib/cards';
 import { letters, harakat } from '../data/arabicData';
 import { enGrammar } from '../data/englishData';
 import { ruGrammar } from '../data/russianData';
 import { dueCount, whenLabel, type Grade } from '../lib/sm2';
-import { addXp, addCard, gradeCard, noteAnswer, useApp } from '../lib/store';
+import { addXp, addCard, getState, gradeCard, mark, noteAnswer, useApp } from '../lib/store';
 import { consonant } from '../lib/letters';
+import { playAyah } from '../lib/audio';
 import type { BuilderTask } from '../types';
 import { SpeakBtn, useT } from './ui';
 import TileBuilder from './TileBuilder';
@@ -22,13 +23,13 @@ type Q =
 const choicesFrom = (pool: string[], answer: string) => shuffle([answer, ...pick([...new Set(pool)].filter((x) => x !== answer), 3)]);
 const SAME_SOUND: Record<string, string> = { son: 'sun', sun: 'son', see: 'sea', sea: 'see' };
 /** Where `term` stands as a whole word ("he" is not in "the"), or -1. */
-const wordAt = (s: string, term: string) => { const m = new RegExp(`(^|[^\\p{L}])${term}(?!\\p{L})`, 'iu').exec(s); return m ? m.index + m[1].length : -1; };
+const wordAt = (s: string, term: string) => { const m = new RegExp(`(^|[^\\p{L}])${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'iu').exec(s); return m ? m.index + m[1].length : -1; };
 
 function makeQuestion(track: Track | 'all'): Q {
   const tr: Track = track === 'all' ? (['en', 'ru', 'ar'] as Track[])[Math.floor(Math.random() * 3)] : track;
   const types = tr === 'ar' ? ['match', 'harakat'] : ['listen', 'match', 'build', 'fill'];
   const type = types[Math.floor(Math.random() * types.length)];
-  const pool = cards[tr];
+  const srs = getState().srs, met = cards[tr].filter((c) => srs[c.id]), pool = met.length >= 30 ? met : [...met, ...nextNew(tr, srs, 60, tr === 'ar' ? undefined : getState().level[tr])]; // words she has met or meets next, not C1 on the first day
   if (type === 'listen') {
     const c = pick(pool, 1)[0];
     return { kind: 'choice', title: 'Tinglang va tanlang', prompt: 'Qaysi so\'zni eshitdingiz?', audio: () => { void playCard(c); }, options: choicesFrom(pool.map((x) => x.front).filter((x) => x !== SAME_SOUND[c.front]), c.front), foreign: true, answer: c.front, id: c.id };
@@ -45,6 +46,7 @@ function makeQuestion(track: Track | 'all'): Q {
   }
   if (type === 'fill') {
     const withBlank = pool.filter((c) => c.example && wordAt(stripStress(c.example), stripStress(c.front)) >= 0);
+    if (!withBlank.length) return makeQuestion(track);
     const c = pick(withBlank, 1)[0];
     const ex = stripStress(c.example);
     const term = stripStress(c.front);
@@ -134,11 +136,11 @@ export function Quiz({ track, onExit }: { track: Track | 'all'; onExit: () => vo
         </>
       )}
       {q.kind === 'match' && <Match key={i} q={q} onDone={report} />}
-      {q.kind === 'build' && <TileBuilder key={i} task={q.task} onResult={(ok) => { if (ok) report(true); }} />}
+      {q.kind === 'build' && <TileBuilder key={i} task={q.task} onResult={(ok) => { if (ok && res === null) report(true); }} />}
       {q.kind === 'build' && res === null && <button className="btn-ghost" onClick={() => report(false)}>{t("O'tkazib yuborish")}</button>}
       {res !== null && (
         <div className="flex items-center justify-between" role="status">
-          <span className={res ? 'text-emerald font-semibold' : 'text-red-700 font-semibold'}>{res ? t("To'g'ri! +5 XP") : t("To'g'ri javob ko'rsatildi.")}</span>
+          <span className={res ? 'text-emerald font-semibold' : 'text-red-700 font-semibold'}>{res ? t("To'g'ri! +5 XP") : q.kind === 'build' ? <>{t("To'g'ri javob:")} {q.task.answer.join(' ')}</> : t("To'g'ri javob ko'rsatildi.")}</span>
           <button className="btn" onClick={next}>{t('Keyingi')}</button>
         </div>
       )}
@@ -159,14 +161,15 @@ export function Flashcards() {
   const [shown, setShown] = useState(false);
   const [last, setLast] = useState('');
   const now = Date.now();
-  const due = Object.values(srs).filter((c) => c.due <= now).sort((a, b) => a.due - b.due);
+  const due = Object.values(srs).filter((c) => c.due <= now && cardOf(c.id)).sort((a, b) => a.due - b.due);
   const cur = due[0];
-  const card = cur && cardById.get(cur.id);
-  const addNew = (tr: Track) => { for (const c of nextNew(tr, srs, 5, tr === 'ar' ? undefined : level[tr])) addCard({ id: c.id, track: tr }); };
+  const card = cur && cardOf(cur.id);
+  const addNew = (tr: Track) => { setShown(false); for (const c of nextNew(tr, srs, 5, tr === 'ar' ? undefined : level[tr])) addCard({ id: c.id, track: tr }); };
   const grade = (g: Grade) => {
     if (!cur) return;
     setLast(whenLabel(cur, g));
     gradeCard(cur.id, g);
+    if (!dueCount(getState().srs)) mark('words'); // the story may bring new cards later today; the plan stays ticked
     setShown(false);
   };
   return (
@@ -185,12 +188,13 @@ export function Flashcards() {
         <div className="card text-center space-y-3">
           <div className="text-xs text-ink/50">{t(trackName[card.track])}</div>
           <div className={card.track === 'ar' ? 'ar ar-xl' : 'text-4xl font-bold text-emerald-dark'}>{card.front}</div>
-          <SpeakBtn onPlay={(slow) => void playCard(card, slow)} />
+          {hasSound(card) && <SpeakBtn onPlay={(slow) => void playCard(card, slow)} />}
           {shown ? (
             <>
-              <div className="text-xl">{t(card.back)} <span className="text-ink/60 text-base">[{t(card.phon)}]</span></div>
+              <div className="text-xl">{t(card.back)}{card.phon && <span className="text-ink/60 text-base"> [{t(card.phon)}]</span>}</div>
+              {card.note && <div className="text-sm text-ink/60">{t(card.note)}</div>}
               {card.example && <div className={`text-sm text-ink/70 ${card.track === 'ar' ? 'ar text-xl' : ''}`}>{card.example}<br />{t(card.exampleUz)}</div>}
-              {card.exKey && <SpeakBtn small slow={false} k={card.exKey} />}
+              {card.exKey && <SpeakBtn small slow={false} k={card.exKey} />}{card.word && <SpeakBtn small slow={false} onPlay={() => void playAyah(...card.ayah!)} />}
               <div className="grid grid-cols-4 gap-2">
                 {GRADES.map((x) => (
                   <button key={x.g} className={`btn flex-col !px-1 ${x.cls}`} onClick={() => grade(x.g)}>
