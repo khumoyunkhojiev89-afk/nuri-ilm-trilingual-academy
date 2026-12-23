@@ -16,12 +16,13 @@ const LV = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'];
 /** The next episode: from her tested level up. */
 export const nextUnit = (l: PathLang, read = getState().read, level = getState().level[l] ?? 'A0'): Unit | undefined => units[l].find((u) => !read.includes(u.id) && LV.indexOf(u.level) >= LV.indexOf(level));
 
-const WORD = /[a-z]+(?:'[a-z]+)*/g;
-/** English words of a unit that stay in Latin letters when Uzbek is shown in Cyrillic. The last ones are Uzbek words too. */
-export const keepOf = (u: Unit): Set<string> | undefined => u.lang === 'ru' ? undefined : new Set(
-  [...u.lines.map((x) => x.text), ...u.words.map((w) => w.term), ...u.grammar.tasks.flatMap((x) => [x.q, ...x.o]), u.write.model, ...u.grammar.body.flatMap((b) => b.match(/[:«(][^.»)]*/g) ?? [])]
-    .join(' ').toLowerCase().match(WORD)!.filter((w) => !UZ.has(w)));
-const UZ = new Set([...units.en, ...units.ru].flatMap((u) => [...u.lines.map((x) => x.uz), ...u.words.map((w) => w.uz)]).join(' ').toLowerCase().match(WORD)!);
+const WORD = /-?[a-z]+(?:'[a-z]+)*/g, words = (a: string[]) => a.join(' ').toLowerCase().match(WORD)!;
+const both = new Set(words([...units.en, ...units.ru].flatMap((u) => [...u.lines.map((x) => x.uz), ...u.words.map((w) => w.uz)]))); // "men" and "bir" are Uzbek here
+/** English words that stay in Latin letters in the explanations when Uzbek is shown in Cyrillic; the listed ones occur only there. */
+export const enKeep = new Set([
+  ...words(units.en.flatMap((u) => [...u.lines.map((x) => x.text), ...u.words.map((w) => w.term), ...u.grammar.tasks.flatMap((x) => [x.q, ...x.o]), u.write.model])).filter((w) => !both.has(w)),
+  ..."past his it hid mum -s -ing -ed -er continuous passive perfect present future simple proves suggests require assist demand studied fruit chose cheaper oldest worse worst we're we'll you're sews cleft ellipsis hedging discourse markers glad".split(' '),
+]);
 
 export const hours = (l: string, s = getState()) => ((s.mins[l] ?? 0) + (l === 'ar' ? 0 : 40 * s.read.filter((x) => x.startsWith(l + '-u')).length)) / 60;
 /** What to paste into any AI chat, so that she can talk about the episode she knows. */

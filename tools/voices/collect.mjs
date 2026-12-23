@@ -5,7 +5,8 @@ const [E, R, e, r, K, T, M] = await Promise.all(['englishVocab', 'russianVocab',
 const main = { en: 'emma', ru: 'anna' };
 const out = new Map();
 // Anna (Emma for English) is not understood on these; another voice is.
-const CLEARER = { 'нос': 'olga', 'э': 'olga', 'ю': 'dmitriy', 'е': 'dmitriy', 'ё': 'dmitriy', 'ы': 'olga', 'ща': 'olga', 'въезд': 'olga', 'измене́ние': 'olga', 'полива́ть': 'olga', 'свёкор': 'olga', 'peas': 'sara' };
+const CLEARER = { 'нос': 'olga', 'э': 'olga', 'ю': 'dmitriy', 'е': 'dmitriy', 'ё': 'dmitriy', 'ы': 'olga', 'ща': 'olga', 'въезд': 'olga', 'измене́ние': 'olga', 'полива́ть': 'olga', 'свёкор': 'olga', 'peas': 'sara',
+  'опира́ться': 'olga', 'дно': 'olga', 'кот': 'olga', 'shore': 'sara', 'tie': 'sara', 'row': 'sara' };
 const add = (key, lang, voice, text) => out.set(key, { key, lang, voice: (!key.includes('|') && CLEARER[text]) || voice, text });
 const say = (lang, voice, text) => add(`${voice}|${text}`, lang, voice, text);
 
@@ -33,7 +34,7 @@ for (const m of K.missions) say(m.lang, K.buddy[m.lang].voice, m.phrase);
 for (const p of K.mumPhrases) for (const [t] of p.rows) say(p.lang, main[p.lang], t);
 for (const t of T.texts) for (const [x] of t.lines) say(t.lang, main[t.lang], x);
 const { parsePath, parsePhrases, MAIN } = await load('path/parse');
-for (const l of ['en', 'ru']) for (const k of parsePhrases(l, (await load(`path/${l}Phrases`)).default)) for (const w of k.words) say(l, MAIN[l], w.term);
-for (const l of ['en', 'ru']) for (const u of parsePath(l, (await load(`path/${l}`)).default)) { for (const x of u.lines) say(l, x.voice, x.text); for (const w of u.words) say(l, MAIN[l], w.term); }
+for (const l of ['en', 'ru']) for (const k of parsePhrases(l, (await load(`path/${l}Phrases`)).default)) for (const w of k.words) add(`${MAIN[l]}|${w.term}`, l, CLEARER[w.term] ?? MAIN[l], w.term);
+for (const l of ['en', 'ru']) for (const u of parsePath(l, (await load(`path/${l}`)).default)) { for (const x of u.lines) say(l, x.voice, x.text); for (const w of u.words) add(`${MAIN[l]}|${w.term}`, l, CLEARER[w.term] ?? MAIN[l], w.term); }
 fs.writeFileSync(new URL('./clips.json', import.meta.url), JSON.stringify([...out.values()]));
 console.log(out.size, 'keys,', new Set([...out.values()].map((c) => c.voice + c.text)).size, 'unique clips');

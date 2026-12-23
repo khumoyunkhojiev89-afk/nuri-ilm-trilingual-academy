@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { aiPrompt, courseName, HALF, hours, keepOf, nextUnit, STEPS, units, type PathLang, type Unit } from '../lib/path';
+import { aiPrompt, courseName, enKeep, HALF, hours, nextUnit, STEPS, units, type PathLang, type Unit } from '../lib/path';
 import { LEVELS, playCard, trackName, unitCards } from '../lib/cards';
 import { say, stopAll, vk } from '../lib/audio';
 import { addCard, addXp, getState, mark, patch, today, toggleIn, useApp } from '../lib/store';
@@ -28,7 +28,7 @@ function Copy({ text, label }: { text: string; label: string }) {
 function Episode({ u, onExit, onNext }: { u: Unit; onExit: () => void; onNext?: () => void }) {
   const t = useT();
   const s = useApp();
-  const [i, setI] = useState(() => Math.min(s.step[u.id] ?? 0, STEPS.length - 1));
+  const [i, setI] = useState(() => (s.step[u.id] ?? 0) % STEPS.length);
   const [over, setOver] = useState(false);
   const [pause, setPause] = useState(false);
   const [at, setAt] = useState(-1);
@@ -37,7 +37,7 @@ function Episode({ u, onExit, onNext }: { u: Unit; onExit: () => void; onNext?: 
   const [n, setN] = useState(0);
   const [model, setModel] = useState(false);
   const run = useRef(0);
-  const keep = useMemo(() => keepOf(u), [u]);
+  const keep = u.lang === 'en' ? enKeep : undefined;
   const cards = unitCards[u.id];
   // The shortest sentences: three to build, four to say aloud.
   const short = useMemo(() => u.lines.map((x) => ({ x, n: x.text.split(' ').length })).filter((y) => y.n >= 3).sort((p, q) => p.n - q.n).map((y) => y.x), [u]);
@@ -99,7 +99,7 @@ function LevelExam({ l, lv, onExit }: { l: PathLang; lv: string; onExit: () => v
     const us = units[l].filter((u) => u.level === lv), lines = us.flatMap((u) => u.lines), cs = us.flatMap((u) => unitCards[u.id]);
     const other = <T,>(pool: T[], f: (x: T) => string, not: string) => shuffle([...new Set(pool.map(f))].filter((x) => x !== not)).slice(0, 3);
     return [
-      ...shuffle(us.flatMap((u) => u.grammar.tasks.map((x) => ({ q: t(x.q, keepOf(u)), o: x.o })))).slice(0, EXAM.grammar),
+      ...shuffle(us.flatMap((u) => u.grammar.tasks.map((x) => ({ q: t(x.q, l === 'en' ? enKeep : undefined), o: x.o })))).slice(0, EXAM.grammar),
       ...shuffle(lines).slice(0, EXAM.listen).map((x): Item => ({ q: t("Nima deyildi?"), play: () => void say(x.voice, x.text), uz: true, o: [x.uz, ...other(lines, (y) => y.uz, x.uz)] })),
       ...shuffle(cs).slice(0, EXAM.words).map((c): Item => ({ q: c.front, uz: true, o: [c.back, ...other(cs, (y) => y.back, c.back)] })),
     ];
