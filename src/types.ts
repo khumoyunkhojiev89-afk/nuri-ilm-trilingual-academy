@@ -178,5 +178,6 @@ export interface AppState {
   step: Record<string, number>;  // episode id -> steps finished
   notes: Record<string, string>; // episode id -> what she wrote
   mins: Record<string, number>;  // track -> minutes of films, books and talks outside the app
+  speed: import('./lib/speed').SpeedLog[]; // timed readings of Arabic, oldest first
   own: { id: string; track: 'en' | 'ru' | 'ar'; term: string; uz: string }[]; // words she met outside the app
 }

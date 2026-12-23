@@ -16,6 +16,8 @@ import { nextUnit, STEPS } from '../lib/path';
 import { dueCount } from '../lib/sm2';
 import { addCard, addXp, doneToday, getState, isDone, mark, noteAnswer, patch, toggleIn, useApp } from '../lib/store';
 import { today } from '../lib/store';
+import { firsts, UNIT } from '../lib/speed';
+import { lastStep, taskToday } from '../lib/speedTasks';
 import { langOfDay, wordOfDay } from '../lib/kidStore';
 import Steps, { nextAr, nextRu } from '../components/Steps';
 import ArabicAlphabet from '../components/ArabicAlphabet';
@@ -54,6 +56,7 @@ export function Today({ go }: { go: Go }) {
     }
     go('words');
   };
+  const speed = lastStep(s.read) >= 0 || s.speed.length || s.read.some((x) => x.startsWith('ar-u')) ? taskToday(s.read, s.speed) : undefined, fast = speed ? firsts(s.speed, speed.k) : []; // from the first letters on
   const plan: { id: string; a: string; b: string; ok: boolean; f: () => void }[] = [
     { id: 'words', a: `So'zlar: ${trackName[lang]}`, b: started && (enough || isDone('words')) ? 'Bugunga yetarli takrorladingiz' : due ? `${due} ta karta kutmoqda${due > ENOUGH ? `, bugunga ${ENOUGH} tasi yetarli` : ''}, 6 daqiqa` : started ? "Bugungi so'zlar tugadi" : away ? 'Faqat takrorlash, 5 daqiqa' : "6 ta yangi so'z va takrorlash, 6 daqiqa", ok: started && (!due || enough || isDone('words')), f: start },
     letters ? { id: 'path', a: `Rus harflari: ${letters.title}`, b: "Avval harflar, keyin hikoya. 6 daqiqa", ok: isDone('path'), f: () => go('ruletters') }
@@ -61,6 +64,7 @@ export function Today({ go }: { go: Go }) {
     ar ? { id: 'quran', a: `Qur'on: ${ar.id}-dars. ${ar.title}`, b: "Arab harflari noldan, 7 daqiqa", ok: isDone('quran'), f: () => go('letters') }
       : aru ? { id: 'quran', a: `Qur'on yo'li, ${aru.n}-dars: ${aru.title}`, b: `${aru.level}. ${s.step[aru.id] ? `${s.step[aru.id]}/${STEPS.length} bosqich tayyor` : `${arUnits.length} darsdan ${aru.n}-si`}, 8 daqiqa`, ok: isDone('quran'), f: () => go('arpath') }
         : { id: 'quran', a: `Qur'on o'qish: ${NAMES[nextSurah(s.read)][0]} surasi`, b: "Qur'on arab tili, 7 daqiqa", ok: isDone('quran'), f: () => go('quran') },
+    ...(speed ? [{ id: 'speed', a: `O'qish tezligi: ${speed.title}`, b: fast.length ? `Oxirgi natija ${fast[fast.length - 1].r} ${UNIT[speed.k]}, 3 daqiqa` : 'Arabcha ravon o\'qish mashqi, 3 daqiqa', ok: isDone('speed'), f: () => go('speed') }] : []),
   ];
   const left = plan.filter((p) => !p.ok).length;
   return (
@@ -68,7 +72,7 @@ export function Today({ go }: { go: Go }) {
       <div className="card">
         <div className="flex justify-between font-semibold"><span>{left ? `${t('Bugungi reja')}: ${plan.length - left} / ${plan.length}` : t('Bugungi reja bajarildi. Barakalla! 🌙')}</span><span>{s.todayXp} XP · 🔥 {s.streak}</span></div>
         <div className="h-3 rounded-full bg-emerald-soft mt-2 overflow-hidden" role="progressbar" aria-valuenow={plan.length - left} aria-valuemin={0} aria-valuemax={plan.length} aria-label={t('Bugungi reja')}><div className="h-full bg-gold" style={{ width: `${((plan.length - left) / plan.length) * 100}%` }} /></div>
-        <p className="text-sm text-ink/70 mt-2">{t("Jami 25 daqiqa. Ketma-ket ikki kun dam olsangiz ham seriya uzilmaydi.")}</p>
+        <p className="text-sm text-ink/70 mt-2">{t("Kuniga yarim soatdan kam. Ketma-ket ikki kun dam olsangiz ham seriya uzilmaydi.")}</p>
       </div>
       {away && <div className="card border-gold bg-gold-soft"><b>🌷 {t('Qaytganingiz zo\'r!')}</b><p className="text-sm">{t("Tanaffus oddiy narsa, hech narsa yo'qolmadi. Bugun yangi so'z yo'q: bir necha kartani takrorlang va hikoyaning oxirgi qismini tinglang.")}</p></div>}
       <Meter />
@@ -114,10 +118,12 @@ export function Week() {
   const list = (ws: Card[]) => ws.map((c) => <div key={c.id} className="flex justify-between items-center border-t py-1"><span><b className={c.track === 'ar' ? 'ar text-2xl' : ''}>{c.front}</b> — {t(c.back)}</span>{hasSound(c) && <SpeakBtn small slow={false} onPlay={() => void playCard(c)} />}</div>);
   if (qs) return <Exam key={qs[0].c.id} qs={qs} track="week" onDone={() => setQs(undefined)} />;
   const pool = [...new Set([...weak, ...fresh])];
+  const timed = (['ayah', 'word', 'syllable', 'letter'] as const).map((k) => firsts(s.speed, k).filter((x) => x.d >= from)).find((x) => x.length);
   return (
     <div className="space-y-4">
       <div className="card"><h2 className="font-bold">{t("Bu hafta")}: {fresh.length} {t("ta yangi so'z")}</h2>{fresh.length ? list(fresh) : <p className="text-sm text-ink/70">{t("Hali yangi so'z yo'q. «Bugun» bo'limidan boshlang.")}</p>}</div>
       <div className="card"><h2 className="font-bold">{t("Eng qiyin so'zlar")} ({weak.length})</h2>{weak.length ? list(weak) : <p className="text-sm text-ink/70">{t("Hozircha qiyin so'z yo'q.")}</p>}</div>
+      {timed && <div className="card"><h2 className="font-bold">⏱️ {t("O'qish tezligi")}: {timed.length > 1 && `${timed[0].r} → `}{timed[timed.length - 1].r} {t(UNIT[timed[0].k])}</h2></div>}
       {pool.length > 0 && <button className="btn w-full !py-4" onClick={() => setQs(quizOf(pool, 12))}>{t('Haftalik testni boshlash')}</button>}
       {s.exams.filter((e) => e.track === 'week').slice(0, 8).map((e, k) => <p key={k} className="text-sm">{e.date} · <b>{e.score}%</b></p>)}
     </div>

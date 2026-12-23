@@ -10,7 +10,7 @@ export const today = () => new Date().toLocaleDateString('sv-SE');
 const fresh = (): AppState => ({
   xp: 0, streak: 0, lastActive: '', todayXp: 0, todayDate: today(), dailyGoal: 50,
   mastered: [], srs: {}, tajweed: [], bookmarks: [], cyr: false, recitationSpeed: 1,
-  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '', focus: '', step: {}, notes: {}, mins: {}, own: [],
+  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '', focus: '', step: {}, notes: {}, mins: {}, own: [], speed: [],
 });
 
 function load(): AppState {

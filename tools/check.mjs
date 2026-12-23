@@ -25,6 +25,12 @@ let d = step(undefined, true, '2026-02-27'); assert.deepEqual(d, { b: 1, d: '202
 assert.deepEqual(step(d, true, '2026-02-27'), d); d = step(d, true, '2026-02-28'); assert.deepEqual(d, { b: 2, d: '2026-03-03' });
 assert.deepEqual(step(d, true, '2026-03-03'), { b: 3, d: '2026-03-10' }); assert.deepEqual(step({ b: 5, d: '2026-03-03' }, false, '2026-03-05'), { b: 0, d: '2026-03-06' });
 for (const q of [...texts.flatMap((t) => t.qs), ...Object.values(placement).flat()]) assert.ok(q.options[q.answer], q.q);
+// Reading speed: right words per minute, a faster goal only after a clean reading, whole ayahs.
+const { score, goal, pace, firstAyahs, juzMinutes } = await import('../src/lib/speed.ts');
+assert.deepEqual(score('ayah', 30, 3, 60000), { r: 27, ok: 90 }); assert.equal(score('ayah', 30, 0, 1000), null, 'pressed too early'); assert.equal(score('ayah', 30, 0, 0), null);
+assert.deepEqual([goal('ayah', 27, 90), goal('ayah', 30, 100), goal('ayah', 4, 100), goal('ayah', 84, 100), goal('ayah', 120, 100)], [27, 33, 5, 85, 120]);
+assert.equal(Math.round(pace(['بِسْمِ', 'ٱللَّهِ', 'و'], 30).reduce((a, b) => a + b)), 6000); assert.equal(juzMinutes(86), 30);
+assert.deepEqual(firstAyahs([{ n: 129 }, { n: 5 }]), [{ n: 129 }]); assert.deepEqual(firstAyahs([{ n: 30 }, { n: 20 }, { n: 20 }, { n: 1 }]).length, 2);
 // Small rules that broke before.
 const { review } = await import('../src/lib/sm2.ts'), { toCyr } = await import('../src/lib/cyrillic.ts'), { merge } = await import('../src/lib/merge.ts');
 const evening = new Date(2026, 0, 5, 21).getTime(), card = { id: 'x', track: 'en', ease: 2.5, interval: 0, reps: 0, due: 0 };
