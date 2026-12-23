@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { aiPrompt, courseName, enKeep, HALF, hours, nextUnit, STEPS, units, type PathLang, type Unit } from '../lib/path';
+import { aiPrompt, askText, courseName, enKeep, HALF, hours, nextUnit, STEPS, units, type PathLang, type Unit } from '../lib/path';
 import { LEVELS, playCard, trackName, unitCards } from '../lib/cards';
 import { say, stopAll, vk } from '../lib/audio';
 import { addCard, addXp, getState, mark, patch, today, toggleIn, useApp } from '../lib/store';
@@ -76,7 +76,7 @@ function Episode({ u, onExit, onNext }: { u: Unit; onExit: () => void; onNext?: 
 
       {i === 3 && <Choice key="q" items={u.qs.map((x) => ({ q: x.q, o: x.o }))} onDone={done} />}
 
-      {i === 4 && <><div className="card space-y-2"><h3 className="font-bold">{t(u.grammar.title, keep)}</h3>{u.grammar.body.map((b) => <p key={b}>{t(b, keep)}</p>)}</div><Choice key="g" items={u.grammar.tasks.map((x) => ({ q: t(x.q, keep), o: x.o }))} onDone={done} /></>}
+      {i === 4 && <><div className="card space-y-2"><h3 className="font-bold">{t(u.grammar.title, keep)}</h3>{u.grammar.body.map((b) => <p key={b}>{t(b, keep)}</p>)}</div><Choice key="g" items={u.grammar.tasks.map((x) => ({ q: askText(x.q, u.lang, t), o: x.o }))} onDone={done} /></>}
 
       {i === 5 && <><div className="card space-y-3"><p className="text-sm text-ink/60">{n + 1} / {build.length}</p><SpeakBtn k={vk(build[n].voice, build[n].text)} /><TileBuilder key={n} task={{ uz: build[n].uz, answer: build[n].text.split(' ') }} onResult={(ok) => { if (ok) setOpen(n); }} /></div>
         {open === n ? (n + 1 < build.length ? <button className="btn w-full" onClick={() => setN(n + 1)}>{t('Keyingi')}</button> : next()) : <button className="btn-ghost w-full" onClick={() => (n + 1 < build.length ? setN(n + 1) : done())}>{t("O'tkazib yuborish")}</button>}</>}
@@ -99,7 +99,7 @@ function LevelExam({ l, lv, onExit }: { l: PathLang; lv: string; onExit: () => v
     const us = units[l].filter((u) => u.level === lv), lines = us.flatMap((u) => u.lines), cs = us.flatMap((u) => unitCards[u.id]);
     const other = <T,>(pool: T[], f: (x: T) => string, not: string) => shuffle([...new Set(pool.map(f))].filter((x) => x !== not)).slice(0, 3);
     return [
-      ...shuffle(us.flatMap((u) => u.grammar.tasks.map((x) => ({ q: t(x.q, l === 'en' ? enKeep : undefined), o: x.o })))).slice(0, EXAM.grammar),
+      ...shuffle(us.flatMap((u) => u.grammar.tasks.map((x) => ({ q: askText(x.q, l, t), o: x.o })))).slice(0, EXAM.grammar),
       ...shuffle(lines).slice(0, EXAM.listen).map((x): Item => ({ q: t("Nima deyildi?"), play: () => void say(x.voice, x.text), uz: true, o: [x.uz, ...other(lines, (y) => y.uz, x.uz)] })),
       ...shuffle(cs).slice(0, EXAM.words).map((c): Item => ({ q: c.front, uz: true, o: [c.back, ...other(cs, (y) => y.back, c.back)] })),
     ];
