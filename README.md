@@ -26,3 +26,5 @@ After changing any text:
 To change a character's voice, edit `VOICES` in `make.py`, delete `public/audio/v`, and run step 3.
 
 Qur'an recitation is never synthesized. It is streamed from a real reciter and saved on the device only when the user asks.
+
+The names and syllables of the Arabic letters come from a real teacher: open the app with `?ustoz` to record them (Birga → Ustoz ovozi sends that link), then open the teacher's file in the same section on each device. Without a file the lessons use the reciter's words.

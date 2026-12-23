@@ -181,5 +181,6 @@ export interface AppState {
   speed: import('./lib/speed').SpeedLog[]; // timed readings of Arabic, oldest first
   rl: Partial<import('./lib/levels').ReadPlace>; // her place in the eight reading levels
   hear: boolean;         // speech recognition is allowed: it may send her voice to Google or Apple
+  hifz: Record<string, SrsCard>; // ayahs known by heart, "surah:ayah" -> when to recite it again
   own: { id: string; track: 'en' | 'ru' | 'ar'; term: string; uz: string }[]; // words she met outside the app
 }

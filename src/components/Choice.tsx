@@ -4,7 +4,7 @@ import { useT } from './ui';
 
 export interface Item { q: ReactNode; o: string[]; uz?: boolean; ar?: boolean; play?: () => void; why?: string } // o[0] is right; uz: the options are Uzbek
 /** Questions one after another. The right answer is shown at once, except in an exam. */
-export default function Choice({ items: given, onDone, exam = false }: { items: Item[]; onDone: (right: number) => void; exam?: boolean }) {
+export default function Choice({ items: given, onDone, onAnswer, exam = false }: { items: Item[]; onDone: (right: number) => void; onAnswer?: (i: number, ok: boolean) => void; exam?: boolean }) {
   const t = useT();
   const [items] = useState(given); // the same questions even if the parent shuffles again
   const [i, setI] = useState(0);
@@ -12,7 +12,7 @@ export default function Choice({ items: given, onDone, exam = false }: { items: 
   const [got, setGot] = useState<string>();
   const x = items[i], options = useMemo(() => shuffle(x.o), [x]);
   const go = (sum: number) => { if (i + 1 === items.length) onDone(sum); else { setGot(undefined); setI(i + 1); } };
-  const pick = (o: string) => { const sum = right + (o === x.o[0] ? 1 : 0); setRight(sum); if (exam) go(sum); else setGot(o); };
+  const pick = (o: string) => { const sum = right + (o === x.o[0] ? 1 : 0); setRight(sum); onAnswer?.(i, o === x.o[0]); if (exam) go(sum); else setGot(o); };
   return (
     <div className="card space-y-3">
       <p className="text-sm text-ink/60">{i + 1} / {items.length}</p>

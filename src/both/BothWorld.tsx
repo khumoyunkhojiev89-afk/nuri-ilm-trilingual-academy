@@ -12,6 +12,8 @@ import { addXp, exportJson, importJson, patch, today, useApp } from '../lib/stor
 import { ListenSetting } from '../components/Listen';
 import { SubTabs, useT } from '../components/ui';
 import { wait } from '../kid/parts';
+import { isTeacher } from '../lib/teacher';
+import TeacherTab from './Teacher';
 
 const voice = { en: 'emma', ru: 'anna' };
 function MumTeaches() {
@@ -71,7 +73,7 @@ function OurVoices() {
   const [have, setHave] = useState<string[]>([]);
   const [rec, setRec] = useState<{ id: string; stop: () => Promise<Blob> }>();
   const [err, setErr] = useState('');
-  const load = () => void promptIds().then(setHave);
+  const load = () => void promptIds().then((ids) => setHave(ids.filter((id) => !isTeacher(id))));
   useEffect(load, []);
   useEffect(() => cancelRecord, []);
   const mic = async (id: string) => {
@@ -129,10 +131,10 @@ function ParentRoom() {
     </div>
   );
 }
-const TABS = [['word', "Kun so'zi"], ['week', 'Hafta topshirig\'i'], ['mum', "Ona o'rgatadi"], ['bed', 'Uyqu oldi ertagi'], ['goal', 'Oila maqsadi'], ['voices', 'Bizning ovozlar'], ['room', 'Ota-ona xonasi']] as [string, string][];
+const TABS = [['word', "Kun so'zi"], ['week', 'Hafta topshirig\'i'], ['mum', "Ona o'rgatadi"], ['bed', 'Uyqu oldi ertagi'], ['goal', 'Oila maqsadi'], ['voices', 'Bizning ovozlar'], ['teacher', 'Ustoz ovozi'], ['room', 'Ota-ona xonasi']] as [string, string][];
 export default function BothWorld({ onExit }: { onExit: () => void }) {
   const t = useT();
   const [v, setV] = useState('word');
   useEffect(() => stopAll, []);
-  return <div className="max-w-3xl mx-auto p-4 pb-16"><header className="flex items-center gap-3 mb-4"><button className="btn-ghost" onClick={onExit}>← {t('Bosh sahifa')}</button><h1 className="h1">{t('Birga')}</h1></header><SubTabs items={TABS} value={v} onChange={setV} />{v === 'word' && <DayWord />}{v === 'week' && <FamilyTask />}{v === 'mum' && <MumTeaches />}{v === 'bed' && <Bedtime />}{v === 'goal' && <Goal />}{v === 'voices' && <OurVoices />}{v === 'room' && <ParentRoom />}</div>;
+  return <div className="max-w-3xl mx-auto p-4 pb-16"><header className="flex items-center gap-3 mb-4"><button className="btn-ghost" onClick={onExit}>← {t('Bosh sahifa')}</button><h1 className="h1">{t('Birga')}</h1></header><SubTabs items={TABS} value={v} onChange={setV} />{v === 'word' && <DayWord />}{v === 'week' && <FamilyTask />}{v === 'mum' && <MumTeaches />}{v === 'bed' && <Bedtime />}{v === 'goal' && <Goal />}{v === 'voices' && <OurVoices />}{v === 'teacher' && <TeacherTab />}{v === 'room' && <ParentRoom />}</div>;
 }

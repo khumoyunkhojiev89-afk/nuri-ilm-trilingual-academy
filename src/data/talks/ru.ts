@@ -481,7 +481,7 @@ export default `
 @weekago
 - Тогда́ на́до посмотре́ть и пол. Там мо́жет быть вода́. = Unda polni ham ko'rish kerak. U yerda suv bo'lishi mumkin.
 > Да, посмотри́те, пожа́луйста. = Ha, qarab bering, iltimos. -> floor
-> А э́то о́чень до́рого? = Bu juda qimmatmi? -> cost
+> Ско́лько э́то бу́дет сто́ить? = Bu qancha turadi? -> cost
 @cost
 - Мо́жно почини́ть за пятьсо́т рубле́й и́ли поста́вить но́вый за две ты́сячи. = Besh yuz rublga tuzatish yoki ikki mingga yangisini qo'yish mumkin.
 > А что бы вы сде́лали у себя́ до́ма? = O'z uyingizda nima qilgan bo'lardingiz? -> honest

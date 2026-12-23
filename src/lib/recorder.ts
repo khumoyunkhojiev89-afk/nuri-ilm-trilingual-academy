@@ -22,10 +22,10 @@ export function cancelRecord() { turn++; live?.getTracks().forEach((t) => t.stop
 export const cancelled = (e: unknown) => e instanceof Error && e.message === 'cancelled';
 
 /** Starts recording; call the returned function to stop and get the sound. Throws when there is no microphone or permission. */
-export async function record(): Promise<() => Promise<Blob>> {
+export async function record(audio: MediaTrackConstraints | true = true): Promise<() => Promise<Blob>> {
   cancelRecord(); stopAll();
   const me = turn;
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  const stream = await navigator.mediaDevices.getUserMedia({ audio });
   if (me !== turn) { stream.getTracks().forEach((t) => t.stop()); throw new Error('cancelled'); }
   live = stream;
   const m = new MediaRecorder(stream);
