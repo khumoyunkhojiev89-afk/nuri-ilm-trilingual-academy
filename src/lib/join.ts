@@ -37,7 +37,7 @@ const text = pick<string>((l, r) => (l.includes(r) ? l : r.includes(l) ? r : `${
 const app: Rules<Omit<AppState, 'streak' | 'todayXp'>> = {
   xp: count, lastActive: most, todayDate: most, dailyGoal: mine, cyr: mine, recitationSpeed: mine, focus: mine, newDay: most,
   mastered: list, tajweed: list, bookmarks: list, read: list,
-  srs: each(card), miss: (b, l, r) => Object.fromEntries(Object.entries(each(count)(b, l, r)).filter(([, n]) => n > 0)),
+  srs: each(card), hifz: each(card), miss: (b, l, r) => Object.fromEntries(Object.entries(each(count)(b, l, r)).filter(([, n]) => n > 0)),
   level: (b, l, r) => each<string | undefined>(mine)(b as Dict<string>, l as Dict<string>, r as Dict<string>),
   exams: (b, l, r) => list(b, l, r).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 30),
   speed: (b, l, r) => list(b, l, r).sort((x, y) => x.d.localeCompare(y.d)).slice(-500),

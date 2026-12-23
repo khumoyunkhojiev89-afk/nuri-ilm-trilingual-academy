@@ -40,7 +40,7 @@ assert.equal(toCyr("She works: -s qo'shiladi", new Set(['she', 'works', '-s'])),
 assert.deepEqual(merge({ a: 1, b: [], c: {} }, { a: 'x', b: {}, c: null, d: 1 }), { a: 1, b: [], c: {} });
 // Two devices joined: what each earned adds up, deletions stay, later days win, a missed word comes back sooner.
 const { joinApp, joinKid } = await import('../src/lib/join.ts');
-const app0 = { xp: 10, streak: 4, lastActive: '2026-03-01', todayXp: 5, todayDate: '2026-03-01', dailyGoal: 50, cyr: false, recitationSpeed: 1, focus: '', newDay: '', mastered: ['a'], tajweed: [], bookmarks: ['x'], read: [], srs: { a: { id: 'a', due: 100, reps: 3 }, n: { id: 'n', due: 0, reps: 0 } }, miss: { a: 1 }, level: {}, exams: [], speed: [], own: [], done: { d: '2026-03-01', ids: ['w'], n: 2 }, step: { u: 1 }, notes: { u: 'x' }, mins: {}, rl: {} };
+const app0 = { xp: 10, streak: 4, lastActive: '2026-03-01', todayXp: 5, todayDate: '2026-03-01', dailyGoal: 50, cyr: false, recitationSpeed: 1, focus: '', newDay: '', mastered: ['a'], tajweed: [], bookmarks: ['x'], read: [], srs: { a: { id: 'a', due: 100, reps: 3 }, n: { id: 'n', due: 0, reps: 0 } }, hifz: {}, miss: { a: 1 }, level: {}, exams: [], speed: [], own: [], done: { d: '2026-03-01', ids: ['w'], n: 2 }, step: { u: 1 }, notes: { u: 'x' }, mins: {}, rl: {} };
 const L = { ...app0, xp: 15, todayXp: 10, bookmarks: [], srs: { ...app0.srs, a: { id: 'a', due: 900, reps: 4 }, n: { id: 'n', due: 0, reps: 0, at: 'q' } }, miss: {}, done: { d: '2026-03-01', ids: ['w', 's'], n: 3 }, step: { u: 4 }, notes: { u: 'x one' }, mastered: ['a', 'b'] };
 const R = { ...app0, xp: 15, todayXp: 10, srs: { a: { id: 'a', due: 200, reps: 0 }, n: { id: 'n', due: 70, reps: 1 } }, done: { d: '2026-03-01', ids: ['w', 'g'], n: 4 }, step: { u: 2 }, notes: { u: 'x two' }, mastered: ['a', 'c'], future: 1 };
 const J = joinApp(app0, L, R);
@@ -105,6 +105,36 @@ assert.ok(!fitsLevel(1, 'قُلْ') && !fitsLevel(2, 'رَبِّ') && !fitsLevel
 assert.deepEqual(drillScore(1, 24, 24, 22, 40000), { r: 36, ok: 92, passed: true }); assert.equal(drillScore(1, 24, 24, 24, 60000).passed, false, 'too slow'); assert.equal(drillScore(1, 24, 24, 20, 40000).passed, false, 'too many mistakes'); assert.equal(drillScore(1, 24, 24, 24, 500), null);
 let at1 = advance(place({}), 1, true, ['1|1:1:1'], []); assert.deepEqual(at1, { n: 1, streak: 1, again: ['1|1:1:1'] }); assert.deepEqual(advance(at1, 3, true, [], []), at1, 'practice on another level');
 assert.deepEqual(advance(at1, 1, false, [], []).streak, 0); assert.deepEqual(advance(at1, 1, true, [], ['1|1:1:1']), { n: 2, streak: 0, again: [] });
+// Tajweed places are read off the letters; the mushaf's own signs, which the code does not look at, must agree in the whole Qur'an.
+const { spots, places, fairToFind, lettersOf } = await import('../src/lib/tajweed.ts'), { tajweedRules } = await load('arabicData');
+const quran = [...book, ...[...far].map(([s, x]) => [s, x.ayahs])].flatMap(([s, ay]) => ay.map(([, ws], i) => ({ s, a: i + 1, words: ws.map((w) => w[0]) })));
+let nuns = 0;
+for (const v of quran) {
+  const sp = spots(v.words), ls = lettersOf(v.words), id = `${v.s}:${v.a}`;
+  ls.forEach((l, i) => {
+    const n = ls[i + 1]; if (!n) return;
+    if (/[\u064b-\u064d]/.test(l.m)) { const m = ls.find((x) => x.w === l.w + 1); if (m) assert.equal(/[\u06e2\u06ed]/.test(l.m), sp.some((x) => x.w === l.w && x.to === m.w && x.rule === 'iqlab' && x.sign[0] === 'ـ'), `${id} ${l.w}`); return; }
+    if (l.c !== 'ن' || /[\u064b-\u0651\u0670]/.test(l.m) || id === '68:1' || id === '75:27') return; // a letter read by name; the reader's silent stop
+    const rule = sp.find((x) => x.w === l.w && x.to === n.w && x.sign.startsWith('ن +'))?.rule; nuns++;
+    if (!rule) assert.ok(l.m.includes('\u0652') && l.w === n.w && 'وي'.includes(n.c), `${id} ${v.words[l.w]}`); // dunya, bunyan
+    else assert.equal(rule === 'iqlab' ? 'm' : rule === 'izhar' ? 'n' : '', l.m.includes('\u06e2') ? 'm' : l.m.includes('\u0652') ? 'n' : '', `${id} ${v.words[l.w]} ${rule}`);
+  });
+}
+const short = quran.filter((v) => v.s === 1 || v.s > 77);
+for (const r of tajweedRules) { assert.ok(places(short, r.id).length >= 10, r.id); assert.ok(short.filter((v) => fairToFind(v, r.id)).length >= 8, `${r.id}: too few to find`); for (const e of r.examples) if (r.id !== 'madd') assert.ok(spots(quran.find((v) => v.s === e.surah && v.a === e.ayah).words).some((x) => x.rule === r.id), `${r.id} ${e.surah}:${e.ayah}`); }
+// Memorizing: every surah once, a forgotten ayah comes back at once, a known one at least monthly, early recitals change nothing.
+const { HIFZ_ORDER, nextRecital, recitalGrade, recitals, hidden } = await import('../src/lib/hifz.ts');
+assert.equal(new Set(HIFZ_ORDER).size, 114); assert.deepEqual(HIFZ_ORDER.slice(0, 3), [1, 114, 113]); assert.deepEqual([HIFZ_ORDER[37], HIFZ_ORDER[38], HIFZ_ORDER[113]], [78, 2, 77]);
+assert.deepEqual([recitalGrade(0, 5), recitalGrade(1, 5), recitalGrade(1, 2)], [2, 1, 0]);
+const learned = nextRecital('114:1', undefined, 2, evening); assert.equal(learned.due, new Date(2026, 0, 6).getTime()); assert.equal(nextRecital('114:1', learned, 2, evening), learned); assert.equal(nextRecital('114:1', learned, 0, evening).reps, 0);
+assert.equal(nextRecital('114:1', { ...learned, reps: 5, interval: 28 }, 2, evening + 9e8).interval, 30);
+assert.deepEqual(recitals(Object.fromEntries(['114:2', '1:1', '114:1', '114:4'].map((id) => [id, { ...learned, id }])), evening + 864e5).map((x) => x.map((y) => `${y.s}:${y.a}`)), [['1:1'], ['114:1', '114:2'], ['114:4']]);
+assert.deepEqual([1, 2, 3, 4].map((k) => hidden(9, k, 4)), [3, 5, 7, 9]); assert.deepEqual([1, 2].map((k) => hidden(2, k, 2)), [1, 2]);
+// A teacher's recording: silence cut, loudness evened, nothing kept when nobody spoke.
+const { trim, wav, RATE } = await import('../src/lib/wav.ts');
+const tone = new Float32Array(RATE * 3).map((_, i) => (i > RATE && i < RATE * 2 ? Math.sin(i / 5) * 0.3 : 0.001)), cut = trim(tone);
+assert.ok(Math.abs(cut.length / RATE - 1.3) < 0.01 && Math.abs(Math.max(...cut) - 0.9) < 0.01); assert.equal(trim(new Float32Array(100)), null); assert.equal(wav(cut).size, 44 + cut.length * 2);
+console.log(`Tajweed: ${nuns} places with nun agree with the signs of the mushaf`);
 for (const id of Object.keys(same)) assert.ok(quranWords.some((w) => w.id === id), id);
 console.log(`Qur'an words cover ${Math.round(lemmas.reduce((n, x) => n + (x[0] ? x[3] : 0), 0) / total * 100)}% of the text`);
 console.log(`OK: ${clips.length} voiced items, ${kidWords.length} child words, ${nahv.length} nahv lessons`);

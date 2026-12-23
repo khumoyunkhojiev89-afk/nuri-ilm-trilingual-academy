@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import type { AppState, SrsCard } from '../types';
 import { review, type Grade } from './sm2';
+import { nextRecital } from './hifz';
 import { kid, importKid } from './kidStore';
 import { merge } from './merge';
 
@@ -11,7 +12,7 @@ export const today = () => new Date().toLocaleDateString('sv-SE');
 export const fresh = (): AppState => ({
   xp: 0, streak: 0, lastActive: '', todayXp: 0, todayDate: today(), dailyGoal: 50,
   mastered: [], srs: {}, tajweed: [], bookmarks: [], cyr: false, recitationSpeed: 1,
-  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '', focus: '', step: {}, notes: {}, mins: {}, own: [], speed: [], rl: {},
+  level: {}, miss: {}, exams: [], read: [], done: { d: '', ids: [] }, newDay: '', focus: '', step: {}, notes: {}, mins: {}, own: [], speed: [], rl: {}, hifz: {},
 });
 
 function load(): AppState {
@@ -88,6 +89,12 @@ export function gradeCard(id: string, q: Grade) {
   const now = doneToday();
   set({ ...state, srs: { ...state.srs, [id]: next }, mastered, done: { ...now, n: (now.n ?? 0) + 1 } });
   addXp([1, 3, 5, 7][q]);
+}
+
+/** Notes how an ayah was recited from memory. */
+export function gradeAyah(id: string, q: Grade) {
+  const old = state.hifz[id], next = nextRecital(id, old, q);
+  if (next !== old) set({ ...state, hifz: { ...state.hifz, [id]: next } });
 }
 
 /** Wrong answers add to the mistakes notebook; right answers take away. */
