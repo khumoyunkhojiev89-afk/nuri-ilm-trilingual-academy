@@ -9,6 +9,7 @@ import { ayahUrl, clipUrls, playUrl, QURAN_CACHE, saveOffline, say, stopAll, wor
 import { cancelled, cancelRecord, deletePrompt, getPrompt, promptIds, record, savePrompt } from '../lib/recorder';
 import { addStars, dueWords, setKid, strongWords, useKid, week, wordOfDay } from '../lib/kidStore';
 import { addXp, exportJson, importJson, patch, today, useApp } from '../lib/store';
+import { ListenSetting } from '../components/Listen';
 import { SubTabs, useT } from '../components/ui';
 import { wait } from '../kid/parts';
 
@@ -120,6 +121,7 @@ function ParentRoom() {
       <div className="card space-y-2"><h2 className="font-bold">{t("Ovozlarni tinglab ko'ring")}</h2>{CAST.map(([v, n, x]) => <button key={v} className="btn-ghost w-full !justify-start" onClick={() => void say(v, x)}>🔊 {t(n)}</button>)}</div>
       <div className="card space-y-3"><h2 className="font-bold">{t('Sozlamalar va zaxira')}</h2>
         <label className="flex items-center gap-2"><input type="checkbox" checked={s.cyr} onChange={(e) => patch({ cyr: e.target.checked })} />Ўзбекча матнлар кирилл алифбосида</label>
+        <ListenSetting />
         <div className="flex flex-wrap gap-2"><button className="btn-ghost" onClick={doExport}>💾 {t('Zaxira nusxa')}</button><button className="btn-ghost" onClick={() => file.current?.click()}>📂 {t('Tiklash')}</button>{!single && <><button className="btn-ghost" disabled={!!prog} onClick={() => void save('nuri-ilm-audio-v2', clipUrls())}>⬇️ {t('Ingliz va rus ovozlarini saqlash')}</button><button className="btn-ghost" disabled={!!prog} onClick={saveQuran}>⬇️ {t("Qur'on tilovatini saqlash")}</button></>}</div>
         <input ref={file} type="file" accept="application/json" hidden onChange={(e) => { void onImport(e.target.files?.[0]); e.target.value = ''; }} />
         {(prog || msg) && <p role="status" className="text-emerald">{prog || t(msg)}</p>}

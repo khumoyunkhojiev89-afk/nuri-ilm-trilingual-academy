@@ -31,7 +31,11 @@ const clipUrl = (key: string) => {
   return inline ? `data:audio/mpeg;base64,${inline}` : `./audio/v/${id}.mp3`;
 };
 
+let hush = () => {};
+/** `f` runs whenever the app stops its sounds or starts a new one. */
+export const onSilence = (f: () => void) => { hush = f; };
 export function stopAll() {
+  hush();
   el.pause();
   settle?.(false);
   settle = null;
