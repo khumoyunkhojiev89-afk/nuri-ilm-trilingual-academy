@@ -1,12 +1,16 @@
 # Nuri Ilm
 
+> **The published website is locked.** GitHub Pages serves only `site/`, where every file is encrypted (AES-256-GCM) and opens with the family's login. The readable source in this repository is the last open version (23 December 2026) and is no longer published. The current source is inside `site/`, encrypted.
+>
+> To change the app: `node tools/lock/lock.mjs open KEY.json site OUT` gives the built app in `OUT/dist` and its source in `OUT/source.tar.gz` (copy `OUT/dist/audio` to `public/audio` of that source). Change it there, test it, `npm run build`, then `node tools/lock/lock.mjs lock KEY.json THIS_REPOSITORY/site` and commit `site/` only. The key file and the current source never go into this repository in readable form.
+
 A family app in Uzbek for Qur'anic Arabic, English and Russian: a child's world (4-5 years, no reading needed: words, stories, maths, a garden that grows), a mother's academy from the first letter, and shared sections.
 
 - `npm install && npm run dev`: develop
-- `npm run build`: installable web app in `dist/`, deployed to GitHub Pages by `.github/workflows/pages.yml`
+- `npm run build`: installable web app in `dist/`, published only after locking, see above
 - `npm run single`: one file, `Nuri-Ilm.html`, that opens with a double click
 - `npm test`: fails if any lesson item has no voice
-- `npm run test:app`: clicks through the built app (run `npm run build` first; needs `npx playwright install chromium` once). GitHub runs both before every publish.
+- `npm run test:app`: clicks through the built app (run `npm run build` first; needs `npx playwright install chromium` once). Run both before locking a new version.
 
 ## The path to C1
 `src/data/path/en.ts` and `ru.ts` hold one serial story each: 40 episodes from A0 to C1, in plain text (the format is in `parse.ts`). `enPhrases.ts` and `ruPhrases.ts` hold ready phrases for B1 to C1. The Qur'an words and the reader in `src/data/quran` are built by `tools/quran/build.py` from open data; the Uzbek word meanings are in `tools/quran/gloss.txt`. The 75 lessons of the Qur'an path are in `src/data/quran/units.ts`; surahs outside the path are fetched from `public/quran`.

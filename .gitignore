@@ -3,3 +3,5 @@ dist
 *.local
 Nuri-Ilm.html
 shots
+key*.json
+*.json.old

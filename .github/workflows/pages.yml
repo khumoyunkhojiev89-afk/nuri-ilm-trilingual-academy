@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  pull_request: # tests only, nothing is published
+  pull_request: # checks only, nothing is published
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,21 +16,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm test
-      - run: npm run build
-      - run: npx playwright install --with-deps chromium
-      - run: npm run test:app
+      - name: Only locked files may be published
+        run: |
+          cd site
+          test -z "$(find . -type f | grep -vE '^\./(x/[0-9a-f]{32}\.bin|lock\.json|index\.html|lock\.js|sw\.js|range\.js|manifest\.json|icons/[a-z0-9.-]+)$')"
+          node -e 'const l = require("./lock.json"); require("fs").accessSync(`x/${l.index}.bin`); if (Object.keys(l).join() !== "id,salt,rounds,key,index" || l.rounds < 6e5) throw Error("lock.json")'
       - uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
-          path: dist
+          path: site
   deploy:
     needs: build
     if: github.event_name != 'pull_request'

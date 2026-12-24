@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1B6B5A" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>Nuri Ilm</title>
+    <style>
+      body { margin: 0; min-height: 100dvh; display: grid; place-items: center; background: #f3faf7; color: #16332b; font: 1.0625rem/1.5 system-ui, sans-serif; }
+      form { width: min(20rem, 100vw - 2rem); background: #fff; padding: 1.5rem; border-radius: 1.5rem; box-shadow: 0 2px 12px #0002; box-sizing: border-box; }
+      h1 { margin: 0 0 1rem; font-size: 1.75rem; text-align: center; color: #14532d; }
+      label { display: block; margin-bottom: 1rem; }
+      input { display: block; box-sizing: border-box; width: 100%; margin-top: .25rem; padding: .75rem; font: inherit; border: 1px solid #6b8a80; border-radius: .75rem; }
+      button { font: inherit; border: 0; border-radius: .75rem; min-height: 2.75rem; cursor: pointer; }
+      button:focus-visible, input:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+      #go { width: 100%; background: #1b6b5a; color: #fff; font-weight: 700; } #go:disabled { opacity: .6; }
+      #retry { width: 100%; margin-top: .75rem; background: #dff3ec; color: #14532d; font-weight: 700; }
+      #retry[hidden] { display: none; }
+      #eye { background: none; color: #1b6b5a; text-decoration: underline; padding: 0; margin: -.75rem 0 .5rem; }
+      #msg { color: #b91c1c; margin: .75rem 0 0; } #msg:empty { display: none; }
+    </style>
+  </head>
+  <body>
+    <main><form id="f">
+      <h1>Nuri Ilm</h1>
+      <label>Login<input id="user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required /></label>
+      <label>Parol<input id="pass" name="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required /></label>
+      <button id="eye" type="button">Parolni ko'rsatish</button>
+      <button id="go">Kirish</button>
+      <p id="msg" role="alert"></p>
+      <button id="retry" type="button" hidden>Qayta urinish</button>
+    </form></main>
+    <script src="./lock.js"></script>
+    <script>
+      const $ = (id) => document.getElementById(id), msg = (t) => { $('msg').textContent = t; };
+      const enter = async () => { // the pages are opened by the service worker, so it must be in charge first
+        const reg = await sw; 
+        const settled = async () => { await reg.update().catch(() => undefined); while (reg.installing || reg.waiting || reg.active?.state !== 'activated') // a phone that knew the open website still runs its old worker
+          await new Promise((ok) => setTimeout(ok, 100)); };
+        await Promise.race([settled(), new Promise((ok) => setTimeout(ok, 15000))]);
+        location.reload();
+      };
+      let sw;
+      const works = 'serviceWorker' in navigator && window.crypto?.subtle && window.indexedDB;
+      if (!works) { msg("Bu yerda ochilmaydi. Havolani Safari yoki Chrome'da, oddiy (maxfiy bo'lmagan) oynada oching."); $('go').disabled = true; }
+      else {
+        sw = navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' });
+        sw.catch(() => { msg("Sahifa yuklanmadi. Internetni tekshirib, qayta oching."); });
+        (async () => { // a hard reload shows this page although he has already logged in
+          const mine = await getKey().catch(() => undefined); if (!mine) return;
+          const lock = await fetch('./lock.json', { cache: 'no-store' }).then((r) => r.json()).catch(() => undefined);
+          if (lock && lock.id !== mine.id) return; // a new password
+          if (lock && !sessionStorage.getItem('again')) { sessionStorage.setItem('again', '1'); $('go').disabled = true; $('go').textContent = 'Ochilmoqda...'; return enter(); }
+          sessionStorage.removeItem('again'); msg("Ilova yuklanmadi. Internetni tekshirib, qayta urinib ko'ring."); $('retry').hidden = false;
+        })();
+      }
+      $('retry').onclick = () => location.reload();
+      $('eye').onclick = () => { const on = $('pass').type === 'password'; $('pass').type = on ? 'text' : 'password'; $('eye').textContent = on ? 'Parolni yashirish' : "Parolni ko'rsatish"; };
+      $('f').onsubmit = async (e) => {
+        e.preventDefault(); msg(''); $('go').disabled = true; $('go').textContent = 'Tekshirilmoqda...';
+        try {
+          const lock = await fetch('./lock.json', { cache: 'no-store' }).then((r) => { if (!r.ok) throw Error('net'); return r.json(); }).catch(() => { throw Error('net'); });
+          const key = await openLock(lock, $('user').value, $('pass').value);
+          if (!key) throw Error('wrong');
+          await putKey({ id: lock.id, key }); sessionStorage.removeItem('again');
+          await enter();
+        } catch (x) {
+          msg(x.message === 'wrong' ? "Login yoki parol noto'g'ri." : x.message === 'net' ? "Internet yo'q. Birinchi kirish uchun internet kerak." : "Bu brauzerda ochilmadi. Oddiy (maxfiy bo'lmagan) oynada oching.");
+          $('go').disabled = false; $('go').textContent = 'Kirish'; $('pass').focus();
+        }
+      };
+    </script>
+  </body>
+</html>
